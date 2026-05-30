@@ -1,0 +1,234 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+// Get a free hosted Postgres database in seconds: `npx create-db`
+
+generator client {
+  provider = "prisma-client"
+  output   = "generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+enum Role {
+  ADMIN
+  STAFF
+}
+
+model User {
+  id       String  @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  email    String  @unique
+  name     String?
+  password String
+  role     Role
+
+  createdAt DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt DateTime @default(now()) @map("updated_at") @db.Timestamptz(6)
+  deletedAt DateTime? @map("deleted_at") @db.Timestamptz(6)
+
+  transactions       Transaction[]
+  transactionDetails TransactionDetail[]
+
+  @@map("users")
+}
+
+model BankAccount {
+  id                      String  @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  name                    String  @unique
+  bankName                String? @map("bank_name")
+  accountIdentifierNumber String  @map("account_identifier_number")
+  accountNumber           String? @map("account_number")
+  accountName             String? @map("account_name")
+
+  transactions Transaction[]
+
+  createdAt DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt DateTime @default(now()) @map("updated_at") @db.Timestamptz(6)
+  deletedAt DateTime? @map("deleted_at") @db.Timestamptz(6)
+
+  @@map("bank_accounts")
+}
+
+model City {
+  id   String @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  name String
+
+    createdAt DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt DateTime @default(now()) @map("updated_at") @db.Timestamptz(6)
+  deletedAt DateTime? @map("deleted_at") @db.Timestamptz(6)
+
+  @@map("cities")
+}
+
+model Customer {
+  id      String  @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  name    String
+  phone   String?
+  address String?
+
+    createdAt DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt DateTime @default(now()) @map("updated_at") @db.Timestamptz(6)
+  deletedAt DateTime? @map("deleted_at") @db.Timestamptz(6)
+
+  tripPrices   TripPrice[]
+  transactions Transaction[]
+
+  @@map("customers")
+}
+
+model District {
+  id   String @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  name String
+
+  createdAt DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt DateTime @default(now()) @map("updated_at") @db.Timestamptz(6)
+  deletedAt DateTime? @map("deleted_at") @db.Timestamptz(6)
+
+  subDistricts SubDistrict[]
+
+  @@map("districts")
+}
+
+model SubDistrict {
+  id         String @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  name       String
+  districtId String @map("district_id") @db.Uuid
+
+  createdAt DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt DateTime @default(now()) @map("updated_at") @db.Timestamptz(6)
+  deletedAt DateTime? @map("deleted_at") @db.Timestamptz(6)
+
+  originTripPrices   TripPrice[]   @relation("OriginSubDistrictTripPrice")
+  destTripPrices     TripPrice[]   @relation("DestSubDistrictTripPrice")
+  originTransactions Transaction[] @relation("OriginSubDistrictTransaction")
+  destTransactions   Transaction[] @relation("DestSubDistrictTransaction")
+
+  district District @relation(fields: [districtId], references: [id])
+
+  @@index([districtId])
+  @@map("sub_districts")
+}
+
+enum TransactionStatus {
+  SUBMITTED
+  APPROVED
+  DONE
+  CANCELLED
+  REJECTED
+}
+
+model Transaction {
+  id                  String            @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  name                String
+  tripPriceAmount     String?           @map("trip_price_amount")
+  vehiclePlate        String?           @map("vehicle_plate")
+  vehicleType         String?           @map("vehicle_type")
+  vehicleCapacity     Decimal?          @map("vehicle_capacity") @db.Decimal(8, 2)
+  transactionCapacity Decimal?          @map("transaction_capacity") @db.Decimal(8, 2)
+  transactionItems    String?           @map("transaction_items")
+  originDistrict      String?           @map("origin_district")
+  destinationDistrict String?           @map("destination_district")
+  bankAccountNum      String?           @map("bank_account_num")
+  doNumber            String?           @map("do_number")
+  doDate              DateTime?         @map("do_date") @db.Date
+  doActualDate        DateTime?         @map("do_actual_date") @db.Date
+  destAddress         String?           @map("dest_address")
+  customerName        String?           @map("customer_name")
+  note                String            @map("note")
+  status              TransactionStatus @map("status")
+
+  userId              String @map("user_id") @db.Uuid
+  customerId          String @map("customer_id") @db.Uuid
+  tripPriceId         String @map("trip_price_id") @db.Uuid
+  originSubDistrictId String @map("origin_sub_district_id") @db.Uuid
+  destSubDistrictId   String @map("dest_sub_district_id") @db.Uuid
+  vehicleId           String @map("vehicle_id") @db.Uuid
+  bankAccountId       String @map("bank_account_id") @db.Uuid
+
+  createdAt DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt DateTime @default(now()) @map("updated_at") @db.Timestamptz(6)
+  deletedAt DateTime? @map("deleted_at") @db.Timestamptz(6)
+
+  transactionDetails TransactionDetail[]
+
+  user              User        @relation(fields: [userId], references: [id])
+  customer          Customer    @relation(fields: [customerId], references: [id])
+  tripPrice         TripPrice   @relation(fields: [tripPriceId], references: [id])
+  vehicle           Vehicle     @relation(fields: [vehicleId], references: [id])
+  bankAccount       BankAccount @relation(fields: [bankAccountId], references: [id])
+  originSubDistrict SubDistrict @relation("OriginSubDistrictTransaction", fields: [originSubDistrictId], references: [id])
+  destSubDistrict   SubDistrict @relation("DestSubDistrictTransaction", fields: [destSubDistrictId], references: [id])
+
+  @@index([userId])
+  @@index([customerId])
+  @@index([tripPriceId])
+  @@index([vehicleId])
+  @@index([bankAccountId])
+  @@index([originSubDistrictId])
+  @@index([destSubDistrictId])
+  @@map("transactions")
+}
+
+model TransactionDetail {
+  id            String            @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  amount        Decimal           @map("amount") @db.Decimal(8, 2)
+  note          String?           @map("note")
+  purpose       String?           @map("purpose")
+  status        TransactionStatus @map("status")
+  transactionId String            @map("transaction_id") @db.Uuid
+  userId        String            @map("user_id") @db.Uuid
+
+  user        User        @relation(fields: [userId], references: [id])
+  transaction Transaction @relation(fields: [transactionId], references: [id])
+
+  createdAt DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt DateTime @default(now()) @map("updated_at") @db.Timestamptz(6)
+  deletedAt DateTime? @map("deleted_at") @db.Timestamptz(6)
+
+  @@index([userId])
+  @@index([transactionId])
+  @@map("transaction_details")
+}
+
+model TripPrice {
+  id        String  @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  basePrice Decimal @map("base_price") @db.Decimal(8, 2)
+
+  customerId          String @map("customer_id") @db.Uuid
+  originSubDistrictId String @map("origin_sub_district_id") @db.Uuid
+  destSubDistrictId   String @map("dest_sub_district_id") @db.Uuid
+
+  createdAt DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt DateTime @default(now()) @map("updated_at") @db.Timestamptz(6)
+  deletedAt DateTime? @map("deleted_at") @db.Timestamptz(6)
+
+  transactions Transaction[]
+
+  customer          Customer    @relation(fields: [customerId], references: [id])
+  originSubDistrict SubDistrict @relation("OriginSubDistrictTripPrice", fields: [originSubDistrictId], references: [id])
+  destSubDistrict   SubDistrict @relation("DestSubDistrictTripPrice", fields: [destSubDistrictId], references: [id])
+
+  @@index([customerId])
+  @@index([originSubDistrictId])
+  @@index([destSubDistrictId])
+  @@map("trip_prices")
+}
+
+model Vehicle {
+  id          String   @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  name        String?  @map("name")
+  plateNumber String   @map("plate_number")
+  type        String?  @map("type")
+  capacity    Decimal? @map("capacity") @db.Decimal(8, 2)
+  isActive    Boolean  @default(true) @map("is_active")
+
+  createdAt DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt DateTime @default(now()) @map("updated_at") @db.Timestamptz(6)
+  deletedAt DateTime? @map("deleted_at") @db.Timestamptz(6)
+  
+  transactions Transaction[]
+
+  @@map("vehicles")
+}
