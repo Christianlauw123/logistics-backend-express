@@ -63,8 +63,8 @@ export type TransactionMinAggregateOutputType = {
   vehicleId: string | null
   bankAccountId: string | null
   createdAt: Date | null
-  updatedAt: Date | null
   deletedAt: Date | null
+  updatedAt: Date | null
 }
 
 export type TransactionMaxAggregateOutputType = {
@@ -94,8 +94,8 @@ export type TransactionMaxAggregateOutputType = {
   vehicleId: string | null
   bankAccountId: string | null
   createdAt: Date | null
-  updatedAt: Date | null
   deletedAt: Date | null
+  updatedAt: Date | null
 }
 
 export type TransactionCountAggregateOutputType = {
@@ -125,8 +125,8 @@ export type TransactionCountAggregateOutputType = {
   vehicleId: number
   bankAccountId: number
   createdAt: number
-  updatedAt: number
   deletedAt: number
+  updatedAt: number
   _all: number
 }
 
@@ -168,8 +168,8 @@ export type TransactionMinAggregateInputType = {
   vehicleId?: true
   bankAccountId?: true
   createdAt?: true
-  updatedAt?: true
   deletedAt?: true
+  updatedAt?: true
 }
 
 export type TransactionMaxAggregateInputType = {
@@ -199,8 +199,8 @@ export type TransactionMaxAggregateInputType = {
   vehicleId?: true
   bankAccountId?: true
   createdAt?: true
-  updatedAt?: true
   deletedAt?: true
+  updatedAt?: true
 }
 
 export type TransactionCountAggregateInputType = {
@@ -230,8 +230,8 @@ export type TransactionCountAggregateInputType = {
   vehicleId?: true
   bankAccountId?: true
   createdAt?: true
-  updatedAt?: true
   deletedAt?: true
+  updatedAt?: true
   _all?: true
 }
 
@@ -348,8 +348,8 @@ export type TransactionGroupByOutputType = {
   vehicleId: string
   bankAccountId: string
   createdAt: Date
-  updatedAt: Date
   deletedAt: Date | null
+  updatedAt: Date
   _count: TransactionCountAggregateOutputType | null
   _avg: TransactionAvgAggregateOutputType | null
   _sum: TransactionSumAggregateOutputType | null
@@ -402,16 +402,16 @@ export type TransactionWhereInput = {
   vehicleId?: Prisma.UuidFilter<"Transaction"> | string
   bankAccountId?: Prisma.UuidFilter<"Transaction"> | string
   createdAt?: Prisma.DateTimeFilter<"Transaction"> | Date | string
-  updatedAt?: Prisma.DateTimeFilter<"Transaction"> | Date | string
   deletedAt?: Prisma.DateTimeNullableFilter<"Transaction"> | Date | string | null
+  updatedAt?: Prisma.DateTimeFilter<"Transaction"> | Date | string
   transactionDetails?: Prisma.TransactionDetailListRelationFilter
-  user?: Prisma.XOR<Prisma.UserScalarRelationFilter, Prisma.UserWhereInput>
-  customer?: Prisma.XOR<Prisma.CustomerScalarRelationFilter, Prisma.CustomerWhereInput>
-  tripPrice?: Prisma.XOR<Prisma.TripPriceScalarRelationFilter, Prisma.TripPriceWhereInput>
-  vehicle?: Prisma.XOR<Prisma.VehicleScalarRelationFilter, Prisma.VehicleWhereInput>
   bankAccount?: Prisma.XOR<Prisma.BankAccountScalarRelationFilter, Prisma.BankAccountWhereInput>
-  originSubDistrict?: Prisma.XOR<Prisma.SubDistrictScalarRelationFilter, Prisma.SubDistrictWhereInput>
+  customer?: Prisma.XOR<Prisma.CustomerScalarRelationFilter, Prisma.CustomerWhereInput>
   destSubDistrict?: Prisma.XOR<Prisma.SubDistrictScalarRelationFilter, Prisma.SubDistrictWhereInput>
+  originSubDistrict?: Prisma.XOR<Prisma.SubDistrictScalarRelationFilter, Prisma.SubDistrictWhereInput>
+  tripPrice?: Prisma.XOR<Prisma.TripPriceScalarRelationFilter, Prisma.TripPriceWhereInput>
+  user?: Prisma.XOR<Prisma.UserScalarRelationFilter, Prisma.UserWhereInput>
+  vehicle?: Prisma.XOR<Prisma.VehicleScalarRelationFilter, Prisma.VehicleWhereInput>
 }
 
 export type TransactionOrderByWithRelationInput = {
@@ -441,16 +441,16 @@ export type TransactionOrderByWithRelationInput = {
   vehicleId?: Prisma.SortOrder
   bankAccountId?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
-  updatedAt?: Prisma.SortOrder
   deletedAt?: Prisma.SortOrderInput | Prisma.SortOrder
+  updatedAt?: Prisma.SortOrder
   transactionDetails?: Prisma.TransactionDetailOrderByRelationAggregateInput
-  user?: Prisma.UserOrderByWithRelationInput
-  customer?: Prisma.CustomerOrderByWithRelationInput
-  tripPrice?: Prisma.TripPriceOrderByWithRelationInput
-  vehicle?: Prisma.VehicleOrderByWithRelationInput
   bankAccount?: Prisma.BankAccountOrderByWithRelationInput
-  originSubDistrict?: Prisma.SubDistrictOrderByWithRelationInput
+  customer?: Prisma.CustomerOrderByWithRelationInput
   destSubDistrict?: Prisma.SubDistrictOrderByWithRelationInput
+  originSubDistrict?: Prisma.SubDistrictOrderByWithRelationInput
+  tripPrice?: Prisma.TripPriceOrderByWithRelationInput
+  user?: Prisma.UserOrderByWithRelationInput
+  vehicle?: Prisma.VehicleOrderByWithRelationInput
 }
 
 export type TransactionWhereUniqueInput = Prisma.AtLeast<{
@@ -483,16 +483,16 @@ export type TransactionWhereUniqueInput = Prisma.AtLeast<{
   vehicleId?: Prisma.UuidFilter<"Transaction"> | string
   bankAccountId?: Prisma.UuidFilter<"Transaction"> | string
   createdAt?: Prisma.DateTimeFilter<"Transaction"> | Date | string
-  updatedAt?: Prisma.DateTimeFilter<"Transaction"> | Date | string
   deletedAt?: Prisma.DateTimeNullableFilter<"Transaction"> | Date | string | null
+  updatedAt?: Prisma.DateTimeFilter<"Transaction"> | Date | string
   transactionDetails?: Prisma.TransactionDetailListRelationFilter
-  user?: Prisma.XOR<Prisma.UserScalarRelationFilter, Prisma.UserWhereInput>
-  customer?: Prisma.XOR<Prisma.CustomerScalarRelationFilter, Prisma.CustomerWhereInput>
-  tripPrice?: Prisma.XOR<Prisma.TripPriceScalarRelationFilter, Prisma.TripPriceWhereInput>
-  vehicle?: Prisma.XOR<Prisma.VehicleScalarRelationFilter, Prisma.VehicleWhereInput>
   bankAccount?: Prisma.XOR<Prisma.BankAccountScalarRelationFilter, Prisma.BankAccountWhereInput>
-  originSubDistrict?: Prisma.XOR<Prisma.SubDistrictScalarRelationFilter, Prisma.SubDistrictWhereInput>
+  customer?: Prisma.XOR<Prisma.CustomerScalarRelationFilter, Prisma.CustomerWhereInput>
   destSubDistrict?: Prisma.XOR<Prisma.SubDistrictScalarRelationFilter, Prisma.SubDistrictWhereInput>
+  originSubDistrict?: Prisma.XOR<Prisma.SubDistrictScalarRelationFilter, Prisma.SubDistrictWhereInput>
+  tripPrice?: Prisma.XOR<Prisma.TripPriceScalarRelationFilter, Prisma.TripPriceWhereInput>
+  user?: Prisma.XOR<Prisma.UserScalarRelationFilter, Prisma.UserWhereInput>
+  vehicle?: Prisma.XOR<Prisma.VehicleScalarRelationFilter, Prisma.VehicleWhereInput>
 }, "id">
 
 export type TransactionOrderByWithAggregationInput = {
@@ -522,8 +522,8 @@ export type TransactionOrderByWithAggregationInput = {
   vehicleId?: Prisma.SortOrder
   bankAccountId?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
-  updatedAt?: Prisma.SortOrder
   deletedAt?: Prisma.SortOrderInput | Prisma.SortOrder
+  updatedAt?: Prisma.SortOrder
   _count?: Prisma.TransactionCountOrderByAggregateInput
   _avg?: Prisma.TransactionAvgOrderByAggregateInput
   _max?: Prisma.TransactionMaxOrderByAggregateInput
@@ -561,8 +561,8 @@ export type TransactionScalarWhereWithAggregatesInput = {
   vehicleId?: Prisma.UuidWithAggregatesFilter<"Transaction"> | string
   bankAccountId?: Prisma.UuidWithAggregatesFilter<"Transaction"> | string
   createdAt?: Prisma.DateTimeWithAggregatesFilter<"Transaction"> | Date | string
-  updatedAt?: Prisma.DateTimeWithAggregatesFilter<"Transaction"> | Date | string
   deletedAt?: Prisma.DateTimeNullableWithAggregatesFilter<"Transaction"> | Date | string | null
+  updatedAt?: Prisma.DateTimeWithAggregatesFilter<"Transaction"> | Date | string
 }
 
 export type TransactionCreateInput = {
@@ -585,16 +585,16 @@ export type TransactionCreateInput = {
   note: string
   status: $Enums.TransactionStatus
   createdAt?: Date | string
-  updatedAt?: Date | string
   deletedAt?: Date | string | null
+  updatedAt?: Date | string
   transactionDetails?: Prisma.TransactionDetailCreateNestedManyWithoutTransactionInput
-  user: Prisma.UserCreateNestedOneWithoutTransactionsInput
-  customer: Prisma.CustomerCreateNestedOneWithoutTransactionsInput
-  tripPrice: Prisma.TripPriceCreateNestedOneWithoutTransactionsInput
-  vehicle: Prisma.VehicleCreateNestedOneWithoutTransactionsInput
   bankAccount: Prisma.BankAccountCreateNestedOneWithoutTransactionsInput
-  originSubDistrict: Prisma.SubDistrictCreateNestedOneWithoutOriginTransactionsInput
+  customer: Prisma.CustomerCreateNestedOneWithoutTransactionsInput
   destSubDistrict: Prisma.SubDistrictCreateNestedOneWithoutDestTransactionsInput
+  originSubDistrict: Prisma.SubDistrictCreateNestedOneWithoutOriginTransactionsInput
+  tripPrice: Prisma.TripPriceCreateNestedOneWithoutTransactionsInput
+  user: Prisma.UserCreateNestedOneWithoutTransactionsInput
+  vehicle: Prisma.VehicleCreateNestedOneWithoutTransactionsInput
 }
 
 export type TransactionUncheckedCreateInput = {
@@ -624,8 +624,8 @@ export type TransactionUncheckedCreateInput = {
   vehicleId: string
   bankAccountId: string
   createdAt?: Date | string
-  updatedAt?: Date | string
   deletedAt?: Date | string | null
+  updatedAt?: Date | string
   transactionDetails?: Prisma.TransactionDetailUncheckedCreateNestedManyWithoutTransactionInput
 }
 
@@ -649,16 +649,16 @@ export type TransactionUpdateInput = {
   note?: Prisma.StringFieldUpdateOperationsInput | string
   status?: Prisma.EnumTransactionStatusFieldUpdateOperationsInput | $Enums.TransactionStatus
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   transactionDetails?: Prisma.TransactionDetailUpdateManyWithoutTransactionNestedInput
-  user?: Prisma.UserUpdateOneRequiredWithoutTransactionsNestedInput
-  customer?: Prisma.CustomerUpdateOneRequiredWithoutTransactionsNestedInput
-  tripPrice?: Prisma.TripPriceUpdateOneRequiredWithoutTransactionsNestedInput
-  vehicle?: Prisma.VehicleUpdateOneRequiredWithoutTransactionsNestedInput
   bankAccount?: Prisma.BankAccountUpdateOneRequiredWithoutTransactionsNestedInput
-  originSubDistrict?: Prisma.SubDistrictUpdateOneRequiredWithoutOriginTransactionsNestedInput
+  customer?: Prisma.CustomerUpdateOneRequiredWithoutTransactionsNestedInput
   destSubDistrict?: Prisma.SubDistrictUpdateOneRequiredWithoutDestTransactionsNestedInput
+  originSubDistrict?: Prisma.SubDistrictUpdateOneRequiredWithoutOriginTransactionsNestedInput
+  tripPrice?: Prisma.TripPriceUpdateOneRequiredWithoutTransactionsNestedInput
+  user?: Prisma.UserUpdateOneRequiredWithoutTransactionsNestedInput
+  vehicle?: Prisma.VehicleUpdateOneRequiredWithoutTransactionsNestedInput
 }
 
 export type TransactionUncheckedUpdateInput = {
@@ -688,8 +688,8 @@ export type TransactionUncheckedUpdateInput = {
   vehicleId?: Prisma.StringFieldUpdateOperationsInput | string
   bankAccountId?: Prisma.StringFieldUpdateOperationsInput | string
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   transactionDetails?: Prisma.TransactionDetailUncheckedUpdateManyWithoutTransactionNestedInput
 }
 
@@ -720,8 +720,8 @@ export type TransactionCreateManyInput = {
   vehicleId: string
   bankAccountId: string
   createdAt?: Date | string
-  updatedAt?: Date | string
   deletedAt?: Date | string | null
+  updatedAt?: Date | string
 }
 
 export type TransactionUpdateManyMutationInput = {
@@ -744,8 +744,8 @@ export type TransactionUpdateManyMutationInput = {
   note?: Prisma.StringFieldUpdateOperationsInput | string
   status?: Prisma.EnumTransactionStatusFieldUpdateOperationsInput | $Enums.TransactionStatus
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
 }
 
 export type TransactionUncheckedUpdateManyInput = {
@@ -775,8 +775,8 @@ export type TransactionUncheckedUpdateManyInput = {
   vehicleId?: Prisma.StringFieldUpdateOperationsInput | string
   bankAccountId?: Prisma.StringFieldUpdateOperationsInput | string
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
 }
 
 export type TransactionListRelationFilter = {
@@ -816,8 +816,8 @@ export type TransactionCountOrderByAggregateInput = {
   vehicleId?: Prisma.SortOrder
   bankAccountId?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
-  updatedAt?: Prisma.SortOrder
   deletedAt?: Prisma.SortOrder
+  updatedAt?: Prisma.SortOrder
 }
 
 export type TransactionAvgOrderByAggregateInput = {
@@ -852,8 +852,8 @@ export type TransactionMaxOrderByAggregateInput = {
   vehicleId?: Prisma.SortOrder
   bankAccountId?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
-  updatedAt?: Prisma.SortOrder
   deletedAt?: Prisma.SortOrder
+  updatedAt?: Prisma.SortOrder
 }
 
 export type TransactionMinOrderByAggregateInput = {
@@ -883,8 +883,8 @@ export type TransactionMinOrderByAggregateInput = {
   vehicleId?: Prisma.SortOrder
   bankAccountId?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
-  updatedAt?: Prisma.SortOrder
   deletedAt?: Prisma.SortOrder
+  updatedAt?: Prisma.SortOrder
 }
 
 export type TransactionSumOrderByAggregateInput = {
@@ -1023,13 +1023,6 @@ export type TransactionUncheckedUpdateManyWithoutCustomerNestedInput = {
   deleteMany?: Prisma.TransactionScalarWhereInput | Prisma.TransactionScalarWhereInput[]
 }
 
-export type TransactionCreateNestedManyWithoutOriginSubDistrictInput = {
-  create?: Prisma.XOR<Prisma.TransactionCreateWithoutOriginSubDistrictInput, Prisma.TransactionUncheckedCreateWithoutOriginSubDistrictInput> | Prisma.TransactionCreateWithoutOriginSubDistrictInput[] | Prisma.TransactionUncheckedCreateWithoutOriginSubDistrictInput[]
-  connectOrCreate?: Prisma.TransactionCreateOrConnectWithoutOriginSubDistrictInput | Prisma.TransactionCreateOrConnectWithoutOriginSubDistrictInput[]
-  createMany?: Prisma.TransactionCreateManyOriginSubDistrictInputEnvelope
-  connect?: Prisma.TransactionWhereUniqueInput | Prisma.TransactionWhereUniqueInput[]
-}
-
 export type TransactionCreateNestedManyWithoutDestSubDistrictInput = {
   create?: Prisma.XOR<Prisma.TransactionCreateWithoutDestSubDistrictInput, Prisma.TransactionUncheckedCreateWithoutDestSubDistrictInput> | Prisma.TransactionCreateWithoutDestSubDistrictInput[] | Prisma.TransactionUncheckedCreateWithoutDestSubDistrictInput[]
   connectOrCreate?: Prisma.TransactionCreateOrConnectWithoutDestSubDistrictInput | Prisma.TransactionCreateOrConnectWithoutDestSubDistrictInput[]
@@ -1037,7 +1030,7 @@ export type TransactionCreateNestedManyWithoutDestSubDistrictInput = {
   connect?: Prisma.TransactionWhereUniqueInput | Prisma.TransactionWhereUniqueInput[]
 }
 
-export type TransactionUncheckedCreateNestedManyWithoutOriginSubDistrictInput = {
+export type TransactionCreateNestedManyWithoutOriginSubDistrictInput = {
   create?: Prisma.XOR<Prisma.TransactionCreateWithoutOriginSubDistrictInput, Prisma.TransactionUncheckedCreateWithoutOriginSubDistrictInput> | Prisma.TransactionCreateWithoutOriginSubDistrictInput[] | Prisma.TransactionUncheckedCreateWithoutOriginSubDistrictInput[]
   connectOrCreate?: Prisma.TransactionCreateOrConnectWithoutOriginSubDistrictInput | Prisma.TransactionCreateOrConnectWithoutOriginSubDistrictInput[]
   createMany?: Prisma.TransactionCreateManyOriginSubDistrictInputEnvelope
@@ -1051,18 +1044,11 @@ export type TransactionUncheckedCreateNestedManyWithoutDestSubDistrictInput = {
   connect?: Prisma.TransactionWhereUniqueInput | Prisma.TransactionWhereUniqueInput[]
 }
 
-export type TransactionUpdateManyWithoutOriginSubDistrictNestedInput = {
+export type TransactionUncheckedCreateNestedManyWithoutOriginSubDistrictInput = {
   create?: Prisma.XOR<Prisma.TransactionCreateWithoutOriginSubDistrictInput, Prisma.TransactionUncheckedCreateWithoutOriginSubDistrictInput> | Prisma.TransactionCreateWithoutOriginSubDistrictInput[] | Prisma.TransactionUncheckedCreateWithoutOriginSubDistrictInput[]
   connectOrCreate?: Prisma.TransactionCreateOrConnectWithoutOriginSubDistrictInput | Prisma.TransactionCreateOrConnectWithoutOriginSubDistrictInput[]
-  upsert?: Prisma.TransactionUpsertWithWhereUniqueWithoutOriginSubDistrictInput | Prisma.TransactionUpsertWithWhereUniqueWithoutOriginSubDistrictInput[]
   createMany?: Prisma.TransactionCreateManyOriginSubDistrictInputEnvelope
-  set?: Prisma.TransactionWhereUniqueInput | Prisma.TransactionWhereUniqueInput[]
-  disconnect?: Prisma.TransactionWhereUniqueInput | Prisma.TransactionWhereUniqueInput[]
-  delete?: Prisma.TransactionWhereUniqueInput | Prisma.TransactionWhereUniqueInput[]
   connect?: Prisma.TransactionWhereUniqueInput | Prisma.TransactionWhereUniqueInput[]
-  update?: Prisma.TransactionUpdateWithWhereUniqueWithoutOriginSubDistrictInput | Prisma.TransactionUpdateWithWhereUniqueWithoutOriginSubDistrictInput[]
-  updateMany?: Prisma.TransactionUpdateManyWithWhereWithoutOriginSubDistrictInput | Prisma.TransactionUpdateManyWithWhereWithoutOriginSubDistrictInput[]
-  deleteMany?: Prisma.TransactionScalarWhereInput | Prisma.TransactionScalarWhereInput[]
 }
 
 export type TransactionUpdateManyWithoutDestSubDistrictNestedInput = {
@@ -1079,7 +1065,7 @@ export type TransactionUpdateManyWithoutDestSubDistrictNestedInput = {
   deleteMany?: Prisma.TransactionScalarWhereInput | Prisma.TransactionScalarWhereInput[]
 }
 
-export type TransactionUncheckedUpdateManyWithoutOriginSubDistrictNestedInput = {
+export type TransactionUpdateManyWithoutOriginSubDistrictNestedInput = {
   create?: Prisma.XOR<Prisma.TransactionCreateWithoutOriginSubDistrictInput, Prisma.TransactionUncheckedCreateWithoutOriginSubDistrictInput> | Prisma.TransactionCreateWithoutOriginSubDistrictInput[] | Prisma.TransactionUncheckedCreateWithoutOriginSubDistrictInput[]
   connectOrCreate?: Prisma.TransactionCreateOrConnectWithoutOriginSubDistrictInput | Prisma.TransactionCreateOrConnectWithoutOriginSubDistrictInput[]
   upsert?: Prisma.TransactionUpsertWithWhereUniqueWithoutOriginSubDistrictInput | Prisma.TransactionUpsertWithWhereUniqueWithoutOriginSubDistrictInput[]
@@ -1104,6 +1090,20 @@ export type TransactionUncheckedUpdateManyWithoutDestSubDistrictNestedInput = {
   connect?: Prisma.TransactionWhereUniqueInput | Prisma.TransactionWhereUniqueInput[]
   update?: Prisma.TransactionUpdateWithWhereUniqueWithoutDestSubDistrictInput | Prisma.TransactionUpdateWithWhereUniqueWithoutDestSubDistrictInput[]
   updateMany?: Prisma.TransactionUpdateManyWithWhereWithoutDestSubDistrictInput | Prisma.TransactionUpdateManyWithWhereWithoutDestSubDistrictInput[]
+  deleteMany?: Prisma.TransactionScalarWhereInput | Prisma.TransactionScalarWhereInput[]
+}
+
+export type TransactionUncheckedUpdateManyWithoutOriginSubDistrictNestedInput = {
+  create?: Prisma.XOR<Prisma.TransactionCreateWithoutOriginSubDistrictInput, Prisma.TransactionUncheckedCreateWithoutOriginSubDistrictInput> | Prisma.TransactionCreateWithoutOriginSubDistrictInput[] | Prisma.TransactionUncheckedCreateWithoutOriginSubDistrictInput[]
+  connectOrCreate?: Prisma.TransactionCreateOrConnectWithoutOriginSubDistrictInput | Prisma.TransactionCreateOrConnectWithoutOriginSubDistrictInput[]
+  upsert?: Prisma.TransactionUpsertWithWhereUniqueWithoutOriginSubDistrictInput | Prisma.TransactionUpsertWithWhereUniqueWithoutOriginSubDistrictInput[]
+  createMany?: Prisma.TransactionCreateManyOriginSubDistrictInputEnvelope
+  set?: Prisma.TransactionWhereUniqueInput | Prisma.TransactionWhereUniqueInput[]
+  disconnect?: Prisma.TransactionWhereUniqueInput | Prisma.TransactionWhereUniqueInput[]
+  delete?: Prisma.TransactionWhereUniqueInput | Prisma.TransactionWhereUniqueInput[]
+  connect?: Prisma.TransactionWhereUniqueInput | Prisma.TransactionWhereUniqueInput[]
+  update?: Prisma.TransactionUpdateWithWhereUniqueWithoutOriginSubDistrictInput | Prisma.TransactionUpdateWithWhereUniqueWithoutOriginSubDistrictInput[]
+  updateMany?: Prisma.TransactionUpdateManyWithWhereWithoutOriginSubDistrictInput | Prisma.TransactionUpdateManyWithWhereWithoutOriginSubDistrictInput[]
   deleteMany?: Prisma.TransactionScalarWhereInput | Prisma.TransactionScalarWhereInput[]
 }
 
@@ -1237,15 +1237,15 @@ export type TransactionCreateWithoutUserInput = {
   note: string
   status: $Enums.TransactionStatus
   createdAt?: Date | string
-  updatedAt?: Date | string
   deletedAt?: Date | string | null
+  updatedAt?: Date | string
   transactionDetails?: Prisma.TransactionDetailCreateNestedManyWithoutTransactionInput
+  bankAccount: Prisma.BankAccountCreateNestedOneWithoutTransactionsInput
   customer: Prisma.CustomerCreateNestedOneWithoutTransactionsInput
+  destSubDistrict: Prisma.SubDistrictCreateNestedOneWithoutDestTransactionsInput
+  originSubDistrict: Prisma.SubDistrictCreateNestedOneWithoutOriginTransactionsInput
   tripPrice: Prisma.TripPriceCreateNestedOneWithoutTransactionsInput
   vehicle: Prisma.VehicleCreateNestedOneWithoutTransactionsInput
-  bankAccount: Prisma.BankAccountCreateNestedOneWithoutTransactionsInput
-  originSubDistrict: Prisma.SubDistrictCreateNestedOneWithoutOriginTransactionsInput
-  destSubDistrict: Prisma.SubDistrictCreateNestedOneWithoutDestTransactionsInput
 }
 
 export type TransactionUncheckedCreateWithoutUserInput = {
@@ -1274,8 +1274,8 @@ export type TransactionUncheckedCreateWithoutUserInput = {
   vehicleId: string
   bankAccountId: string
   createdAt?: Date | string
-  updatedAt?: Date | string
   deletedAt?: Date | string | null
+  updatedAt?: Date | string
   transactionDetails?: Prisma.TransactionDetailUncheckedCreateNestedManyWithoutTransactionInput
 }
 
@@ -1335,8 +1335,8 @@ export type TransactionScalarWhereInput = {
   vehicleId?: Prisma.UuidFilter<"Transaction"> | string
   bankAccountId?: Prisma.UuidFilter<"Transaction"> | string
   createdAt?: Prisma.DateTimeFilter<"Transaction"> | Date | string
-  updatedAt?: Prisma.DateTimeFilter<"Transaction"> | Date | string
   deletedAt?: Prisma.DateTimeNullableFilter<"Transaction"> | Date | string | null
+  updatedAt?: Prisma.DateTimeFilter<"Transaction"> | Date | string
 }
 
 export type TransactionCreateWithoutBankAccountInput = {
@@ -1359,15 +1359,15 @@ export type TransactionCreateWithoutBankAccountInput = {
   note: string
   status: $Enums.TransactionStatus
   createdAt?: Date | string
-  updatedAt?: Date | string
   deletedAt?: Date | string | null
+  updatedAt?: Date | string
   transactionDetails?: Prisma.TransactionDetailCreateNestedManyWithoutTransactionInput
-  user: Prisma.UserCreateNestedOneWithoutTransactionsInput
   customer: Prisma.CustomerCreateNestedOneWithoutTransactionsInput
-  tripPrice: Prisma.TripPriceCreateNestedOneWithoutTransactionsInput
-  vehicle: Prisma.VehicleCreateNestedOneWithoutTransactionsInput
-  originSubDistrict: Prisma.SubDistrictCreateNestedOneWithoutOriginTransactionsInput
   destSubDistrict: Prisma.SubDistrictCreateNestedOneWithoutDestTransactionsInput
+  originSubDistrict: Prisma.SubDistrictCreateNestedOneWithoutOriginTransactionsInput
+  tripPrice: Prisma.TripPriceCreateNestedOneWithoutTransactionsInput
+  user: Prisma.UserCreateNestedOneWithoutTransactionsInput
+  vehicle: Prisma.VehicleCreateNestedOneWithoutTransactionsInput
 }
 
 export type TransactionUncheckedCreateWithoutBankAccountInput = {
@@ -1396,8 +1396,8 @@ export type TransactionUncheckedCreateWithoutBankAccountInput = {
   destSubDistrictId: string
   vehicleId: string
   createdAt?: Date | string
-  updatedAt?: Date | string
   deletedAt?: Date | string | null
+  updatedAt?: Date | string
   transactionDetails?: Prisma.TransactionDetailUncheckedCreateNestedManyWithoutTransactionInput
 }
 
@@ -1447,15 +1447,15 @@ export type TransactionCreateWithoutCustomerInput = {
   note: string
   status: $Enums.TransactionStatus
   createdAt?: Date | string
-  updatedAt?: Date | string
   deletedAt?: Date | string | null
+  updatedAt?: Date | string
   transactionDetails?: Prisma.TransactionDetailCreateNestedManyWithoutTransactionInput
-  user: Prisma.UserCreateNestedOneWithoutTransactionsInput
-  tripPrice: Prisma.TripPriceCreateNestedOneWithoutTransactionsInput
-  vehicle: Prisma.VehicleCreateNestedOneWithoutTransactionsInput
   bankAccount: Prisma.BankAccountCreateNestedOneWithoutTransactionsInput
-  originSubDistrict: Prisma.SubDistrictCreateNestedOneWithoutOriginTransactionsInput
   destSubDistrict: Prisma.SubDistrictCreateNestedOneWithoutDestTransactionsInput
+  originSubDistrict: Prisma.SubDistrictCreateNestedOneWithoutOriginTransactionsInput
+  tripPrice: Prisma.TripPriceCreateNestedOneWithoutTransactionsInput
+  user: Prisma.UserCreateNestedOneWithoutTransactionsInput
+  vehicle: Prisma.VehicleCreateNestedOneWithoutTransactionsInput
 }
 
 export type TransactionUncheckedCreateWithoutCustomerInput = {
@@ -1484,8 +1484,8 @@ export type TransactionUncheckedCreateWithoutCustomerInput = {
   vehicleId: string
   bankAccountId: string
   createdAt?: Date | string
-  updatedAt?: Date | string
   deletedAt?: Date | string | null
+  updatedAt?: Date | string
   transactionDetails?: Prisma.TransactionDetailUncheckedCreateNestedManyWithoutTransactionInput
 }
 
@@ -1515,78 +1515,6 @@ export type TransactionUpdateManyWithWhereWithoutCustomerInput = {
   data: Prisma.XOR<Prisma.TransactionUpdateManyMutationInput, Prisma.TransactionUncheckedUpdateManyWithoutCustomerInput>
 }
 
-export type TransactionCreateWithoutOriginSubDistrictInput = {
-  id?: string
-  name: string
-  tripPriceAmount?: string | null
-  vehiclePlate?: string | null
-  vehicleType?: string | null
-  vehicleCapacity?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
-  transactionCapacity?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
-  transactionItems?: string | null
-  originDistrict?: string | null
-  destinationDistrict?: string | null
-  bankAccountNum?: string | null
-  doNumber?: string | null
-  doDate?: Date | string | null
-  doActualDate?: Date | string | null
-  destAddress?: string | null
-  customerName?: string | null
-  note: string
-  status: $Enums.TransactionStatus
-  createdAt?: Date | string
-  updatedAt?: Date | string
-  deletedAt?: Date | string | null
-  transactionDetails?: Prisma.TransactionDetailCreateNestedManyWithoutTransactionInput
-  user: Prisma.UserCreateNestedOneWithoutTransactionsInput
-  customer: Prisma.CustomerCreateNestedOneWithoutTransactionsInput
-  tripPrice: Prisma.TripPriceCreateNestedOneWithoutTransactionsInput
-  vehicle: Prisma.VehicleCreateNestedOneWithoutTransactionsInput
-  bankAccount: Prisma.BankAccountCreateNestedOneWithoutTransactionsInput
-  destSubDistrict: Prisma.SubDistrictCreateNestedOneWithoutDestTransactionsInput
-}
-
-export type TransactionUncheckedCreateWithoutOriginSubDistrictInput = {
-  id?: string
-  name: string
-  tripPriceAmount?: string | null
-  vehiclePlate?: string | null
-  vehicleType?: string | null
-  vehicleCapacity?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
-  transactionCapacity?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
-  transactionItems?: string | null
-  originDistrict?: string | null
-  destinationDistrict?: string | null
-  bankAccountNum?: string | null
-  doNumber?: string | null
-  doDate?: Date | string | null
-  doActualDate?: Date | string | null
-  destAddress?: string | null
-  customerName?: string | null
-  note: string
-  status: $Enums.TransactionStatus
-  userId: string
-  customerId: string
-  tripPriceId: string
-  destSubDistrictId: string
-  vehicleId: string
-  bankAccountId: string
-  createdAt?: Date | string
-  updatedAt?: Date | string
-  deletedAt?: Date | string | null
-  transactionDetails?: Prisma.TransactionDetailUncheckedCreateNestedManyWithoutTransactionInput
-}
-
-export type TransactionCreateOrConnectWithoutOriginSubDistrictInput = {
-  where: Prisma.TransactionWhereUniqueInput
-  create: Prisma.XOR<Prisma.TransactionCreateWithoutOriginSubDistrictInput, Prisma.TransactionUncheckedCreateWithoutOriginSubDistrictInput>
-}
-
-export type TransactionCreateManyOriginSubDistrictInputEnvelope = {
-  data: Prisma.TransactionCreateManyOriginSubDistrictInput | Prisma.TransactionCreateManyOriginSubDistrictInput[]
-  skipDuplicates?: boolean
-}
-
 export type TransactionCreateWithoutDestSubDistrictInput = {
   id?: string
   name: string
@@ -1607,15 +1535,15 @@ export type TransactionCreateWithoutDestSubDistrictInput = {
   note: string
   status: $Enums.TransactionStatus
   createdAt?: Date | string
-  updatedAt?: Date | string
   deletedAt?: Date | string | null
+  updatedAt?: Date | string
   transactionDetails?: Prisma.TransactionDetailCreateNestedManyWithoutTransactionInput
-  user: Prisma.UserCreateNestedOneWithoutTransactionsInput
-  customer: Prisma.CustomerCreateNestedOneWithoutTransactionsInput
-  tripPrice: Prisma.TripPriceCreateNestedOneWithoutTransactionsInput
-  vehicle: Prisma.VehicleCreateNestedOneWithoutTransactionsInput
   bankAccount: Prisma.BankAccountCreateNestedOneWithoutTransactionsInput
+  customer: Prisma.CustomerCreateNestedOneWithoutTransactionsInput
   originSubDistrict: Prisma.SubDistrictCreateNestedOneWithoutOriginTransactionsInput
+  tripPrice: Prisma.TripPriceCreateNestedOneWithoutTransactionsInput
+  user: Prisma.UserCreateNestedOneWithoutTransactionsInput
+  vehicle: Prisma.VehicleCreateNestedOneWithoutTransactionsInput
 }
 
 export type TransactionUncheckedCreateWithoutDestSubDistrictInput = {
@@ -1644,8 +1572,8 @@ export type TransactionUncheckedCreateWithoutDestSubDistrictInput = {
   vehicleId: string
   bankAccountId: string
   createdAt?: Date | string
-  updatedAt?: Date | string
   deletedAt?: Date | string | null
+  updatedAt?: Date | string
   transactionDetails?: Prisma.TransactionDetailUncheckedCreateNestedManyWithoutTransactionInput
 }
 
@@ -1659,20 +1587,76 @@ export type TransactionCreateManyDestSubDistrictInputEnvelope = {
   skipDuplicates?: boolean
 }
 
-export type TransactionUpsertWithWhereUniqueWithoutOriginSubDistrictInput = {
+export type TransactionCreateWithoutOriginSubDistrictInput = {
+  id?: string
+  name: string
+  tripPriceAmount?: string | null
+  vehiclePlate?: string | null
+  vehicleType?: string | null
+  vehicleCapacity?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  transactionCapacity?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  transactionItems?: string | null
+  originDistrict?: string | null
+  destinationDistrict?: string | null
+  bankAccountNum?: string | null
+  doNumber?: string | null
+  doDate?: Date | string | null
+  doActualDate?: Date | string | null
+  destAddress?: string | null
+  customerName?: string | null
+  note: string
+  status: $Enums.TransactionStatus
+  createdAt?: Date | string
+  deletedAt?: Date | string | null
+  updatedAt?: Date | string
+  transactionDetails?: Prisma.TransactionDetailCreateNestedManyWithoutTransactionInput
+  bankAccount: Prisma.BankAccountCreateNestedOneWithoutTransactionsInput
+  customer: Prisma.CustomerCreateNestedOneWithoutTransactionsInput
+  destSubDistrict: Prisma.SubDistrictCreateNestedOneWithoutDestTransactionsInput
+  tripPrice: Prisma.TripPriceCreateNestedOneWithoutTransactionsInput
+  user: Prisma.UserCreateNestedOneWithoutTransactionsInput
+  vehicle: Prisma.VehicleCreateNestedOneWithoutTransactionsInput
+}
+
+export type TransactionUncheckedCreateWithoutOriginSubDistrictInput = {
+  id?: string
+  name: string
+  tripPriceAmount?: string | null
+  vehiclePlate?: string | null
+  vehicleType?: string | null
+  vehicleCapacity?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  transactionCapacity?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  transactionItems?: string | null
+  originDistrict?: string | null
+  destinationDistrict?: string | null
+  bankAccountNum?: string | null
+  doNumber?: string | null
+  doDate?: Date | string | null
+  doActualDate?: Date | string | null
+  destAddress?: string | null
+  customerName?: string | null
+  note: string
+  status: $Enums.TransactionStatus
+  userId: string
+  customerId: string
+  tripPriceId: string
+  destSubDistrictId: string
+  vehicleId: string
+  bankAccountId: string
+  createdAt?: Date | string
+  deletedAt?: Date | string | null
+  updatedAt?: Date | string
+  transactionDetails?: Prisma.TransactionDetailUncheckedCreateNestedManyWithoutTransactionInput
+}
+
+export type TransactionCreateOrConnectWithoutOriginSubDistrictInput = {
   where: Prisma.TransactionWhereUniqueInput
-  update: Prisma.XOR<Prisma.TransactionUpdateWithoutOriginSubDistrictInput, Prisma.TransactionUncheckedUpdateWithoutOriginSubDistrictInput>
   create: Prisma.XOR<Prisma.TransactionCreateWithoutOriginSubDistrictInput, Prisma.TransactionUncheckedCreateWithoutOriginSubDistrictInput>
 }
 
-export type TransactionUpdateWithWhereUniqueWithoutOriginSubDistrictInput = {
-  where: Prisma.TransactionWhereUniqueInput
-  data: Prisma.XOR<Prisma.TransactionUpdateWithoutOriginSubDistrictInput, Prisma.TransactionUncheckedUpdateWithoutOriginSubDistrictInput>
-}
-
-export type TransactionUpdateManyWithWhereWithoutOriginSubDistrictInput = {
-  where: Prisma.TransactionScalarWhereInput
-  data: Prisma.XOR<Prisma.TransactionUpdateManyMutationInput, Prisma.TransactionUncheckedUpdateManyWithoutOriginSubDistrictInput>
+export type TransactionCreateManyOriginSubDistrictInputEnvelope = {
+  data: Prisma.TransactionCreateManyOriginSubDistrictInput | Prisma.TransactionCreateManyOriginSubDistrictInput[]
+  skipDuplicates?: boolean
 }
 
 export type TransactionUpsertWithWhereUniqueWithoutDestSubDistrictInput = {
@@ -1689,6 +1673,22 @@ export type TransactionUpdateWithWhereUniqueWithoutDestSubDistrictInput = {
 export type TransactionUpdateManyWithWhereWithoutDestSubDistrictInput = {
   where: Prisma.TransactionScalarWhereInput
   data: Prisma.XOR<Prisma.TransactionUpdateManyMutationInput, Prisma.TransactionUncheckedUpdateManyWithoutDestSubDistrictInput>
+}
+
+export type TransactionUpsertWithWhereUniqueWithoutOriginSubDistrictInput = {
+  where: Prisma.TransactionWhereUniqueInput
+  update: Prisma.XOR<Prisma.TransactionUpdateWithoutOriginSubDistrictInput, Prisma.TransactionUncheckedUpdateWithoutOriginSubDistrictInput>
+  create: Prisma.XOR<Prisma.TransactionCreateWithoutOriginSubDistrictInput, Prisma.TransactionUncheckedCreateWithoutOriginSubDistrictInput>
+}
+
+export type TransactionUpdateWithWhereUniqueWithoutOriginSubDistrictInput = {
+  where: Prisma.TransactionWhereUniqueInput
+  data: Prisma.XOR<Prisma.TransactionUpdateWithoutOriginSubDistrictInput, Prisma.TransactionUncheckedUpdateWithoutOriginSubDistrictInput>
+}
+
+export type TransactionUpdateManyWithWhereWithoutOriginSubDistrictInput = {
+  where: Prisma.TransactionScalarWhereInput
+  data: Prisma.XOR<Prisma.TransactionUpdateManyMutationInput, Prisma.TransactionUncheckedUpdateManyWithoutOriginSubDistrictInput>
 }
 
 export type TransactionCreateWithoutTransactionDetailsInput = {
@@ -1711,15 +1711,15 @@ export type TransactionCreateWithoutTransactionDetailsInput = {
   note: string
   status: $Enums.TransactionStatus
   createdAt?: Date | string
-  updatedAt?: Date | string
   deletedAt?: Date | string | null
-  user: Prisma.UserCreateNestedOneWithoutTransactionsInput
-  customer: Prisma.CustomerCreateNestedOneWithoutTransactionsInput
-  tripPrice: Prisma.TripPriceCreateNestedOneWithoutTransactionsInput
-  vehicle: Prisma.VehicleCreateNestedOneWithoutTransactionsInput
+  updatedAt?: Date | string
   bankAccount: Prisma.BankAccountCreateNestedOneWithoutTransactionsInput
-  originSubDistrict: Prisma.SubDistrictCreateNestedOneWithoutOriginTransactionsInput
+  customer: Prisma.CustomerCreateNestedOneWithoutTransactionsInput
   destSubDistrict: Prisma.SubDistrictCreateNestedOneWithoutDestTransactionsInput
+  originSubDistrict: Prisma.SubDistrictCreateNestedOneWithoutOriginTransactionsInput
+  tripPrice: Prisma.TripPriceCreateNestedOneWithoutTransactionsInput
+  user: Prisma.UserCreateNestedOneWithoutTransactionsInput
+  vehicle: Prisma.VehicleCreateNestedOneWithoutTransactionsInput
 }
 
 export type TransactionUncheckedCreateWithoutTransactionDetailsInput = {
@@ -1749,8 +1749,8 @@ export type TransactionUncheckedCreateWithoutTransactionDetailsInput = {
   vehicleId: string
   bankAccountId: string
   createdAt?: Date | string
-  updatedAt?: Date | string
   deletedAt?: Date | string | null
+  updatedAt?: Date | string
 }
 
 export type TransactionCreateOrConnectWithoutTransactionDetailsInput = {
@@ -1789,15 +1789,15 @@ export type TransactionUpdateWithoutTransactionDetailsInput = {
   note?: Prisma.StringFieldUpdateOperationsInput | string
   status?: Prisma.EnumTransactionStatusFieldUpdateOperationsInput | $Enums.TransactionStatus
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  user?: Prisma.UserUpdateOneRequiredWithoutTransactionsNestedInput
-  customer?: Prisma.CustomerUpdateOneRequiredWithoutTransactionsNestedInput
-  tripPrice?: Prisma.TripPriceUpdateOneRequiredWithoutTransactionsNestedInput
-  vehicle?: Prisma.VehicleUpdateOneRequiredWithoutTransactionsNestedInput
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   bankAccount?: Prisma.BankAccountUpdateOneRequiredWithoutTransactionsNestedInput
-  originSubDistrict?: Prisma.SubDistrictUpdateOneRequiredWithoutOriginTransactionsNestedInput
+  customer?: Prisma.CustomerUpdateOneRequiredWithoutTransactionsNestedInput
   destSubDistrict?: Prisma.SubDistrictUpdateOneRequiredWithoutDestTransactionsNestedInput
+  originSubDistrict?: Prisma.SubDistrictUpdateOneRequiredWithoutOriginTransactionsNestedInput
+  tripPrice?: Prisma.TripPriceUpdateOneRequiredWithoutTransactionsNestedInput
+  user?: Prisma.UserUpdateOneRequiredWithoutTransactionsNestedInput
+  vehicle?: Prisma.VehicleUpdateOneRequiredWithoutTransactionsNestedInput
 }
 
 export type TransactionUncheckedUpdateWithoutTransactionDetailsInput = {
@@ -1827,8 +1827,8 @@ export type TransactionUncheckedUpdateWithoutTransactionDetailsInput = {
   vehicleId?: Prisma.StringFieldUpdateOperationsInput | string
   bankAccountId?: Prisma.StringFieldUpdateOperationsInput | string
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
 }
 
 export type TransactionCreateWithoutTripPriceInput = {
@@ -1851,15 +1851,15 @@ export type TransactionCreateWithoutTripPriceInput = {
   note: string
   status: $Enums.TransactionStatus
   createdAt?: Date | string
-  updatedAt?: Date | string
   deletedAt?: Date | string | null
+  updatedAt?: Date | string
   transactionDetails?: Prisma.TransactionDetailCreateNestedManyWithoutTransactionInput
-  user: Prisma.UserCreateNestedOneWithoutTransactionsInput
-  customer: Prisma.CustomerCreateNestedOneWithoutTransactionsInput
-  vehicle: Prisma.VehicleCreateNestedOneWithoutTransactionsInput
   bankAccount: Prisma.BankAccountCreateNestedOneWithoutTransactionsInput
-  originSubDistrict: Prisma.SubDistrictCreateNestedOneWithoutOriginTransactionsInput
+  customer: Prisma.CustomerCreateNestedOneWithoutTransactionsInput
   destSubDistrict: Prisma.SubDistrictCreateNestedOneWithoutDestTransactionsInput
+  originSubDistrict: Prisma.SubDistrictCreateNestedOneWithoutOriginTransactionsInput
+  user: Prisma.UserCreateNestedOneWithoutTransactionsInput
+  vehicle: Prisma.VehicleCreateNestedOneWithoutTransactionsInput
 }
 
 export type TransactionUncheckedCreateWithoutTripPriceInput = {
@@ -1888,8 +1888,8 @@ export type TransactionUncheckedCreateWithoutTripPriceInput = {
   vehicleId: string
   bankAccountId: string
   createdAt?: Date | string
-  updatedAt?: Date | string
   deletedAt?: Date | string | null
+  updatedAt?: Date | string
   transactionDetails?: Prisma.TransactionDetailUncheckedCreateNestedManyWithoutTransactionInput
 }
 
@@ -1939,15 +1939,15 @@ export type TransactionCreateWithoutVehicleInput = {
   note: string
   status: $Enums.TransactionStatus
   createdAt?: Date | string
-  updatedAt?: Date | string
   deletedAt?: Date | string | null
+  updatedAt?: Date | string
   transactionDetails?: Prisma.TransactionDetailCreateNestedManyWithoutTransactionInput
-  user: Prisma.UserCreateNestedOneWithoutTransactionsInput
-  customer: Prisma.CustomerCreateNestedOneWithoutTransactionsInput
-  tripPrice: Prisma.TripPriceCreateNestedOneWithoutTransactionsInput
   bankAccount: Prisma.BankAccountCreateNestedOneWithoutTransactionsInput
-  originSubDistrict: Prisma.SubDistrictCreateNestedOneWithoutOriginTransactionsInput
+  customer: Prisma.CustomerCreateNestedOneWithoutTransactionsInput
   destSubDistrict: Prisma.SubDistrictCreateNestedOneWithoutDestTransactionsInput
+  originSubDistrict: Prisma.SubDistrictCreateNestedOneWithoutOriginTransactionsInput
+  tripPrice: Prisma.TripPriceCreateNestedOneWithoutTransactionsInput
+  user: Prisma.UserCreateNestedOneWithoutTransactionsInput
 }
 
 export type TransactionUncheckedCreateWithoutVehicleInput = {
@@ -1976,8 +1976,8 @@ export type TransactionUncheckedCreateWithoutVehicleInput = {
   destSubDistrictId: string
   bankAccountId: string
   createdAt?: Date | string
-  updatedAt?: Date | string
   deletedAt?: Date | string | null
+  updatedAt?: Date | string
   transactionDetails?: Prisma.TransactionDetailUncheckedCreateNestedManyWithoutTransactionInput
 }
 
@@ -2033,8 +2033,8 @@ export type TransactionCreateManyUserInput = {
   vehicleId: string
   bankAccountId: string
   createdAt?: Date | string
-  updatedAt?: Date | string
   deletedAt?: Date | string | null
+  updatedAt?: Date | string
 }
 
 export type TransactionUpdateWithoutUserInput = {
@@ -2057,15 +2057,15 @@ export type TransactionUpdateWithoutUserInput = {
   note?: Prisma.StringFieldUpdateOperationsInput | string
   status?: Prisma.EnumTransactionStatusFieldUpdateOperationsInput | $Enums.TransactionStatus
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   transactionDetails?: Prisma.TransactionDetailUpdateManyWithoutTransactionNestedInput
+  bankAccount?: Prisma.BankAccountUpdateOneRequiredWithoutTransactionsNestedInput
   customer?: Prisma.CustomerUpdateOneRequiredWithoutTransactionsNestedInput
+  destSubDistrict?: Prisma.SubDistrictUpdateOneRequiredWithoutDestTransactionsNestedInput
+  originSubDistrict?: Prisma.SubDistrictUpdateOneRequiredWithoutOriginTransactionsNestedInput
   tripPrice?: Prisma.TripPriceUpdateOneRequiredWithoutTransactionsNestedInput
   vehicle?: Prisma.VehicleUpdateOneRequiredWithoutTransactionsNestedInput
-  bankAccount?: Prisma.BankAccountUpdateOneRequiredWithoutTransactionsNestedInput
-  originSubDistrict?: Prisma.SubDistrictUpdateOneRequiredWithoutOriginTransactionsNestedInput
-  destSubDistrict?: Prisma.SubDistrictUpdateOneRequiredWithoutDestTransactionsNestedInput
 }
 
 export type TransactionUncheckedUpdateWithoutUserInput = {
@@ -2094,8 +2094,8 @@ export type TransactionUncheckedUpdateWithoutUserInput = {
   vehicleId?: Prisma.StringFieldUpdateOperationsInput | string
   bankAccountId?: Prisma.StringFieldUpdateOperationsInput | string
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   transactionDetails?: Prisma.TransactionDetailUncheckedUpdateManyWithoutTransactionNestedInput
 }
 
@@ -2125,8 +2125,8 @@ export type TransactionUncheckedUpdateManyWithoutUserInput = {
   vehicleId?: Prisma.StringFieldUpdateOperationsInput | string
   bankAccountId?: Prisma.StringFieldUpdateOperationsInput | string
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
 }
 
 export type TransactionCreateManyBankAccountInput = {
@@ -2155,8 +2155,8 @@ export type TransactionCreateManyBankAccountInput = {
   destSubDistrictId: string
   vehicleId: string
   createdAt?: Date | string
-  updatedAt?: Date | string
   deletedAt?: Date | string | null
+  updatedAt?: Date | string
 }
 
 export type TransactionUpdateWithoutBankAccountInput = {
@@ -2179,15 +2179,15 @@ export type TransactionUpdateWithoutBankAccountInput = {
   note?: Prisma.StringFieldUpdateOperationsInput | string
   status?: Prisma.EnumTransactionStatusFieldUpdateOperationsInput | $Enums.TransactionStatus
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   transactionDetails?: Prisma.TransactionDetailUpdateManyWithoutTransactionNestedInput
-  user?: Prisma.UserUpdateOneRequiredWithoutTransactionsNestedInput
   customer?: Prisma.CustomerUpdateOneRequiredWithoutTransactionsNestedInput
-  tripPrice?: Prisma.TripPriceUpdateOneRequiredWithoutTransactionsNestedInput
-  vehicle?: Prisma.VehicleUpdateOneRequiredWithoutTransactionsNestedInput
-  originSubDistrict?: Prisma.SubDistrictUpdateOneRequiredWithoutOriginTransactionsNestedInput
   destSubDistrict?: Prisma.SubDistrictUpdateOneRequiredWithoutDestTransactionsNestedInput
+  originSubDistrict?: Prisma.SubDistrictUpdateOneRequiredWithoutOriginTransactionsNestedInput
+  tripPrice?: Prisma.TripPriceUpdateOneRequiredWithoutTransactionsNestedInput
+  user?: Prisma.UserUpdateOneRequiredWithoutTransactionsNestedInput
+  vehicle?: Prisma.VehicleUpdateOneRequiredWithoutTransactionsNestedInput
 }
 
 export type TransactionUncheckedUpdateWithoutBankAccountInput = {
@@ -2216,8 +2216,8 @@ export type TransactionUncheckedUpdateWithoutBankAccountInput = {
   destSubDistrictId?: Prisma.StringFieldUpdateOperationsInput | string
   vehicleId?: Prisma.StringFieldUpdateOperationsInput | string
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   transactionDetails?: Prisma.TransactionDetailUncheckedUpdateManyWithoutTransactionNestedInput
 }
 
@@ -2247,8 +2247,8 @@ export type TransactionUncheckedUpdateManyWithoutBankAccountInput = {
   destSubDistrictId?: Prisma.StringFieldUpdateOperationsInput | string
   vehicleId?: Prisma.StringFieldUpdateOperationsInput | string
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
 }
 
 export type TransactionCreateManyCustomerInput = {
@@ -2277,8 +2277,8 @@ export type TransactionCreateManyCustomerInput = {
   vehicleId: string
   bankAccountId: string
   createdAt?: Date | string
-  updatedAt?: Date | string
   deletedAt?: Date | string | null
+  updatedAt?: Date | string
 }
 
 export type TransactionUpdateWithoutCustomerInput = {
@@ -2301,15 +2301,15 @@ export type TransactionUpdateWithoutCustomerInput = {
   note?: Prisma.StringFieldUpdateOperationsInput | string
   status?: Prisma.EnumTransactionStatusFieldUpdateOperationsInput | $Enums.TransactionStatus
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   transactionDetails?: Prisma.TransactionDetailUpdateManyWithoutTransactionNestedInput
-  user?: Prisma.UserUpdateOneRequiredWithoutTransactionsNestedInput
-  tripPrice?: Prisma.TripPriceUpdateOneRequiredWithoutTransactionsNestedInput
-  vehicle?: Prisma.VehicleUpdateOneRequiredWithoutTransactionsNestedInput
   bankAccount?: Prisma.BankAccountUpdateOneRequiredWithoutTransactionsNestedInput
-  originSubDistrict?: Prisma.SubDistrictUpdateOneRequiredWithoutOriginTransactionsNestedInput
   destSubDistrict?: Prisma.SubDistrictUpdateOneRequiredWithoutDestTransactionsNestedInput
+  originSubDistrict?: Prisma.SubDistrictUpdateOneRequiredWithoutOriginTransactionsNestedInput
+  tripPrice?: Prisma.TripPriceUpdateOneRequiredWithoutTransactionsNestedInput
+  user?: Prisma.UserUpdateOneRequiredWithoutTransactionsNestedInput
+  vehicle?: Prisma.VehicleUpdateOneRequiredWithoutTransactionsNestedInput
 }
 
 export type TransactionUncheckedUpdateWithoutCustomerInput = {
@@ -2338,8 +2338,8 @@ export type TransactionUncheckedUpdateWithoutCustomerInput = {
   vehicleId?: Prisma.StringFieldUpdateOperationsInput | string
   bankAccountId?: Prisma.StringFieldUpdateOperationsInput | string
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   transactionDetails?: Prisma.TransactionDetailUncheckedUpdateManyWithoutTransactionNestedInput
 }
 
@@ -2369,38 +2369,8 @@ export type TransactionUncheckedUpdateManyWithoutCustomerInput = {
   vehicleId?: Prisma.StringFieldUpdateOperationsInput | string
   bankAccountId?: Prisma.StringFieldUpdateOperationsInput | string
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-}
-
-export type TransactionCreateManyOriginSubDistrictInput = {
-  id?: string
-  name: string
-  tripPriceAmount?: string | null
-  vehiclePlate?: string | null
-  vehicleType?: string | null
-  vehicleCapacity?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
-  transactionCapacity?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
-  transactionItems?: string | null
-  originDistrict?: string | null
-  destinationDistrict?: string | null
-  bankAccountNum?: string | null
-  doNumber?: string | null
-  doDate?: Date | string | null
-  doActualDate?: Date | string | null
-  destAddress?: string | null
-  customerName?: string | null
-  note: string
-  status: $Enums.TransactionStatus
-  userId: string
-  customerId: string
-  tripPriceId: string
-  destSubDistrictId: string
-  vehicleId: string
-  bankAccountId: string
-  createdAt?: Date | string
-  updatedAt?: Date | string
-  deletedAt?: Date | string | null
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
 }
 
 export type TransactionCreateManyDestSubDistrictInput = {
@@ -2429,100 +2399,38 @@ export type TransactionCreateManyDestSubDistrictInput = {
   vehicleId: string
   bankAccountId: string
   createdAt?: Date | string
-  updatedAt?: Date | string
   deletedAt?: Date | string | null
+  updatedAt?: Date | string
 }
 
-export type TransactionUpdateWithoutOriginSubDistrictInput = {
-  id?: Prisma.StringFieldUpdateOperationsInput | string
-  name?: Prisma.StringFieldUpdateOperationsInput | string
-  tripPriceAmount?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  vehiclePlate?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  vehicleType?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  vehicleCapacity?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
-  transactionCapacity?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
-  transactionItems?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  originDistrict?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  destinationDistrict?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  bankAccountNum?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  doNumber?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  doDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  doActualDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  destAddress?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  customerName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  note?: Prisma.StringFieldUpdateOperationsInput | string
-  status?: Prisma.EnumTransactionStatusFieldUpdateOperationsInput | $Enums.TransactionStatus
-  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  transactionDetails?: Prisma.TransactionDetailUpdateManyWithoutTransactionNestedInput
-  user?: Prisma.UserUpdateOneRequiredWithoutTransactionsNestedInput
-  customer?: Prisma.CustomerUpdateOneRequiredWithoutTransactionsNestedInput
-  tripPrice?: Prisma.TripPriceUpdateOneRequiredWithoutTransactionsNestedInput
-  vehicle?: Prisma.VehicleUpdateOneRequiredWithoutTransactionsNestedInput
-  bankAccount?: Prisma.BankAccountUpdateOneRequiredWithoutTransactionsNestedInput
-  destSubDistrict?: Prisma.SubDistrictUpdateOneRequiredWithoutDestTransactionsNestedInput
-}
-
-export type TransactionUncheckedUpdateWithoutOriginSubDistrictInput = {
-  id?: Prisma.StringFieldUpdateOperationsInput | string
-  name?: Prisma.StringFieldUpdateOperationsInput | string
-  tripPriceAmount?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  vehiclePlate?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  vehicleType?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  vehicleCapacity?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
-  transactionCapacity?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
-  transactionItems?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  originDistrict?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  destinationDistrict?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  bankAccountNum?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  doNumber?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  doDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  doActualDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  destAddress?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  customerName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  note?: Prisma.StringFieldUpdateOperationsInput | string
-  status?: Prisma.EnumTransactionStatusFieldUpdateOperationsInput | $Enums.TransactionStatus
-  userId?: Prisma.StringFieldUpdateOperationsInput | string
-  customerId?: Prisma.StringFieldUpdateOperationsInput | string
-  tripPriceId?: Prisma.StringFieldUpdateOperationsInput | string
-  destSubDistrictId?: Prisma.StringFieldUpdateOperationsInput | string
-  vehicleId?: Prisma.StringFieldUpdateOperationsInput | string
-  bankAccountId?: Prisma.StringFieldUpdateOperationsInput | string
-  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  transactionDetails?: Prisma.TransactionDetailUncheckedUpdateManyWithoutTransactionNestedInput
-}
-
-export type TransactionUncheckedUpdateManyWithoutOriginSubDistrictInput = {
-  id?: Prisma.StringFieldUpdateOperationsInput | string
-  name?: Prisma.StringFieldUpdateOperationsInput | string
-  tripPriceAmount?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  vehiclePlate?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  vehicleType?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  vehicleCapacity?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
-  transactionCapacity?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
-  transactionItems?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  originDistrict?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  destinationDistrict?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  bankAccountNum?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  doNumber?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  doDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  doActualDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  destAddress?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  customerName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  note?: Prisma.StringFieldUpdateOperationsInput | string
-  status?: Prisma.EnumTransactionStatusFieldUpdateOperationsInput | $Enums.TransactionStatus
-  userId?: Prisma.StringFieldUpdateOperationsInput | string
-  customerId?: Prisma.StringFieldUpdateOperationsInput | string
-  tripPriceId?: Prisma.StringFieldUpdateOperationsInput | string
-  destSubDistrictId?: Prisma.StringFieldUpdateOperationsInput | string
-  vehicleId?: Prisma.StringFieldUpdateOperationsInput | string
-  bankAccountId?: Prisma.StringFieldUpdateOperationsInput | string
-  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+export type TransactionCreateManyOriginSubDistrictInput = {
+  id?: string
+  name: string
+  tripPriceAmount?: string | null
+  vehiclePlate?: string | null
+  vehicleType?: string | null
+  vehicleCapacity?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  transactionCapacity?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  transactionItems?: string | null
+  originDistrict?: string | null
+  destinationDistrict?: string | null
+  bankAccountNum?: string | null
+  doNumber?: string | null
+  doDate?: Date | string | null
+  doActualDate?: Date | string | null
+  destAddress?: string | null
+  customerName?: string | null
+  note: string
+  status: $Enums.TransactionStatus
+  userId: string
+  customerId: string
+  tripPriceId: string
+  destSubDistrictId: string
+  vehicleId: string
+  bankAccountId: string
+  createdAt?: Date | string
+  deletedAt?: Date | string | null
+  updatedAt?: Date | string
 }
 
 export type TransactionUpdateWithoutDestSubDistrictInput = {
@@ -2545,15 +2453,15 @@ export type TransactionUpdateWithoutDestSubDistrictInput = {
   note?: Prisma.StringFieldUpdateOperationsInput | string
   status?: Prisma.EnumTransactionStatusFieldUpdateOperationsInput | $Enums.TransactionStatus
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   transactionDetails?: Prisma.TransactionDetailUpdateManyWithoutTransactionNestedInput
-  user?: Prisma.UserUpdateOneRequiredWithoutTransactionsNestedInput
-  customer?: Prisma.CustomerUpdateOneRequiredWithoutTransactionsNestedInput
-  tripPrice?: Prisma.TripPriceUpdateOneRequiredWithoutTransactionsNestedInput
-  vehicle?: Prisma.VehicleUpdateOneRequiredWithoutTransactionsNestedInput
   bankAccount?: Prisma.BankAccountUpdateOneRequiredWithoutTransactionsNestedInput
+  customer?: Prisma.CustomerUpdateOneRequiredWithoutTransactionsNestedInput
   originSubDistrict?: Prisma.SubDistrictUpdateOneRequiredWithoutOriginTransactionsNestedInput
+  tripPrice?: Prisma.TripPriceUpdateOneRequiredWithoutTransactionsNestedInput
+  user?: Prisma.UserUpdateOneRequiredWithoutTransactionsNestedInput
+  vehicle?: Prisma.VehicleUpdateOneRequiredWithoutTransactionsNestedInput
 }
 
 export type TransactionUncheckedUpdateWithoutDestSubDistrictInput = {
@@ -2582,8 +2490,8 @@ export type TransactionUncheckedUpdateWithoutDestSubDistrictInput = {
   vehicleId?: Prisma.StringFieldUpdateOperationsInput | string
   bankAccountId?: Prisma.StringFieldUpdateOperationsInput | string
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   transactionDetails?: Prisma.TransactionDetailUncheckedUpdateManyWithoutTransactionNestedInput
 }
 
@@ -2613,8 +2521,100 @@ export type TransactionUncheckedUpdateManyWithoutDestSubDistrictInput = {
   vehicleId?: Prisma.StringFieldUpdateOperationsInput | string
   bankAccountId?: Prisma.StringFieldUpdateOperationsInput | string
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+}
+
+export type TransactionUpdateWithoutOriginSubDistrictInput = {
+  id?: Prisma.StringFieldUpdateOperationsInput | string
+  name?: Prisma.StringFieldUpdateOperationsInput | string
+  tripPriceAmount?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  vehiclePlate?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  vehicleType?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  vehicleCapacity?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  transactionCapacity?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  transactionItems?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  originDistrict?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  destinationDistrict?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bankAccountNum?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  doNumber?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  doDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  doActualDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  destAddress?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  customerName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  note?: Prisma.StringFieldUpdateOperationsInput | string
+  status?: Prisma.EnumTransactionStatusFieldUpdateOperationsInput | $Enums.TransactionStatus
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  transactionDetails?: Prisma.TransactionDetailUpdateManyWithoutTransactionNestedInput
+  bankAccount?: Prisma.BankAccountUpdateOneRequiredWithoutTransactionsNestedInput
+  customer?: Prisma.CustomerUpdateOneRequiredWithoutTransactionsNestedInput
+  destSubDistrict?: Prisma.SubDistrictUpdateOneRequiredWithoutDestTransactionsNestedInput
+  tripPrice?: Prisma.TripPriceUpdateOneRequiredWithoutTransactionsNestedInput
+  user?: Prisma.UserUpdateOneRequiredWithoutTransactionsNestedInput
+  vehicle?: Prisma.VehicleUpdateOneRequiredWithoutTransactionsNestedInput
+}
+
+export type TransactionUncheckedUpdateWithoutOriginSubDistrictInput = {
+  id?: Prisma.StringFieldUpdateOperationsInput | string
+  name?: Prisma.StringFieldUpdateOperationsInput | string
+  tripPriceAmount?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  vehiclePlate?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  vehicleType?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  vehicleCapacity?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  transactionCapacity?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  transactionItems?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  originDistrict?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  destinationDistrict?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bankAccountNum?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  doNumber?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  doDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  doActualDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  destAddress?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  customerName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  note?: Prisma.StringFieldUpdateOperationsInput | string
+  status?: Prisma.EnumTransactionStatusFieldUpdateOperationsInput | $Enums.TransactionStatus
+  userId?: Prisma.StringFieldUpdateOperationsInput | string
+  customerId?: Prisma.StringFieldUpdateOperationsInput | string
+  tripPriceId?: Prisma.StringFieldUpdateOperationsInput | string
+  destSubDistrictId?: Prisma.StringFieldUpdateOperationsInput | string
+  vehicleId?: Prisma.StringFieldUpdateOperationsInput | string
+  bankAccountId?: Prisma.StringFieldUpdateOperationsInput | string
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  transactionDetails?: Prisma.TransactionDetailUncheckedUpdateManyWithoutTransactionNestedInput
+}
+
+export type TransactionUncheckedUpdateManyWithoutOriginSubDistrictInput = {
+  id?: Prisma.StringFieldUpdateOperationsInput | string
+  name?: Prisma.StringFieldUpdateOperationsInput | string
+  tripPriceAmount?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  vehiclePlate?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  vehicleType?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  vehicleCapacity?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  transactionCapacity?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  transactionItems?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  originDistrict?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  destinationDistrict?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bankAccountNum?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  doNumber?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  doDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  doActualDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  destAddress?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  customerName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  note?: Prisma.StringFieldUpdateOperationsInput | string
+  status?: Prisma.EnumTransactionStatusFieldUpdateOperationsInput | $Enums.TransactionStatus
+  userId?: Prisma.StringFieldUpdateOperationsInput | string
+  customerId?: Prisma.StringFieldUpdateOperationsInput | string
+  tripPriceId?: Prisma.StringFieldUpdateOperationsInput | string
+  destSubDistrictId?: Prisma.StringFieldUpdateOperationsInput | string
+  vehicleId?: Prisma.StringFieldUpdateOperationsInput | string
+  bankAccountId?: Prisma.StringFieldUpdateOperationsInput | string
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
 }
 
 export type TransactionCreateManyTripPriceInput = {
@@ -2643,8 +2643,8 @@ export type TransactionCreateManyTripPriceInput = {
   vehicleId: string
   bankAccountId: string
   createdAt?: Date | string
-  updatedAt?: Date | string
   deletedAt?: Date | string | null
+  updatedAt?: Date | string
 }
 
 export type TransactionUpdateWithoutTripPriceInput = {
@@ -2667,15 +2667,15 @@ export type TransactionUpdateWithoutTripPriceInput = {
   note?: Prisma.StringFieldUpdateOperationsInput | string
   status?: Prisma.EnumTransactionStatusFieldUpdateOperationsInput | $Enums.TransactionStatus
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   transactionDetails?: Prisma.TransactionDetailUpdateManyWithoutTransactionNestedInput
-  user?: Prisma.UserUpdateOneRequiredWithoutTransactionsNestedInput
-  customer?: Prisma.CustomerUpdateOneRequiredWithoutTransactionsNestedInput
-  vehicle?: Prisma.VehicleUpdateOneRequiredWithoutTransactionsNestedInput
   bankAccount?: Prisma.BankAccountUpdateOneRequiredWithoutTransactionsNestedInput
-  originSubDistrict?: Prisma.SubDistrictUpdateOneRequiredWithoutOriginTransactionsNestedInput
+  customer?: Prisma.CustomerUpdateOneRequiredWithoutTransactionsNestedInput
   destSubDistrict?: Prisma.SubDistrictUpdateOneRequiredWithoutDestTransactionsNestedInput
+  originSubDistrict?: Prisma.SubDistrictUpdateOneRequiredWithoutOriginTransactionsNestedInput
+  user?: Prisma.UserUpdateOneRequiredWithoutTransactionsNestedInput
+  vehicle?: Prisma.VehicleUpdateOneRequiredWithoutTransactionsNestedInput
 }
 
 export type TransactionUncheckedUpdateWithoutTripPriceInput = {
@@ -2704,8 +2704,8 @@ export type TransactionUncheckedUpdateWithoutTripPriceInput = {
   vehicleId?: Prisma.StringFieldUpdateOperationsInput | string
   bankAccountId?: Prisma.StringFieldUpdateOperationsInput | string
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   transactionDetails?: Prisma.TransactionDetailUncheckedUpdateManyWithoutTransactionNestedInput
 }
 
@@ -2735,8 +2735,8 @@ export type TransactionUncheckedUpdateManyWithoutTripPriceInput = {
   vehicleId?: Prisma.StringFieldUpdateOperationsInput | string
   bankAccountId?: Prisma.StringFieldUpdateOperationsInput | string
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
 }
 
 export type TransactionCreateManyVehicleInput = {
@@ -2765,8 +2765,8 @@ export type TransactionCreateManyVehicleInput = {
   destSubDistrictId: string
   bankAccountId: string
   createdAt?: Date | string
-  updatedAt?: Date | string
   deletedAt?: Date | string | null
+  updatedAt?: Date | string
 }
 
 export type TransactionUpdateWithoutVehicleInput = {
@@ -2789,15 +2789,15 @@ export type TransactionUpdateWithoutVehicleInput = {
   note?: Prisma.StringFieldUpdateOperationsInput | string
   status?: Prisma.EnumTransactionStatusFieldUpdateOperationsInput | $Enums.TransactionStatus
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   transactionDetails?: Prisma.TransactionDetailUpdateManyWithoutTransactionNestedInput
-  user?: Prisma.UserUpdateOneRequiredWithoutTransactionsNestedInput
-  customer?: Prisma.CustomerUpdateOneRequiredWithoutTransactionsNestedInput
-  tripPrice?: Prisma.TripPriceUpdateOneRequiredWithoutTransactionsNestedInput
   bankAccount?: Prisma.BankAccountUpdateOneRequiredWithoutTransactionsNestedInput
-  originSubDistrict?: Prisma.SubDistrictUpdateOneRequiredWithoutOriginTransactionsNestedInput
+  customer?: Prisma.CustomerUpdateOneRequiredWithoutTransactionsNestedInput
   destSubDistrict?: Prisma.SubDistrictUpdateOneRequiredWithoutDestTransactionsNestedInput
+  originSubDistrict?: Prisma.SubDistrictUpdateOneRequiredWithoutOriginTransactionsNestedInput
+  tripPrice?: Prisma.TripPriceUpdateOneRequiredWithoutTransactionsNestedInput
+  user?: Prisma.UserUpdateOneRequiredWithoutTransactionsNestedInput
 }
 
 export type TransactionUncheckedUpdateWithoutVehicleInput = {
@@ -2826,8 +2826,8 @@ export type TransactionUncheckedUpdateWithoutVehicleInput = {
   destSubDistrictId?: Prisma.StringFieldUpdateOperationsInput | string
   bankAccountId?: Prisma.StringFieldUpdateOperationsInput | string
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   transactionDetails?: Prisma.TransactionDetailUncheckedUpdateManyWithoutTransactionNestedInput
 }
 
@@ -2857,8 +2857,8 @@ export type TransactionUncheckedUpdateManyWithoutVehicleInput = {
   destSubDistrictId?: Prisma.StringFieldUpdateOperationsInput | string
   bankAccountId?: Prisma.StringFieldUpdateOperationsInput | string
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
 }
 
 
@@ -2919,16 +2919,16 @@ export type TransactionSelect<ExtArgs extends runtime.Types.Extensions.InternalA
   vehicleId?: boolean
   bankAccountId?: boolean
   createdAt?: boolean
-  updatedAt?: boolean
   deletedAt?: boolean
+  updatedAt?: boolean
   transactionDetails?: boolean | Prisma.Transaction$transactionDetailsArgs<ExtArgs>
-  user?: boolean | Prisma.UserDefaultArgs<ExtArgs>
-  customer?: boolean | Prisma.CustomerDefaultArgs<ExtArgs>
-  tripPrice?: boolean | Prisma.TripPriceDefaultArgs<ExtArgs>
-  vehicle?: boolean | Prisma.VehicleDefaultArgs<ExtArgs>
   bankAccount?: boolean | Prisma.BankAccountDefaultArgs<ExtArgs>
-  originSubDistrict?: boolean | Prisma.SubDistrictDefaultArgs<ExtArgs>
+  customer?: boolean | Prisma.CustomerDefaultArgs<ExtArgs>
   destSubDistrict?: boolean | Prisma.SubDistrictDefaultArgs<ExtArgs>
+  originSubDistrict?: boolean | Prisma.SubDistrictDefaultArgs<ExtArgs>
+  tripPrice?: boolean | Prisma.TripPriceDefaultArgs<ExtArgs>
+  user?: boolean | Prisma.UserDefaultArgs<ExtArgs>
+  vehicle?: boolean | Prisma.VehicleDefaultArgs<ExtArgs>
   _count?: boolean | Prisma.TransactionCountOutputTypeDefaultArgs<ExtArgs>
 }, ExtArgs["result"]["transaction"]>
 
@@ -2959,15 +2959,15 @@ export type TransactionSelectCreateManyAndReturn<ExtArgs extends runtime.Types.E
   vehicleId?: boolean
   bankAccountId?: boolean
   createdAt?: boolean
-  updatedAt?: boolean
   deletedAt?: boolean
-  user?: boolean | Prisma.UserDefaultArgs<ExtArgs>
-  customer?: boolean | Prisma.CustomerDefaultArgs<ExtArgs>
-  tripPrice?: boolean | Prisma.TripPriceDefaultArgs<ExtArgs>
-  vehicle?: boolean | Prisma.VehicleDefaultArgs<ExtArgs>
+  updatedAt?: boolean
   bankAccount?: boolean | Prisma.BankAccountDefaultArgs<ExtArgs>
-  originSubDistrict?: boolean | Prisma.SubDistrictDefaultArgs<ExtArgs>
+  customer?: boolean | Prisma.CustomerDefaultArgs<ExtArgs>
   destSubDistrict?: boolean | Prisma.SubDistrictDefaultArgs<ExtArgs>
+  originSubDistrict?: boolean | Prisma.SubDistrictDefaultArgs<ExtArgs>
+  tripPrice?: boolean | Prisma.TripPriceDefaultArgs<ExtArgs>
+  user?: boolean | Prisma.UserDefaultArgs<ExtArgs>
+  vehicle?: boolean | Prisma.VehicleDefaultArgs<ExtArgs>
 }, ExtArgs["result"]["transaction"]>
 
 export type TransactionSelectUpdateManyAndReturn<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetSelect<{
@@ -2997,15 +2997,15 @@ export type TransactionSelectUpdateManyAndReturn<ExtArgs extends runtime.Types.E
   vehicleId?: boolean
   bankAccountId?: boolean
   createdAt?: boolean
-  updatedAt?: boolean
   deletedAt?: boolean
-  user?: boolean | Prisma.UserDefaultArgs<ExtArgs>
-  customer?: boolean | Prisma.CustomerDefaultArgs<ExtArgs>
-  tripPrice?: boolean | Prisma.TripPriceDefaultArgs<ExtArgs>
-  vehicle?: boolean | Prisma.VehicleDefaultArgs<ExtArgs>
+  updatedAt?: boolean
   bankAccount?: boolean | Prisma.BankAccountDefaultArgs<ExtArgs>
-  originSubDistrict?: boolean | Prisma.SubDistrictDefaultArgs<ExtArgs>
+  customer?: boolean | Prisma.CustomerDefaultArgs<ExtArgs>
   destSubDistrict?: boolean | Prisma.SubDistrictDefaultArgs<ExtArgs>
+  originSubDistrict?: boolean | Prisma.SubDistrictDefaultArgs<ExtArgs>
+  tripPrice?: boolean | Prisma.TripPriceDefaultArgs<ExtArgs>
+  user?: boolean | Prisma.UserDefaultArgs<ExtArgs>
+  vehicle?: boolean | Prisma.VehicleDefaultArgs<ExtArgs>
 }, ExtArgs["result"]["transaction"]>
 
 export type TransactionSelectScalar = {
@@ -3035,52 +3035,52 @@ export type TransactionSelectScalar = {
   vehicleId?: boolean
   bankAccountId?: boolean
   createdAt?: boolean
-  updatedAt?: boolean
   deletedAt?: boolean
+  updatedAt?: boolean
 }
 
-export type TransactionOmit<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetOmit<"id" | "name" | "tripPriceAmount" | "vehiclePlate" | "vehicleType" | "vehicleCapacity" | "transactionCapacity" | "transactionItems" | "originDistrict" | "destinationDistrict" | "bankAccountNum" | "doNumber" | "doDate" | "doActualDate" | "destAddress" | "customerName" | "note" | "status" | "userId" | "customerId" | "tripPriceId" | "originSubDistrictId" | "destSubDistrictId" | "vehicleId" | "bankAccountId" | "createdAt" | "updatedAt" | "deletedAt", ExtArgs["result"]["transaction"]>
+export type TransactionOmit<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetOmit<"id" | "name" | "tripPriceAmount" | "vehiclePlate" | "vehicleType" | "vehicleCapacity" | "transactionCapacity" | "transactionItems" | "originDistrict" | "destinationDistrict" | "bankAccountNum" | "doNumber" | "doDate" | "doActualDate" | "destAddress" | "customerName" | "note" | "status" | "userId" | "customerId" | "tripPriceId" | "originSubDistrictId" | "destSubDistrictId" | "vehicleId" | "bankAccountId" | "createdAt" | "deletedAt" | "updatedAt", ExtArgs["result"]["transaction"]>
 export type TransactionInclude<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
   transactionDetails?: boolean | Prisma.Transaction$transactionDetailsArgs<ExtArgs>
-  user?: boolean | Prisma.UserDefaultArgs<ExtArgs>
-  customer?: boolean | Prisma.CustomerDefaultArgs<ExtArgs>
-  tripPrice?: boolean | Prisma.TripPriceDefaultArgs<ExtArgs>
-  vehicle?: boolean | Prisma.VehicleDefaultArgs<ExtArgs>
   bankAccount?: boolean | Prisma.BankAccountDefaultArgs<ExtArgs>
-  originSubDistrict?: boolean | Prisma.SubDistrictDefaultArgs<ExtArgs>
+  customer?: boolean | Prisma.CustomerDefaultArgs<ExtArgs>
   destSubDistrict?: boolean | Prisma.SubDistrictDefaultArgs<ExtArgs>
+  originSubDistrict?: boolean | Prisma.SubDistrictDefaultArgs<ExtArgs>
+  tripPrice?: boolean | Prisma.TripPriceDefaultArgs<ExtArgs>
+  user?: boolean | Prisma.UserDefaultArgs<ExtArgs>
+  vehicle?: boolean | Prisma.VehicleDefaultArgs<ExtArgs>
   _count?: boolean | Prisma.TransactionCountOutputTypeDefaultArgs<ExtArgs>
 }
 export type TransactionIncludeCreateManyAndReturn<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
-  user?: boolean | Prisma.UserDefaultArgs<ExtArgs>
-  customer?: boolean | Prisma.CustomerDefaultArgs<ExtArgs>
-  tripPrice?: boolean | Prisma.TripPriceDefaultArgs<ExtArgs>
-  vehicle?: boolean | Prisma.VehicleDefaultArgs<ExtArgs>
   bankAccount?: boolean | Prisma.BankAccountDefaultArgs<ExtArgs>
-  originSubDistrict?: boolean | Prisma.SubDistrictDefaultArgs<ExtArgs>
+  customer?: boolean | Prisma.CustomerDefaultArgs<ExtArgs>
   destSubDistrict?: boolean | Prisma.SubDistrictDefaultArgs<ExtArgs>
+  originSubDistrict?: boolean | Prisma.SubDistrictDefaultArgs<ExtArgs>
+  tripPrice?: boolean | Prisma.TripPriceDefaultArgs<ExtArgs>
+  user?: boolean | Prisma.UserDefaultArgs<ExtArgs>
+  vehicle?: boolean | Prisma.VehicleDefaultArgs<ExtArgs>
 }
 export type TransactionIncludeUpdateManyAndReturn<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
-  user?: boolean | Prisma.UserDefaultArgs<ExtArgs>
-  customer?: boolean | Prisma.CustomerDefaultArgs<ExtArgs>
-  tripPrice?: boolean | Prisma.TripPriceDefaultArgs<ExtArgs>
-  vehicle?: boolean | Prisma.VehicleDefaultArgs<ExtArgs>
   bankAccount?: boolean | Prisma.BankAccountDefaultArgs<ExtArgs>
-  originSubDistrict?: boolean | Prisma.SubDistrictDefaultArgs<ExtArgs>
+  customer?: boolean | Prisma.CustomerDefaultArgs<ExtArgs>
   destSubDistrict?: boolean | Prisma.SubDistrictDefaultArgs<ExtArgs>
+  originSubDistrict?: boolean | Prisma.SubDistrictDefaultArgs<ExtArgs>
+  tripPrice?: boolean | Prisma.TripPriceDefaultArgs<ExtArgs>
+  user?: boolean | Prisma.UserDefaultArgs<ExtArgs>
+  vehicle?: boolean | Prisma.VehicleDefaultArgs<ExtArgs>
 }
 
 export type $TransactionPayload<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
   name: "Transaction"
   objects: {
     transactionDetails: Prisma.$TransactionDetailPayload<ExtArgs>[]
-    user: Prisma.$UserPayload<ExtArgs>
-    customer: Prisma.$CustomerPayload<ExtArgs>
-    tripPrice: Prisma.$TripPricePayload<ExtArgs>
-    vehicle: Prisma.$VehiclePayload<ExtArgs>
     bankAccount: Prisma.$BankAccountPayload<ExtArgs>
-    originSubDistrict: Prisma.$SubDistrictPayload<ExtArgs>
+    customer: Prisma.$CustomerPayload<ExtArgs>
     destSubDistrict: Prisma.$SubDistrictPayload<ExtArgs>
+    originSubDistrict: Prisma.$SubDistrictPayload<ExtArgs>
+    tripPrice: Prisma.$TripPricePayload<ExtArgs>
+    user: Prisma.$UserPayload<ExtArgs>
+    vehicle: Prisma.$VehiclePayload<ExtArgs>
   }
   scalars: runtime.Types.Extensions.GetPayloadResult<{
     id: string
@@ -3109,8 +3109,8 @@ export type $TransactionPayload<ExtArgs extends runtime.Types.Extensions.Interna
     vehicleId: string
     bankAccountId: string
     createdAt: Date
-    updatedAt: Date
     deletedAt: Date | null
+    updatedAt: Date
   }, ExtArgs["result"]["transaction"]>
   composites: {}
 }
@@ -3506,13 +3506,13 @@ readonly fields: TransactionFieldRefs;
 export interface Prisma__TransactionClient<T, Null = never, ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs, GlobalOmitOptions = {}> extends Prisma.PrismaPromise<T> {
   readonly [Symbol.toStringTag]: "PrismaPromise"
   transactionDetails<T extends Prisma.Transaction$transactionDetailsArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.Transaction$transactionDetailsArgs<ExtArgs>>): Prisma.PrismaPromise<runtime.Types.Result.GetResult<Prisma.$TransactionDetailPayload<ExtArgs>, T, "findMany", GlobalOmitOptions> | Null>
-  user<T extends Prisma.UserDefaultArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.UserDefaultArgs<ExtArgs>>): Prisma.Prisma__UserClient<runtime.Types.Result.GetResult<Prisma.$UserPayload<ExtArgs>, T, "findUniqueOrThrow", GlobalOmitOptions> | Null, Null, ExtArgs, GlobalOmitOptions>
-  customer<T extends Prisma.CustomerDefaultArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.CustomerDefaultArgs<ExtArgs>>): Prisma.Prisma__CustomerClient<runtime.Types.Result.GetResult<Prisma.$CustomerPayload<ExtArgs>, T, "findUniqueOrThrow", GlobalOmitOptions> | Null, Null, ExtArgs, GlobalOmitOptions>
-  tripPrice<T extends Prisma.TripPriceDefaultArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.TripPriceDefaultArgs<ExtArgs>>): Prisma.Prisma__TripPriceClient<runtime.Types.Result.GetResult<Prisma.$TripPricePayload<ExtArgs>, T, "findUniqueOrThrow", GlobalOmitOptions> | Null, Null, ExtArgs, GlobalOmitOptions>
-  vehicle<T extends Prisma.VehicleDefaultArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.VehicleDefaultArgs<ExtArgs>>): Prisma.Prisma__VehicleClient<runtime.Types.Result.GetResult<Prisma.$VehiclePayload<ExtArgs>, T, "findUniqueOrThrow", GlobalOmitOptions> | Null, Null, ExtArgs, GlobalOmitOptions>
   bankAccount<T extends Prisma.BankAccountDefaultArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.BankAccountDefaultArgs<ExtArgs>>): Prisma.Prisma__BankAccountClient<runtime.Types.Result.GetResult<Prisma.$BankAccountPayload<ExtArgs>, T, "findUniqueOrThrow", GlobalOmitOptions> | Null, Null, ExtArgs, GlobalOmitOptions>
-  originSubDistrict<T extends Prisma.SubDistrictDefaultArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.SubDistrictDefaultArgs<ExtArgs>>): Prisma.Prisma__SubDistrictClient<runtime.Types.Result.GetResult<Prisma.$SubDistrictPayload<ExtArgs>, T, "findUniqueOrThrow", GlobalOmitOptions> | Null, Null, ExtArgs, GlobalOmitOptions>
+  customer<T extends Prisma.CustomerDefaultArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.CustomerDefaultArgs<ExtArgs>>): Prisma.Prisma__CustomerClient<runtime.Types.Result.GetResult<Prisma.$CustomerPayload<ExtArgs>, T, "findUniqueOrThrow", GlobalOmitOptions> | Null, Null, ExtArgs, GlobalOmitOptions>
   destSubDistrict<T extends Prisma.SubDistrictDefaultArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.SubDistrictDefaultArgs<ExtArgs>>): Prisma.Prisma__SubDistrictClient<runtime.Types.Result.GetResult<Prisma.$SubDistrictPayload<ExtArgs>, T, "findUniqueOrThrow", GlobalOmitOptions> | Null, Null, ExtArgs, GlobalOmitOptions>
+  originSubDistrict<T extends Prisma.SubDistrictDefaultArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.SubDistrictDefaultArgs<ExtArgs>>): Prisma.Prisma__SubDistrictClient<runtime.Types.Result.GetResult<Prisma.$SubDistrictPayload<ExtArgs>, T, "findUniqueOrThrow", GlobalOmitOptions> | Null, Null, ExtArgs, GlobalOmitOptions>
+  tripPrice<T extends Prisma.TripPriceDefaultArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.TripPriceDefaultArgs<ExtArgs>>): Prisma.Prisma__TripPriceClient<runtime.Types.Result.GetResult<Prisma.$TripPricePayload<ExtArgs>, T, "findUniqueOrThrow", GlobalOmitOptions> | Null, Null, ExtArgs, GlobalOmitOptions>
+  user<T extends Prisma.UserDefaultArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.UserDefaultArgs<ExtArgs>>): Prisma.Prisma__UserClient<runtime.Types.Result.GetResult<Prisma.$UserPayload<ExtArgs>, T, "findUniqueOrThrow", GlobalOmitOptions> | Null, Null, ExtArgs, GlobalOmitOptions>
+  vehicle<T extends Prisma.VehicleDefaultArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.VehicleDefaultArgs<ExtArgs>>): Prisma.Prisma__VehicleClient<runtime.Types.Result.GetResult<Prisma.$VehiclePayload<ExtArgs>, T, "findUniqueOrThrow", GlobalOmitOptions> | Null, Null, ExtArgs, GlobalOmitOptions>
   /**
    * Attaches callbacks for the resolution and/or rejection of the Promise.
    * @param onfulfilled The callback to execute when the Promise is resolved.
@@ -3568,8 +3568,8 @@ export interface TransactionFieldRefs {
   readonly vehicleId: Prisma.FieldRef<"Transaction", 'String'>
   readonly bankAccountId: Prisma.FieldRef<"Transaction", 'String'>
   readonly createdAt: Prisma.FieldRef<"Transaction", 'DateTime'>
-  readonly updatedAt: Prisma.FieldRef<"Transaction", 'DateTime'>
   readonly deletedAt: Prisma.FieldRef<"Transaction", 'DateTime'>
+  readonly updatedAt: Prisma.FieldRef<"Transaction", 'DateTime'>
 }
     
 

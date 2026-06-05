@@ -8,24 +8,45 @@ import { z } from 'zod'
 const UserFields = UserScalarFieldEnum
 
 const UserValidation = z.object({
-    [UserFields.name]: z.string().min(1, "Name at least 1 charactes"),
-    [UserFields.email]: z.email("Invalid Email"),
-    [UserFields.password]: z.string().min(8, "Password must be at least 8 characters long"),
-    passwordConfirmation: z.string().min(8, "Password confirmation must be at least 8 characters long"),
+    [UserFields.name]: z.string().min(1, "Nama minimal 1 karakter"),
+    [UserFields.email]: z.email("Email invalid"),
+    [UserFields.password]: z.string().min(8, "Password minimal 8 karakter"),
+    passwordConfirmation: z.string().min(8, "Password konfirmasi minimal 8 karakter"),
     [UserFields.role]: z.enum([Role.ADMIN, Role.STAFF]).default(Role.STAFF),
-}).refine((data) => data.password === data.passwordConfirmation, {
-    message: "Passwords do not match",
+});
+
+const CreateUserValidation = UserValidation.refine((data) => data.password === data.passwordConfirmation, {
+    message: "Password confirmation tidak match",
     path: ["passwordConfirmation"],
 });
 
-const CreateUserValidation = UserValidation;  
-type CreateUserPayload = z.infer<typeof CreateUserValidation>;
-
+// Global Validation
 // prevent update on email & password
 // name and role optional
-const UpdateUserValidation = UserValidation.omit({ email: true, password: true }).partial();  
-type UpdateUserPayload = z.infer<typeof UpdateUserValidation>;
+const UpdateUserValidation = UserValidation.omit({ email: true, password: true, passwordConfirmation: true}).partial();
 
+// update password
+const UpdateUserPasswordValidation = UserValidation.pick({ password: true, passwordConfirmation: true }).refine((data) => data.password === data.passwordConfirmation, {
+    message: "Password confirmation tidak match",
+    path: ["passwordConfirmation"],
+}).transform((data) => {
+    const { passwordConfirmation, ...rest } = data;
+    return rest;
+});  
+
+// Services
+type CreateUserServicePayload = z.infer<typeof CreateUserValidation>;
+type UpdateUserServicePayload = z.infer<typeof UpdateUserValidation>;
+type UpdateUserPasswordServicePayload = z.infer<typeof UpdateUserPasswordValidation>;
+
+// Repository
+const CreateUserRepositoryValidation = UserValidation.omit({ passwordConfirmation: true});  
+type CreateUserRepositoryPayload = z.infer<typeof CreateUserRepositoryValidation>;
+type UpdateUserRepositoryPayload = z.infer<typeof UpdateUserValidation>;
+type UpdateUserPasswordRepositoryPayload = z.infer<typeof UpdateUserPasswordValidation>;
+
+
+// Filter + Sorting
 const filterUserAllowed = UserValidation.omit({password: true, passwordConfirmation: true}).partial().extend({
   search: z.string().optional(),
   [UserFields.id]: z.uuid().optional()
@@ -40,8 +61,14 @@ const sortingUser = UserValidation.omit({password: true}).partial().extend({
 type SortingUserPayload = z.infer<typeof sortingUser>;
 export {
     User,
-    CreateUserPayload,
-    UpdateUserPayload,
+    CreateUserValidation,
+    UpdateUserValidation,
+    CreateUserServicePayload,
+    UpdateUserServicePayload,
+    UpdateUserPasswordServicePayload,
+    CreateUserRepositoryPayload,
+    UpdateUserRepositoryPayload,
+    UpdateUserPasswordRepositoryPayload,
     FilterUserPayload,
     SortingUserPayload
 }

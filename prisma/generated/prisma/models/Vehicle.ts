@@ -42,8 +42,8 @@ export type VehicleMinAggregateOutputType = {
   capacity: runtime.Decimal | null
   isActive: boolean | null
   createdAt: Date | null
-  updatedAt: Date | null
   deletedAt: Date | null
+  updatedAt: Date | null
 }
 
 export type VehicleMaxAggregateOutputType = {
@@ -54,8 +54,8 @@ export type VehicleMaxAggregateOutputType = {
   capacity: runtime.Decimal | null
   isActive: boolean | null
   createdAt: Date | null
-  updatedAt: Date | null
   deletedAt: Date | null
+  updatedAt: Date | null
 }
 
 export type VehicleCountAggregateOutputType = {
@@ -66,8 +66,8 @@ export type VehicleCountAggregateOutputType = {
   capacity: number
   isActive: number
   createdAt: number
-  updatedAt: number
   deletedAt: number
+  updatedAt: number
   _all: number
 }
 
@@ -88,8 +88,8 @@ export type VehicleMinAggregateInputType = {
   capacity?: true
   isActive?: true
   createdAt?: true
-  updatedAt?: true
   deletedAt?: true
+  updatedAt?: true
 }
 
 export type VehicleMaxAggregateInputType = {
@@ -100,8 +100,8 @@ export type VehicleMaxAggregateInputType = {
   capacity?: true
   isActive?: true
   createdAt?: true
-  updatedAt?: true
   deletedAt?: true
+  updatedAt?: true
 }
 
 export type VehicleCountAggregateInputType = {
@@ -112,8 +112,8 @@ export type VehicleCountAggregateInputType = {
   capacity?: true
   isActive?: true
   createdAt?: true
-  updatedAt?: true
   deletedAt?: true
+  updatedAt?: true
   _all?: true
 }
 
@@ -211,8 +211,8 @@ export type VehicleGroupByOutputType = {
   capacity: runtime.Decimal | null
   isActive: boolean
   createdAt: Date
-  updatedAt: Date
   deletedAt: Date | null
+  updatedAt: Date
   _count: VehicleCountAggregateOutputType | null
   _avg: VehicleAvgAggregateOutputType | null
   _sum: VehicleSumAggregateOutputType | null
@@ -246,8 +246,8 @@ export type VehicleWhereInput = {
   capacity?: Prisma.DecimalNullableFilter<"Vehicle"> | runtime.Decimal | runtime.DecimalJsLike | number | string | null
   isActive?: Prisma.BoolFilter<"Vehicle"> | boolean
   createdAt?: Prisma.DateTimeFilter<"Vehicle"> | Date | string
-  updatedAt?: Prisma.DateTimeFilter<"Vehicle"> | Date | string
   deletedAt?: Prisma.DateTimeNullableFilter<"Vehicle"> | Date | string | null
+  updatedAt?: Prisma.DateTimeFilter<"Vehicle"> | Date | string
   transactions?: Prisma.TransactionListRelationFilter
 }
 
@@ -259,8 +259,8 @@ export type VehicleOrderByWithRelationInput = {
   capacity?: Prisma.SortOrderInput | Prisma.SortOrder
   isActive?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
-  updatedAt?: Prisma.SortOrder
   deletedAt?: Prisma.SortOrderInput | Prisma.SortOrder
+  updatedAt?: Prisma.SortOrder
   transactions?: Prisma.TransactionOrderByRelationAggregateInput
 }
 
@@ -275,8 +275,8 @@ export type VehicleWhereUniqueInput = Prisma.AtLeast<{
   capacity?: Prisma.DecimalNullableFilter<"Vehicle"> | runtime.Decimal | runtime.DecimalJsLike | number | string | null
   isActive?: Prisma.BoolFilter<"Vehicle"> | boolean
   createdAt?: Prisma.DateTimeFilter<"Vehicle"> | Date | string
-  updatedAt?: Prisma.DateTimeFilter<"Vehicle"> | Date | string
   deletedAt?: Prisma.DateTimeNullableFilter<"Vehicle"> | Date | string | null
+  updatedAt?: Prisma.DateTimeFilter<"Vehicle"> | Date | string
   transactions?: Prisma.TransactionListRelationFilter
 }, "id">
 
@@ -288,8 +288,8 @@ export type VehicleOrderByWithAggregationInput = {
   capacity?: Prisma.SortOrderInput | Prisma.SortOrder
   isActive?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
-  updatedAt?: Prisma.SortOrder
   deletedAt?: Prisma.SortOrderInput | Prisma.SortOrder
+  updatedAt?: Prisma.SortOrder
   _count?: Prisma.VehicleCountOrderByAggregateInput
   _avg?: Prisma.VehicleAvgOrderByAggregateInput
   _max?: Prisma.VehicleMaxOrderByAggregateInput
@@ -308,8 +308,8 @@ export type VehicleScalarWhereWithAggregatesInput = {
   capacity?: Prisma.DecimalNullableWithAggregatesFilter<"Vehicle"> | runtime.Decimal | runtime.DecimalJsLike | number | string | null
   isActive?: Prisma.BoolWithAggregatesFilter<"Vehicle"> | boolean
   createdAt?: Prisma.DateTimeWithAggregatesFilter<"Vehicle"> | Date | string
-  updatedAt?: Prisma.DateTimeWithAggregatesFilter<"Vehicle"> | Date | string
   deletedAt?: Prisma.DateTimeNullableWithAggregatesFilter<"Vehicle"> | Date | string | null
+  updatedAt?: Prisma.DateTimeWithAggregatesFilter<"Vehicle"> | Date | string
 }
 
 export type VehicleCreateInput = {
@@ -320,8 +320,8 @@ export type VehicleCreateInput = {
   capacity?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
   isActive?: boolean
   createdAt?: Date | string
-  updatedAt?: Date | string
   deletedAt?: Date | string | null
+  updatedAt?: Date | string
   transactions?: Prisma.TransactionCreateNestedManyWithoutVehicleInput
 }
 
@@ -333,8 +333,8 @@ export type VehicleUncheckedCreateInput = {
   capacity?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
   isActive?: boolean
   createdAt?: Date | string
-  updatedAt?: Date | string
   deletedAt?: Date | string | null
+  updatedAt?: Date | string
   transactions?: Prisma.TransactionUncheckedCreateNestedManyWithoutVehicleInput
 }
 
@@ -346,8 +346,8 @@ export type VehicleUpdateInput = {
   capacity?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
   isActive?: Prisma.BoolFieldUpdateOperationsInput | boolean
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   transactions?: Prisma.TransactionUpdateManyWithoutVehicleNestedInput
 }
 
@@ -359,8 +359,8 @@ export type VehicleUncheckedUpdateInput = {
   capacity?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
   isActive?: Prisma.BoolFieldUpdateOperationsInput | boolean
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   transactions?: Prisma.TransactionUncheckedUpdateManyWithoutVehicleNestedInput
 }
 
@@ -372,8 +372,8 @@ export type VehicleCreateManyInput = {
   capacity?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
   isActive?: boolean
   createdAt?: Date | string
-  updatedAt?: Date | string
   deletedAt?: Date | string | null
+  updatedAt?: Date | string
 }
 
 export type VehicleUpdateManyMutationInput = {
@@ -384,8 +384,8 @@ export type VehicleUpdateManyMutationInput = {
   capacity?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
   isActive?: Prisma.BoolFieldUpdateOperationsInput | boolean
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
 }
 
 export type VehicleUncheckedUpdateManyInput = {
@@ -396,8 +396,8 @@ export type VehicleUncheckedUpdateManyInput = {
   capacity?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
   isActive?: Prisma.BoolFieldUpdateOperationsInput | boolean
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
 }
 
 export type VehicleScalarRelationFilter = {
@@ -413,8 +413,8 @@ export type VehicleCountOrderByAggregateInput = {
   capacity?: Prisma.SortOrder
   isActive?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
-  updatedAt?: Prisma.SortOrder
   deletedAt?: Prisma.SortOrder
+  updatedAt?: Prisma.SortOrder
 }
 
 export type VehicleAvgOrderByAggregateInput = {
@@ -429,8 +429,8 @@ export type VehicleMaxOrderByAggregateInput = {
   capacity?: Prisma.SortOrder
   isActive?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
-  updatedAt?: Prisma.SortOrder
   deletedAt?: Prisma.SortOrder
+  updatedAt?: Prisma.SortOrder
 }
 
 export type VehicleMinOrderByAggregateInput = {
@@ -441,8 +441,8 @@ export type VehicleMinOrderByAggregateInput = {
   capacity?: Prisma.SortOrder
   isActive?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
-  updatedAt?: Prisma.SortOrder
   deletedAt?: Prisma.SortOrder
+  updatedAt?: Prisma.SortOrder
 }
 
 export type VehicleSumOrderByAggregateInput = {
@@ -475,8 +475,8 @@ export type VehicleCreateWithoutTransactionsInput = {
   capacity?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
   isActive?: boolean
   createdAt?: Date | string
-  updatedAt?: Date | string
   deletedAt?: Date | string | null
+  updatedAt?: Date | string
 }
 
 export type VehicleUncheckedCreateWithoutTransactionsInput = {
@@ -487,8 +487,8 @@ export type VehicleUncheckedCreateWithoutTransactionsInput = {
   capacity?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
   isActive?: boolean
   createdAt?: Date | string
-  updatedAt?: Date | string
   deletedAt?: Date | string | null
+  updatedAt?: Date | string
 }
 
 export type VehicleCreateOrConnectWithoutTransactionsInput = {
@@ -515,8 +515,8 @@ export type VehicleUpdateWithoutTransactionsInput = {
   capacity?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
   isActive?: Prisma.BoolFieldUpdateOperationsInput | boolean
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
 }
 
 export type VehicleUncheckedUpdateWithoutTransactionsInput = {
@@ -527,8 +527,8 @@ export type VehicleUncheckedUpdateWithoutTransactionsInput = {
   capacity?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
   isActive?: Prisma.BoolFieldUpdateOperationsInput | boolean
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
 }
 
 
@@ -570,8 +570,8 @@ export type VehicleSelect<ExtArgs extends runtime.Types.Extensions.InternalArgs 
   capacity?: boolean
   isActive?: boolean
   createdAt?: boolean
-  updatedAt?: boolean
   deletedAt?: boolean
+  updatedAt?: boolean
   transactions?: boolean | Prisma.Vehicle$transactionsArgs<ExtArgs>
   _count?: boolean | Prisma.VehicleCountOutputTypeDefaultArgs<ExtArgs>
 }, ExtArgs["result"]["vehicle"]>
@@ -584,8 +584,8 @@ export type VehicleSelectCreateManyAndReturn<ExtArgs extends runtime.Types.Exten
   capacity?: boolean
   isActive?: boolean
   createdAt?: boolean
-  updatedAt?: boolean
   deletedAt?: boolean
+  updatedAt?: boolean
 }, ExtArgs["result"]["vehicle"]>
 
 export type VehicleSelectUpdateManyAndReturn<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetSelect<{
@@ -596,8 +596,8 @@ export type VehicleSelectUpdateManyAndReturn<ExtArgs extends runtime.Types.Exten
   capacity?: boolean
   isActive?: boolean
   createdAt?: boolean
-  updatedAt?: boolean
   deletedAt?: boolean
+  updatedAt?: boolean
 }, ExtArgs["result"]["vehicle"]>
 
 export type VehicleSelectScalar = {
@@ -608,11 +608,11 @@ export type VehicleSelectScalar = {
   capacity?: boolean
   isActive?: boolean
   createdAt?: boolean
-  updatedAt?: boolean
   deletedAt?: boolean
+  updatedAt?: boolean
 }
 
-export type VehicleOmit<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetOmit<"id" | "name" | "plateNumber" | "type" | "capacity" | "isActive" | "createdAt" | "updatedAt" | "deletedAt", ExtArgs["result"]["vehicle"]>
+export type VehicleOmit<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetOmit<"id" | "name" | "plateNumber" | "type" | "capacity" | "isActive" | "createdAt" | "deletedAt" | "updatedAt", ExtArgs["result"]["vehicle"]>
 export type VehicleInclude<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
   transactions?: boolean | Prisma.Vehicle$transactionsArgs<ExtArgs>
   _count?: boolean | Prisma.VehicleCountOutputTypeDefaultArgs<ExtArgs>
@@ -633,8 +633,8 @@ export type $VehiclePayload<ExtArgs extends runtime.Types.Extensions.InternalArg
     capacity: runtime.Decimal | null
     isActive: boolean
     createdAt: Date
-    updatedAt: Date
     deletedAt: Date | null
+    updatedAt: Date
   }, ExtArgs["result"]["vehicle"]>
   composites: {}
 }
@@ -1066,8 +1066,8 @@ export interface VehicleFieldRefs {
   readonly capacity: Prisma.FieldRef<"Vehicle", 'Decimal'>
   readonly isActive: Prisma.FieldRef<"Vehicle", 'Boolean'>
   readonly createdAt: Prisma.FieldRef<"Vehicle", 'DateTime'>
-  readonly updatedAt: Prisma.FieldRef<"Vehicle", 'DateTime'>
   readonly deletedAt: Prisma.FieldRef<"Vehicle", 'DateTime'>
+  readonly updatedAt: Prisma.FieldRef<"Vehicle", 'DateTime'>
 }
     
 

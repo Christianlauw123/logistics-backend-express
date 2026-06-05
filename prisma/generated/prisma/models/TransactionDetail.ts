@@ -43,8 +43,8 @@ export type TransactionDetailMinAggregateOutputType = {
   transactionId: string | null
   userId: string | null
   createdAt: Date | null
-  updatedAt: Date | null
   deletedAt: Date | null
+  updatedAt: Date | null
 }
 
 export type TransactionDetailMaxAggregateOutputType = {
@@ -56,8 +56,8 @@ export type TransactionDetailMaxAggregateOutputType = {
   transactionId: string | null
   userId: string | null
   createdAt: Date | null
-  updatedAt: Date | null
   deletedAt: Date | null
+  updatedAt: Date | null
 }
 
 export type TransactionDetailCountAggregateOutputType = {
@@ -69,8 +69,8 @@ export type TransactionDetailCountAggregateOutputType = {
   transactionId: number
   userId: number
   createdAt: number
-  updatedAt: number
   deletedAt: number
+  updatedAt: number
   _all: number
 }
 
@@ -92,8 +92,8 @@ export type TransactionDetailMinAggregateInputType = {
   transactionId?: true
   userId?: true
   createdAt?: true
-  updatedAt?: true
   deletedAt?: true
+  updatedAt?: true
 }
 
 export type TransactionDetailMaxAggregateInputType = {
@@ -105,8 +105,8 @@ export type TransactionDetailMaxAggregateInputType = {
   transactionId?: true
   userId?: true
   createdAt?: true
-  updatedAt?: true
   deletedAt?: true
+  updatedAt?: true
 }
 
 export type TransactionDetailCountAggregateInputType = {
@@ -118,8 +118,8 @@ export type TransactionDetailCountAggregateInputType = {
   transactionId?: true
   userId?: true
   createdAt?: true
-  updatedAt?: true
   deletedAt?: true
+  updatedAt?: true
   _all?: true
 }
 
@@ -218,8 +218,8 @@ export type TransactionDetailGroupByOutputType = {
   transactionId: string
   userId: string
   createdAt: Date
-  updatedAt: Date
   deletedAt: Date | null
+  updatedAt: Date
   _count: TransactionDetailCountAggregateOutputType | null
   _avg: TransactionDetailAvgAggregateOutputType | null
   _sum: TransactionDetailSumAggregateOutputType | null
@@ -254,10 +254,10 @@ export type TransactionDetailWhereInput = {
   transactionId?: Prisma.UuidFilter<"TransactionDetail"> | string
   userId?: Prisma.UuidFilter<"TransactionDetail"> | string
   createdAt?: Prisma.DateTimeFilter<"TransactionDetail"> | Date | string
-  updatedAt?: Prisma.DateTimeFilter<"TransactionDetail"> | Date | string
   deletedAt?: Prisma.DateTimeNullableFilter<"TransactionDetail"> | Date | string | null
-  user?: Prisma.XOR<Prisma.UserScalarRelationFilter, Prisma.UserWhereInput>
+  updatedAt?: Prisma.DateTimeFilter<"TransactionDetail"> | Date | string
   transaction?: Prisma.XOR<Prisma.TransactionScalarRelationFilter, Prisma.TransactionWhereInput>
+  user?: Prisma.XOR<Prisma.UserScalarRelationFilter, Prisma.UserWhereInput>
 }
 
 export type TransactionDetailOrderByWithRelationInput = {
@@ -269,10 +269,10 @@ export type TransactionDetailOrderByWithRelationInput = {
   transactionId?: Prisma.SortOrder
   userId?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
-  updatedAt?: Prisma.SortOrder
   deletedAt?: Prisma.SortOrderInput | Prisma.SortOrder
-  user?: Prisma.UserOrderByWithRelationInput
+  updatedAt?: Prisma.SortOrder
   transaction?: Prisma.TransactionOrderByWithRelationInput
+  user?: Prisma.UserOrderByWithRelationInput
 }
 
 export type TransactionDetailWhereUniqueInput = Prisma.AtLeast<{
@@ -287,10 +287,10 @@ export type TransactionDetailWhereUniqueInput = Prisma.AtLeast<{
   transactionId?: Prisma.UuidFilter<"TransactionDetail"> | string
   userId?: Prisma.UuidFilter<"TransactionDetail"> | string
   createdAt?: Prisma.DateTimeFilter<"TransactionDetail"> | Date | string
-  updatedAt?: Prisma.DateTimeFilter<"TransactionDetail"> | Date | string
   deletedAt?: Prisma.DateTimeNullableFilter<"TransactionDetail"> | Date | string | null
-  user?: Prisma.XOR<Prisma.UserScalarRelationFilter, Prisma.UserWhereInput>
+  updatedAt?: Prisma.DateTimeFilter<"TransactionDetail"> | Date | string
   transaction?: Prisma.XOR<Prisma.TransactionScalarRelationFilter, Prisma.TransactionWhereInput>
+  user?: Prisma.XOR<Prisma.UserScalarRelationFilter, Prisma.UserWhereInput>
 }, "id">
 
 export type TransactionDetailOrderByWithAggregationInput = {
@@ -302,8 +302,8 @@ export type TransactionDetailOrderByWithAggregationInput = {
   transactionId?: Prisma.SortOrder
   userId?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
-  updatedAt?: Prisma.SortOrder
   deletedAt?: Prisma.SortOrderInput | Prisma.SortOrder
+  updatedAt?: Prisma.SortOrder
   _count?: Prisma.TransactionDetailCountOrderByAggregateInput
   _avg?: Prisma.TransactionDetailAvgOrderByAggregateInput
   _max?: Prisma.TransactionDetailMaxOrderByAggregateInput
@@ -323,8 +323,8 @@ export type TransactionDetailScalarWhereWithAggregatesInput = {
   transactionId?: Prisma.UuidWithAggregatesFilter<"TransactionDetail"> | string
   userId?: Prisma.UuidWithAggregatesFilter<"TransactionDetail"> | string
   createdAt?: Prisma.DateTimeWithAggregatesFilter<"TransactionDetail"> | Date | string
-  updatedAt?: Prisma.DateTimeWithAggregatesFilter<"TransactionDetail"> | Date | string
   deletedAt?: Prisma.DateTimeNullableWithAggregatesFilter<"TransactionDetail"> | Date | string | null
+  updatedAt?: Prisma.DateTimeWithAggregatesFilter<"TransactionDetail"> | Date | string
 }
 
 export type TransactionDetailCreateInput = {
@@ -334,10 +334,10 @@ export type TransactionDetailCreateInput = {
   purpose?: string | null
   status: $Enums.TransactionStatus
   createdAt?: Date | string
-  updatedAt?: Date | string
   deletedAt?: Date | string | null
-  user: Prisma.UserCreateNestedOneWithoutTransactionDetailsInput
+  updatedAt?: Date | string
   transaction: Prisma.TransactionCreateNestedOneWithoutTransactionDetailsInput
+  user: Prisma.UserCreateNestedOneWithoutTransactionDetailsInput
 }
 
 export type TransactionDetailUncheckedCreateInput = {
@@ -349,8 +349,8 @@ export type TransactionDetailUncheckedCreateInput = {
   transactionId: string
   userId: string
   createdAt?: Date | string
-  updatedAt?: Date | string
   deletedAt?: Date | string | null
+  updatedAt?: Date | string
 }
 
 export type TransactionDetailUpdateInput = {
@@ -360,10 +360,10 @@ export type TransactionDetailUpdateInput = {
   purpose?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   status?: Prisma.EnumTransactionStatusFieldUpdateOperationsInput | $Enums.TransactionStatus
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  user?: Prisma.UserUpdateOneRequiredWithoutTransactionDetailsNestedInput
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   transaction?: Prisma.TransactionUpdateOneRequiredWithoutTransactionDetailsNestedInput
+  user?: Prisma.UserUpdateOneRequiredWithoutTransactionDetailsNestedInput
 }
 
 export type TransactionDetailUncheckedUpdateInput = {
@@ -375,8 +375,8 @@ export type TransactionDetailUncheckedUpdateInput = {
   transactionId?: Prisma.StringFieldUpdateOperationsInput | string
   userId?: Prisma.StringFieldUpdateOperationsInput | string
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
 }
 
 export type TransactionDetailCreateManyInput = {
@@ -388,8 +388,8 @@ export type TransactionDetailCreateManyInput = {
   transactionId: string
   userId: string
   createdAt?: Date | string
-  updatedAt?: Date | string
   deletedAt?: Date | string | null
+  updatedAt?: Date | string
 }
 
 export type TransactionDetailUpdateManyMutationInput = {
@@ -399,8 +399,8 @@ export type TransactionDetailUpdateManyMutationInput = {
   purpose?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   status?: Prisma.EnumTransactionStatusFieldUpdateOperationsInput | $Enums.TransactionStatus
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
 }
 
 export type TransactionDetailUncheckedUpdateManyInput = {
@@ -412,8 +412,8 @@ export type TransactionDetailUncheckedUpdateManyInput = {
   transactionId?: Prisma.StringFieldUpdateOperationsInput | string
   userId?: Prisma.StringFieldUpdateOperationsInput | string
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
 }
 
 export type TransactionDetailListRelationFilter = {
@@ -435,8 +435,8 @@ export type TransactionDetailCountOrderByAggregateInput = {
   transactionId?: Prisma.SortOrder
   userId?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
-  updatedAt?: Prisma.SortOrder
   deletedAt?: Prisma.SortOrder
+  updatedAt?: Prisma.SortOrder
 }
 
 export type TransactionDetailAvgOrderByAggregateInput = {
@@ -452,8 +452,8 @@ export type TransactionDetailMaxOrderByAggregateInput = {
   transactionId?: Prisma.SortOrder
   userId?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
-  updatedAt?: Prisma.SortOrder
   deletedAt?: Prisma.SortOrder
+  updatedAt?: Prisma.SortOrder
 }
 
 export type TransactionDetailMinOrderByAggregateInput = {
@@ -465,8 +465,8 @@ export type TransactionDetailMinOrderByAggregateInput = {
   transactionId?: Prisma.SortOrder
   userId?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
-  updatedAt?: Prisma.SortOrder
   deletedAt?: Prisma.SortOrder
+  updatedAt?: Prisma.SortOrder
 }
 
 export type TransactionDetailSumOrderByAggregateInput = {
@@ -572,8 +572,8 @@ export type TransactionDetailCreateWithoutUserInput = {
   purpose?: string | null
   status: $Enums.TransactionStatus
   createdAt?: Date | string
-  updatedAt?: Date | string
   deletedAt?: Date | string | null
+  updatedAt?: Date | string
   transaction: Prisma.TransactionCreateNestedOneWithoutTransactionDetailsInput
 }
 
@@ -585,8 +585,8 @@ export type TransactionDetailUncheckedCreateWithoutUserInput = {
   status: $Enums.TransactionStatus
   transactionId: string
   createdAt?: Date | string
-  updatedAt?: Date | string
   deletedAt?: Date | string | null
+  updatedAt?: Date | string
 }
 
 export type TransactionDetailCreateOrConnectWithoutUserInput = {
@@ -627,8 +627,8 @@ export type TransactionDetailScalarWhereInput = {
   transactionId?: Prisma.UuidFilter<"TransactionDetail"> | string
   userId?: Prisma.UuidFilter<"TransactionDetail"> | string
   createdAt?: Prisma.DateTimeFilter<"TransactionDetail"> | Date | string
-  updatedAt?: Prisma.DateTimeFilter<"TransactionDetail"> | Date | string
   deletedAt?: Prisma.DateTimeNullableFilter<"TransactionDetail"> | Date | string | null
+  updatedAt?: Prisma.DateTimeFilter<"TransactionDetail"> | Date | string
 }
 
 export type TransactionDetailCreateWithoutTransactionInput = {
@@ -638,8 +638,8 @@ export type TransactionDetailCreateWithoutTransactionInput = {
   purpose?: string | null
   status: $Enums.TransactionStatus
   createdAt?: Date | string
-  updatedAt?: Date | string
   deletedAt?: Date | string | null
+  updatedAt?: Date | string
   user: Prisma.UserCreateNestedOneWithoutTransactionDetailsInput
 }
 
@@ -651,8 +651,8 @@ export type TransactionDetailUncheckedCreateWithoutTransactionInput = {
   status: $Enums.TransactionStatus
   userId: string
   createdAt?: Date | string
-  updatedAt?: Date | string
   deletedAt?: Date | string | null
+  updatedAt?: Date | string
 }
 
 export type TransactionDetailCreateOrConnectWithoutTransactionInput = {
@@ -689,8 +689,8 @@ export type TransactionDetailCreateManyUserInput = {
   status: $Enums.TransactionStatus
   transactionId: string
   createdAt?: Date | string
-  updatedAt?: Date | string
   deletedAt?: Date | string | null
+  updatedAt?: Date | string
 }
 
 export type TransactionDetailUpdateWithoutUserInput = {
@@ -700,8 +700,8 @@ export type TransactionDetailUpdateWithoutUserInput = {
   purpose?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   status?: Prisma.EnumTransactionStatusFieldUpdateOperationsInput | $Enums.TransactionStatus
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   transaction?: Prisma.TransactionUpdateOneRequiredWithoutTransactionDetailsNestedInput
 }
 
@@ -713,8 +713,8 @@ export type TransactionDetailUncheckedUpdateWithoutUserInput = {
   status?: Prisma.EnumTransactionStatusFieldUpdateOperationsInput | $Enums.TransactionStatus
   transactionId?: Prisma.StringFieldUpdateOperationsInput | string
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
 }
 
 export type TransactionDetailUncheckedUpdateManyWithoutUserInput = {
@@ -725,8 +725,8 @@ export type TransactionDetailUncheckedUpdateManyWithoutUserInput = {
   status?: Prisma.EnumTransactionStatusFieldUpdateOperationsInput | $Enums.TransactionStatus
   transactionId?: Prisma.StringFieldUpdateOperationsInput | string
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
 }
 
 export type TransactionDetailCreateManyTransactionInput = {
@@ -737,8 +737,8 @@ export type TransactionDetailCreateManyTransactionInput = {
   status: $Enums.TransactionStatus
   userId: string
   createdAt?: Date | string
-  updatedAt?: Date | string
   deletedAt?: Date | string | null
+  updatedAt?: Date | string
 }
 
 export type TransactionDetailUpdateWithoutTransactionInput = {
@@ -748,8 +748,8 @@ export type TransactionDetailUpdateWithoutTransactionInput = {
   purpose?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   status?: Prisma.EnumTransactionStatusFieldUpdateOperationsInput | $Enums.TransactionStatus
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   user?: Prisma.UserUpdateOneRequiredWithoutTransactionDetailsNestedInput
 }
 
@@ -761,8 +761,8 @@ export type TransactionDetailUncheckedUpdateWithoutTransactionInput = {
   status?: Prisma.EnumTransactionStatusFieldUpdateOperationsInput | $Enums.TransactionStatus
   userId?: Prisma.StringFieldUpdateOperationsInput | string
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
 }
 
 export type TransactionDetailUncheckedUpdateManyWithoutTransactionInput = {
@@ -773,8 +773,8 @@ export type TransactionDetailUncheckedUpdateManyWithoutTransactionInput = {
   status?: Prisma.EnumTransactionStatusFieldUpdateOperationsInput | $Enums.TransactionStatus
   userId?: Prisma.StringFieldUpdateOperationsInput | string
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
 }
 
 
@@ -788,10 +788,10 @@ export type TransactionDetailSelect<ExtArgs extends runtime.Types.Extensions.Int
   transactionId?: boolean
   userId?: boolean
   createdAt?: boolean
-  updatedAt?: boolean
   deletedAt?: boolean
-  user?: boolean | Prisma.UserDefaultArgs<ExtArgs>
+  updatedAt?: boolean
   transaction?: boolean | Prisma.TransactionDefaultArgs<ExtArgs>
+  user?: boolean | Prisma.UserDefaultArgs<ExtArgs>
 }, ExtArgs["result"]["transactionDetail"]>
 
 export type TransactionDetailSelectCreateManyAndReturn<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetSelect<{
@@ -803,10 +803,10 @@ export type TransactionDetailSelectCreateManyAndReturn<ExtArgs extends runtime.T
   transactionId?: boolean
   userId?: boolean
   createdAt?: boolean
-  updatedAt?: boolean
   deletedAt?: boolean
-  user?: boolean | Prisma.UserDefaultArgs<ExtArgs>
+  updatedAt?: boolean
   transaction?: boolean | Prisma.TransactionDefaultArgs<ExtArgs>
+  user?: boolean | Prisma.UserDefaultArgs<ExtArgs>
 }, ExtArgs["result"]["transactionDetail"]>
 
 export type TransactionDetailSelectUpdateManyAndReturn<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetSelect<{
@@ -818,10 +818,10 @@ export type TransactionDetailSelectUpdateManyAndReturn<ExtArgs extends runtime.T
   transactionId?: boolean
   userId?: boolean
   createdAt?: boolean
-  updatedAt?: boolean
   deletedAt?: boolean
-  user?: boolean | Prisma.UserDefaultArgs<ExtArgs>
+  updatedAt?: boolean
   transaction?: boolean | Prisma.TransactionDefaultArgs<ExtArgs>
+  user?: boolean | Prisma.UserDefaultArgs<ExtArgs>
 }, ExtArgs["result"]["transactionDetail"]>
 
 export type TransactionDetailSelectScalar = {
@@ -833,29 +833,29 @@ export type TransactionDetailSelectScalar = {
   transactionId?: boolean
   userId?: boolean
   createdAt?: boolean
-  updatedAt?: boolean
   deletedAt?: boolean
+  updatedAt?: boolean
 }
 
-export type TransactionDetailOmit<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetOmit<"id" | "amount" | "note" | "purpose" | "status" | "transactionId" | "userId" | "createdAt" | "updatedAt" | "deletedAt", ExtArgs["result"]["transactionDetail"]>
+export type TransactionDetailOmit<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetOmit<"id" | "amount" | "note" | "purpose" | "status" | "transactionId" | "userId" | "createdAt" | "deletedAt" | "updatedAt", ExtArgs["result"]["transactionDetail"]>
 export type TransactionDetailInclude<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
-  user?: boolean | Prisma.UserDefaultArgs<ExtArgs>
   transaction?: boolean | Prisma.TransactionDefaultArgs<ExtArgs>
+  user?: boolean | Prisma.UserDefaultArgs<ExtArgs>
 }
 export type TransactionDetailIncludeCreateManyAndReturn<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
-  user?: boolean | Prisma.UserDefaultArgs<ExtArgs>
   transaction?: boolean | Prisma.TransactionDefaultArgs<ExtArgs>
+  user?: boolean | Prisma.UserDefaultArgs<ExtArgs>
 }
 export type TransactionDetailIncludeUpdateManyAndReturn<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
-  user?: boolean | Prisma.UserDefaultArgs<ExtArgs>
   transaction?: boolean | Prisma.TransactionDefaultArgs<ExtArgs>
+  user?: boolean | Prisma.UserDefaultArgs<ExtArgs>
 }
 
 export type $TransactionDetailPayload<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
   name: "TransactionDetail"
   objects: {
-    user: Prisma.$UserPayload<ExtArgs>
     transaction: Prisma.$TransactionPayload<ExtArgs>
+    user: Prisma.$UserPayload<ExtArgs>
   }
   scalars: runtime.Types.Extensions.GetPayloadResult<{
     id: string
@@ -866,8 +866,8 @@ export type $TransactionDetailPayload<ExtArgs extends runtime.Types.Extensions.I
     transactionId: string
     userId: string
     createdAt: Date
-    updatedAt: Date
     deletedAt: Date | null
+    updatedAt: Date
   }, ExtArgs["result"]["transactionDetail"]>
   composites: {}
 }
@@ -1262,8 +1262,8 @@ readonly fields: TransactionDetailFieldRefs;
  */
 export interface Prisma__TransactionDetailClient<T, Null = never, ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs, GlobalOmitOptions = {}> extends Prisma.PrismaPromise<T> {
   readonly [Symbol.toStringTag]: "PrismaPromise"
-  user<T extends Prisma.UserDefaultArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.UserDefaultArgs<ExtArgs>>): Prisma.Prisma__UserClient<runtime.Types.Result.GetResult<Prisma.$UserPayload<ExtArgs>, T, "findUniqueOrThrow", GlobalOmitOptions> | Null, Null, ExtArgs, GlobalOmitOptions>
   transaction<T extends Prisma.TransactionDefaultArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.TransactionDefaultArgs<ExtArgs>>): Prisma.Prisma__TransactionClient<runtime.Types.Result.GetResult<Prisma.$TransactionPayload<ExtArgs>, T, "findUniqueOrThrow", GlobalOmitOptions> | Null, Null, ExtArgs, GlobalOmitOptions>
+  user<T extends Prisma.UserDefaultArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.UserDefaultArgs<ExtArgs>>): Prisma.Prisma__UserClient<runtime.Types.Result.GetResult<Prisma.$UserPayload<ExtArgs>, T, "findUniqueOrThrow", GlobalOmitOptions> | Null, Null, ExtArgs, GlobalOmitOptions>
   /**
    * Attaches callbacks for the resolution and/or rejection of the Promise.
    * @param onfulfilled The callback to execute when the Promise is resolved.
@@ -1301,8 +1301,8 @@ export interface TransactionDetailFieldRefs {
   readonly transactionId: Prisma.FieldRef<"TransactionDetail", 'String'>
   readonly userId: Prisma.FieldRef<"TransactionDetail", 'String'>
   readonly createdAt: Prisma.FieldRef<"TransactionDetail", 'DateTime'>
-  readonly updatedAt: Prisma.FieldRef<"TransactionDetail", 'DateTime'>
   readonly deletedAt: Prisma.FieldRef<"TransactionDetail", 'DateTime'>
+  readonly updatedAt: Prisma.FieldRef<"TransactionDetail", 'DateTime'>
 }
     
 

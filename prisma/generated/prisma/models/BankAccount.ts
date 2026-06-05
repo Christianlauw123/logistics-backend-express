@@ -26,76 +26,70 @@ export type AggregateBankAccount = {
 
 export type BankAccountMinAggregateOutputType = {
   id: string | null
-  name: string | null
   bankName: string | null
   accountIdentifierNumber: string | null
   accountNumber: string | null
   accountName: string | null
   createdAt: Date | null
-  updatedAt: Date | null
   deletedAt: Date | null
+  updatedAt: Date | null
 }
 
 export type BankAccountMaxAggregateOutputType = {
   id: string | null
-  name: string | null
   bankName: string | null
   accountIdentifierNumber: string | null
   accountNumber: string | null
   accountName: string | null
   createdAt: Date | null
-  updatedAt: Date | null
   deletedAt: Date | null
+  updatedAt: Date | null
 }
 
 export type BankAccountCountAggregateOutputType = {
   id: number
-  name: number
   bankName: number
   accountIdentifierNumber: number
   accountNumber: number
   accountName: number
   createdAt: number
-  updatedAt: number
   deletedAt: number
+  updatedAt: number
   _all: number
 }
 
 
 export type BankAccountMinAggregateInputType = {
   id?: true
-  name?: true
   bankName?: true
   accountIdentifierNumber?: true
   accountNumber?: true
   accountName?: true
   createdAt?: true
-  updatedAt?: true
   deletedAt?: true
+  updatedAt?: true
 }
 
 export type BankAccountMaxAggregateInputType = {
   id?: true
-  name?: true
   bankName?: true
   accountIdentifierNumber?: true
   accountNumber?: true
   accountName?: true
   createdAt?: true
-  updatedAt?: true
   deletedAt?: true
+  updatedAt?: true
 }
 
 export type BankAccountCountAggregateInputType = {
   id?: true
-  name?: true
   bankName?: true
   accountIdentifierNumber?: true
   accountNumber?: true
   accountName?: true
   createdAt?: true
-  updatedAt?: true
   deletedAt?: true
+  updatedAt?: true
   _all?: true
 }
 
@@ -173,14 +167,13 @@ export type BankAccountGroupByArgs<ExtArgs extends runtime.Types.Extensions.Inte
 
 export type BankAccountGroupByOutputType = {
   id: string
-  name: string
   bankName: string | null
   accountIdentifierNumber: string
   accountNumber: string | null
   accountName: string | null
   createdAt: Date
-  updatedAt: Date
   deletedAt: Date | null
+  updatedAt: Date
   _count: BankAccountCountAggregateOutputType | null
   _min: BankAccountMinAggregateOutputType | null
   _max: BankAccountMaxAggregateOutputType | null
@@ -206,56 +199,52 @@ export type BankAccountWhereInput = {
   OR?: Prisma.BankAccountWhereInput[]
   NOT?: Prisma.BankAccountWhereInput | Prisma.BankAccountWhereInput[]
   id?: Prisma.UuidFilter<"BankAccount"> | string
-  name?: Prisma.StringFilter<"BankAccount"> | string
   bankName?: Prisma.StringNullableFilter<"BankAccount"> | string | null
   accountIdentifierNumber?: Prisma.StringFilter<"BankAccount"> | string
   accountNumber?: Prisma.StringNullableFilter<"BankAccount"> | string | null
   accountName?: Prisma.StringNullableFilter<"BankAccount"> | string | null
   createdAt?: Prisma.DateTimeFilter<"BankAccount"> | Date | string
-  updatedAt?: Prisma.DateTimeFilter<"BankAccount"> | Date | string
   deletedAt?: Prisma.DateTimeNullableFilter<"BankAccount"> | Date | string | null
+  updatedAt?: Prisma.DateTimeFilter<"BankAccount"> | Date | string
   transactions?: Prisma.TransactionListRelationFilter
 }
 
 export type BankAccountOrderByWithRelationInput = {
   id?: Prisma.SortOrder
-  name?: Prisma.SortOrder
   bankName?: Prisma.SortOrderInput | Prisma.SortOrder
   accountIdentifierNumber?: Prisma.SortOrder
   accountNumber?: Prisma.SortOrderInput | Prisma.SortOrder
   accountName?: Prisma.SortOrderInput | Prisma.SortOrder
   createdAt?: Prisma.SortOrder
-  updatedAt?: Prisma.SortOrder
   deletedAt?: Prisma.SortOrderInput | Prisma.SortOrder
+  updatedAt?: Prisma.SortOrder
   transactions?: Prisma.TransactionOrderByRelationAggregateInput
 }
 
 export type BankAccountWhereUniqueInput = Prisma.AtLeast<{
   id?: string
-  name?: string
+  accountIdentifierNumber?: string
   AND?: Prisma.BankAccountWhereInput | Prisma.BankAccountWhereInput[]
   OR?: Prisma.BankAccountWhereInput[]
   NOT?: Prisma.BankAccountWhereInput | Prisma.BankAccountWhereInput[]
   bankName?: Prisma.StringNullableFilter<"BankAccount"> | string | null
-  accountIdentifierNumber?: Prisma.StringFilter<"BankAccount"> | string
   accountNumber?: Prisma.StringNullableFilter<"BankAccount"> | string | null
   accountName?: Prisma.StringNullableFilter<"BankAccount"> | string | null
   createdAt?: Prisma.DateTimeFilter<"BankAccount"> | Date | string
-  updatedAt?: Prisma.DateTimeFilter<"BankAccount"> | Date | string
   deletedAt?: Prisma.DateTimeNullableFilter<"BankAccount"> | Date | string | null
+  updatedAt?: Prisma.DateTimeFilter<"BankAccount"> | Date | string
   transactions?: Prisma.TransactionListRelationFilter
-}, "id" | "name">
+}, "id" | "accountIdentifierNumber">
 
 export type BankAccountOrderByWithAggregationInput = {
   id?: Prisma.SortOrder
-  name?: Prisma.SortOrder
   bankName?: Prisma.SortOrderInput | Prisma.SortOrder
   accountIdentifierNumber?: Prisma.SortOrder
   accountNumber?: Prisma.SortOrderInput | Prisma.SortOrder
   accountName?: Prisma.SortOrderInput | Prisma.SortOrder
   createdAt?: Prisma.SortOrder
-  updatedAt?: Prisma.SortOrder
   deletedAt?: Prisma.SortOrderInput | Prisma.SortOrder
+  updatedAt?: Prisma.SortOrder
   _count?: Prisma.BankAccountCountOrderByAggregateInput
   _max?: Prisma.BankAccountMaxOrderByAggregateInput
   _min?: Prisma.BankAccountMinOrderByAggregateInput
@@ -266,138 +255,127 @@ export type BankAccountScalarWhereWithAggregatesInput = {
   OR?: Prisma.BankAccountScalarWhereWithAggregatesInput[]
   NOT?: Prisma.BankAccountScalarWhereWithAggregatesInput | Prisma.BankAccountScalarWhereWithAggregatesInput[]
   id?: Prisma.UuidWithAggregatesFilter<"BankAccount"> | string
-  name?: Prisma.StringWithAggregatesFilter<"BankAccount"> | string
   bankName?: Prisma.StringNullableWithAggregatesFilter<"BankAccount"> | string | null
   accountIdentifierNumber?: Prisma.StringWithAggregatesFilter<"BankAccount"> | string
   accountNumber?: Prisma.StringNullableWithAggregatesFilter<"BankAccount"> | string | null
   accountName?: Prisma.StringNullableWithAggregatesFilter<"BankAccount"> | string | null
   createdAt?: Prisma.DateTimeWithAggregatesFilter<"BankAccount"> | Date | string
-  updatedAt?: Prisma.DateTimeWithAggregatesFilter<"BankAccount"> | Date | string
   deletedAt?: Prisma.DateTimeNullableWithAggregatesFilter<"BankAccount"> | Date | string | null
+  updatedAt?: Prisma.DateTimeWithAggregatesFilter<"BankAccount"> | Date | string
 }
 
 export type BankAccountCreateInput = {
   id?: string
-  name: string
   bankName?: string | null
   accountIdentifierNumber: string
   accountNumber?: string | null
   accountName?: string | null
   createdAt?: Date | string
-  updatedAt?: Date | string
   deletedAt?: Date | string | null
+  updatedAt?: Date | string
   transactions?: Prisma.TransactionCreateNestedManyWithoutBankAccountInput
 }
 
 export type BankAccountUncheckedCreateInput = {
   id?: string
-  name: string
   bankName?: string | null
   accountIdentifierNumber: string
   accountNumber?: string | null
   accountName?: string | null
   createdAt?: Date | string
-  updatedAt?: Date | string
   deletedAt?: Date | string | null
+  updatedAt?: Date | string
   transactions?: Prisma.TransactionUncheckedCreateNestedManyWithoutBankAccountInput
 }
 
 export type BankAccountUpdateInput = {
   id?: Prisma.StringFieldUpdateOperationsInput | string
-  name?: Prisma.StringFieldUpdateOperationsInput | string
   bankName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   accountIdentifierNumber?: Prisma.StringFieldUpdateOperationsInput | string
   accountNumber?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   accountName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   transactions?: Prisma.TransactionUpdateManyWithoutBankAccountNestedInput
 }
 
 export type BankAccountUncheckedUpdateInput = {
   id?: Prisma.StringFieldUpdateOperationsInput | string
-  name?: Prisma.StringFieldUpdateOperationsInput | string
   bankName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   accountIdentifierNumber?: Prisma.StringFieldUpdateOperationsInput | string
   accountNumber?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   accountName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   transactions?: Prisma.TransactionUncheckedUpdateManyWithoutBankAccountNestedInput
 }
 
 export type BankAccountCreateManyInput = {
   id?: string
-  name: string
   bankName?: string | null
   accountIdentifierNumber: string
   accountNumber?: string | null
   accountName?: string | null
   createdAt?: Date | string
-  updatedAt?: Date | string
   deletedAt?: Date | string | null
+  updatedAt?: Date | string
 }
 
 export type BankAccountUpdateManyMutationInput = {
   id?: Prisma.StringFieldUpdateOperationsInput | string
-  name?: Prisma.StringFieldUpdateOperationsInput | string
   bankName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   accountIdentifierNumber?: Prisma.StringFieldUpdateOperationsInput | string
   accountNumber?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   accountName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
 }
 
 export type BankAccountUncheckedUpdateManyInput = {
   id?: Prisma.StringFieldUpdateOperationsInput | string
-  name?: Prisma.StringFieldUpdateOperationsInput | string
   bankName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   accountIdentifierNumber?: Prisma.StringFieldUpdateOperationsInput | string
   accountNumber?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   accountName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
 }
 
 export type BankAccountCountOrderByAggregateInput = {
   id?: Prisma.SortOrder
-  name?: Prisma.SortOrder
   bankName?: Prisma.SortOrder
   accountIdentifierNumber?: Prisma.SortOrder
   accountNumber?: Prisma.SortOrder
   accountName?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
-  updatedAt?: Prisma.SortOrder
   deletedAt?: Prisma.SortOrder
+  updatedAt?: Prisma.SortOrder
 }
 
 export type BankAccountMaxOrderByAggregateInput = {
   id?: Prisma.SortOrder
-  name?: Prisma.SortOrder
   bankName?: Prisma.SortOrder
   accountIdentifierNumber?: Prisma.SortOrder
   accountNumber?: Prisma.SortOrder
   accountName?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
-  updatedAt?: Prisma.SortOrder
   deletedAt?: Prisma.SortOrder
+  updatedAt?: Prisma.SortOrder
 }
 
 export type BankAccountMinOrderByAggregateInput = {
   id?: Prisma.SortOrder
-  name?: Prisma.SortOrder
   bankName?: Prisma.SortOrder
   accountIdentifierNumber?: Prisma.SortOrder
   accountNumber?: Prisma.SortOrder
   accountName?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
-  updatedAt?: Prisma.SortOrder
   deletedAt?: Prisma.SortOrder
+  updatedAt?: Prisma.SortOrder
 }
 
 export type BankAccountScalarRelationFilter = {
@@ -421,26 +399,24 @@ export type BankAccountUpdateOneRequiredWithoutTransactionsNestedInput = {
 
 export type BankAccountCreateWithoutTransactionsInput = {
   id?: string
-  name: string
   bankName?: string | null
   accountIdentifierNumber: string
   accountNumber?: string | null
   accountName?: string | null
   createdAt?: Date | string
-  updatedAt?: Date | string
   deletedAt?: Date | string | null
+  updatedAt?: Date | string
 }
 
 export type BankAccountUncheckedCreateWithoutTransactionsInput = {
   id?: string
-  name: string
   bankName?: string | null
   accountIdentifierNumber: string
   accountNumber?: string | null
   accountName?: string | null
   createdAt?: Date | string
-  updatedAt?: Date | string
   deletedAt?: Date | string | null
+  updatedAt?: Date | string
 }
 
 export type BankAccountCreateOrConnectWithoutTransactionsInput = {
@@ -461,26 +437,24 @@ export type BankAccountUpdateToOneWithWhereWithoutTransactionsInput = {
 
 export type BankAccountUpdateWithoutTransactionsInput = {
   id?: Prisma.StringFieldUpdateOperationsInput | string
-  name?: Prisma.StringFieldUpdateOperationsInput | string
   bankName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   accountIdentifierNumber?: Prisma.StringFieldUpdateOperationsInput | string
   accountNumber?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   accountName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
 }
 
 export type BankAccountUncheckedUpdateWithoutTransactionsInput = {
   id?: Prisma.StringFieldUpdateOperationsInput | string
-  name?: Prisma.StringFieldUpdateOperationsInput | string
   bankName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   accountIdentifierNumber?: Prisma.StringFieldUpdateOperationsInput | string
   accountNumber?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   accountName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
 }
 
 
@@ -516,55 +490,51 @@ export type BankAccountCountOutputTypeCountTransactionsArgs<ExtArgs extends runt
 
 export type BankAccountSelect<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetSelect<{
   id?: boolean
-  name?: boolean
   bankName?: boolean
   accountIdentifierNumber?: boolean
   accountNumber?: boolean
   accountName?: boolean
   createdAt?: boolean
-  updatedAt?: boolean
   deletedAt?: boolean
+  updatedAt?: boolean
   transactions?: boolean | Prisma.BankAccount$transactionsArgs<ExtArgs>
   _count?: boolean | Prisma.BankAccountCountOutputTypeDefaultArgs<ExtArgs>
 }, ExtArgs["result"]["bankAccount"]>
 
 export type BankAccountSelectCreateManyAndReturn<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetSelect<{
   id?: boolean
-  name?: boolean
   bankName?: boolean
   accountIdentifierNumber?: boolean
   accountNumber?: boolean
   accountName?: boolean
   createdAt?: boolean
-  updatedAt?: boolean
   deletedAt?: boolean
+  updatedAt?: boolean
 }, ExtArgs["result"]["bankAccount"]>
 
 export type BankAccountSelectUpdateManyAndReturn<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetSelect<{
   id?: boolean
-  name?: boolean
   bankName?: boolean
   accountIdentifierNumber?: boolean
   accountNumber?: boolean
   accountName?: boolean
   createdAt?: boolean
-  updatedAt?: boolean
   deletedAt?: boolean
+  updatedAt?: boolean
 }, ExtArgs["result"]["bankAccount"]>
 
 export type BankAccountSelectScalar = {
   id?: boolean
-  name?: boolean
   bankName?: boolean
   accountIdentifierNumber?: boolean
   accountNumber?: boolean
   accountName?: boolean
   createdAt?: boolean
-  updatedAt?: boolean
   deletedAt?: boolean
+  updatedAt?: boolean
 }
 
-export type BankAccountOmit<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetOmit<"id" | "name" | "bankName" | "accountIdentifierNumber" | "accountNumber" | "accountName" | "createdAt" | "updatedAt" | "deletedAt", ExtArgs["result"]["bankAccount"]>
+export type BankAccountOmit<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetOmit<"id" | "bankName" | "accountIdentifierNumber" | "accountNumber" | "accountName" | "createdAt" | "deletedAt" | "updatedAt", ExtArgs["result"]["bankAccount"]>
 export type BankAccountInclude<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
   transactions?: boolean | Prisma.BankAccount$transactionsArgs<ExtArgs>
   _count?: boolean | Prisma.BankAccountCountOutputTypeDefaultArgs<ExtArgs>
@@ -579,14 +549,13 @@ export type $BankAccountPayload<ExtArgs extends runtime.Types.Extensions.Interna
   }
   scalars: runtime.Types.Extensions.GetPayloadResult<{
     id: string
-    name: string
     bankName: string | null
     accountIdentifierNumber: string
     accountNumber: string | null
     accountName: string | null
     createdAt: Date
-    updatedAt: Date
     deletedAt: Date | null
+    updatedAt: Date
   }, ExtArgs["result"]["bankAccount"]>
   composites: {}
 }
@@ -1012,14 +981,13 @@ export interface Prisma__BankAccountClient<T, Null = never, ExtArgs extends runt
  */
 export interface BankAccountFieldRefs {
   readonly id: Prisma.FieldRef<"BankAccount", 'String'>
-  readonly name: Prisma.FieldRef<"BankAccount", 'String'>
   readonly bankName: Prisma.FieldRef<"BankAccount", 'String'>
   readonly accountIdentifierNumber: Prisma.FieldRef<"BankAccount", 'String'>
   readonly accountNumber: Prisma.FieldRef<"BankAccount", 'String'>
   readonly accountName: Prisma.FieldRef<"BankAccount", 'String'>
   readonly createdAt: Prisma.FieldRef<"BankAccount", 'DateTime'>
-  readonly updatedAt: Prisma.FieldRef<"BankAccount", 'DateTime'>
   readonly deletedAt: Prisma.FieldRef<"BankAccount", 'DateTime'>
+  readonly updatedAt: Prisma.FieldRef<"BankAccount", 'DateTime'>
 }
     
 

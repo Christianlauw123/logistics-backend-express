@@ -28,24 +28,24 @@ export type CityMinAggregateOutputType = {
   id: string | null
   name: string | null
   createdAt: Date | null
-  updatedAt: Date | null
   deletedAt: Date | null
+  updatedAt: Date | null
 }
 
 export type CityMaxAggregateOutputType = {
   id: string | null
   name: string | null
   createdAt: Date | null
-  updatedAt: Date | null
   deletedAt: Date | null
+  updatedAt: Date | null
 }
 
 export type CityCountAggregateOutputType = {
   id: number
   name: number
   createdAt: number
-  updatedAt: number
   deletedAt: number
+  updatedAt: number
   _all: number
 }
 
@@ -54,24 +54,24 @@ export type CityMinAggregateInputType = {
   id?: true
   name?: true
   createdAt?: true
-  updatedAt?: true
   deletedAt?: true
+  updatedAt?: true
 }
 
 export type CityMaxAggregateInputType = {
   id?: true
   name?: true
   createdAt?: true
-  updatedAt?: true
   deletedAt?: true
+  updatedAt?: true
 }
 
 export type CityCountAggregateInputType = {
   id?: true
   name?: true
   createdAt?: true
-  updatedAt?: true
   deletedAt?: true
+  updatedAt?: true
   _all?: true
 }
 
@@ -151,8 +151,8 @@ export type CityGroupByOutputType = {
   id: string
   name: string
   createdAt: Date
-  updatedAt: Date
   deletedAt: Date | null
+  updatedAt: Date
   _count: CityCountAggregateOutputType | null
   _min: CityMinAggregateOutputType | null
   _max: CityMaxAggregateOutputType | null
@@ -180,16 +180,16 @@ export type CityWhereInput = {
   id?: Prisma.UuidFilter<"City"> | string
   name?: Prisma.StringFilter<"City"> | string
   createdAt?: Prisma.DateTimeFilter<"City"> | Date | string
-  updatedAt?: Prisma.DateTimeFilter<"City"> | Date | string
   deletedAt?: Prisma.DateTimeNullableFilter<"City"> | Date | string | null
+  updatedAt?: Prisma.DateTimeFilter<"City"> | Date | string
 }
 
 export type CityOrderByWithRelationInput = {
   id?: Prisma.SortOrder
   name?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
-  updatedAt?: Prisma.SortOrder
   deletedAt?: Prisma.SortOrderInput | Prisma.SortOrder
+  updatedAt?: Prisma.SortOrder
 }
 
 export type CityWhereUniqueInput = Prisma.AtLeast<{
@@ -199,16 +199,16 @@ export type CityWhereUniqueInput = Prisma.AtLeast<{
   NOT?: Prisma.CityWhereInput | Prisma.CityWhereInput[]
   name?: Prisma.StringFilter<"City"> | string
   createdAt?: Prisma.DateTimeFilter<"City"> | Date | string
-  updatedAt?: Prisma.DateTimeFilter<"City"> | Date | string
   deletedAt?: Prisma.DateTimeNullableFilter<"City"> | Date | string | null
+  updatedAt?: Prisma.DateTimeFilter<"City"> | Date | string
 }, "id">
 
 export type CityOrderByWithAggregationInput = {
   id?: Prisma.SortOrder
   name?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
-  updatedAt?: Prisma.SortOrder
   deletedAt?: Prisma.SortOrderInput | Prisma.SortOrder
+  updatedAt?: Prisma.SortOrder
   _count?: Prisma.CityCountOrderByAggregateInput
   _max?: Prisma.CityMaxOrderByAggregateInput
   _min?: Prisma.CityMinOrderByAggregateInput
@@ -221,88 +221,88 @@ export type CityScalarWhereWithAggregatesInput = {
   id?: Prisma.UuidWithAggregatesFilter<"City"> | string
   name?: Prisma.StringWithAggregatesFilter<"City"> | string
   createdAt?: Prisma.DateTimeWithAggregatesFilter<"City"> | Date | string
-  updatedAt?: Prisma.DateTimeWithAggregatesFilter<"City"> | Date | string
   deletedAt?: Prisma.DateTimeNullableWithAggregatesFilter<"City"> | Date | string | null
+  updatedAt?: Prisma.DateTimeWithAggregatesFilter<"City"> | Date | string
 }
 
 export type CityCreateInput = {
   id?: string
   name: string
   createdAt?: Date | string
-  updatedAt?: Date | string
   deletedAt?: Date | string | null
+  updatedAt?: Date | string
 }
 
 export type CityUncheckedCreateInput = {
   id?: string
   name: string
   createdAt?: Date | string
-  updatedAt?: Date | string
   deletedAt?: Date | string | null
+  updatedAt?: Date | string
 }
 
 export type CityUpdateInput = {
   id?: Prisma.StringFieldUpdateOperationsInput | string
   name?: Prisma.StringFieldUpdateOperationsInput | string
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
 }
 
 export type CityUncheckedUpdateInput = {
   id?: Prisma.StringFieldUpdateOperationsInput | string
   name?: Prisma.StringFieldUpdateOperationsInput | string
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
 }
 
 export type CityCreateManyInput = {
   id?: string
   name: string
   createdAt?: Date | string
-  updatedAt?: Date | string
   deletedAt?: Date | string | null
+  updatedAt?: Date | string
 }
 
 export type CityUpdateManyMutationInput = {
   id?: Prisma.StringFieldUpdateOperationsInput | string
   name?: Prisma.StringFieldUpdateOperationsInput | string
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
 }
 
 export type CityUncheckedUpdateManyInput = {
   id?: Prisma.StringFieldUpdateOperationsInput | string
   name?: Prisma.StringFieldUpdateOperationsInput | string
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
 }
 
 export type CityCountOrderByAggregateInput = {
   id?: Prisma.SortOrder
   name?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
-  updatedAt?: Prisma.SortOrder
   deletedAt?: Prisma.SortOrder
+  updatedAt?: Prisma.SortOrder
 }
 
 export type CityMaxOrderByAggregateInput = {
   id?: Prisma.SortOrder
   name?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
-  updatedAt?: Prisma.SortOrder
   deletedAt?: Prisma.SortOrder
+  updatedAt?: Prisma.SortOrder
 }
 
 export type CityMinOrderByAggregateInput = {
   id?: Prisma.SortOrder
   name?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
-  updatedAt?: Prisma.SortOrder
   deletedAt?: Prisma.SortOrder
+  updatedAt?: Prisma.SortOrder
 }
 
 
@@ -311,35 +311,35 @@ export type CitySelect<ExtArgs extends runtime.Types.Extensions.InternalArgs = r
   id?: boolean
   name?: boolean
   createdAt?: boolean
-  updatedAt?: boolean
   deletedAt?: boolean
+  updatedAt?: boolean
 }, ExtArgs["result"]["city"]>
 
 export type CitySelectCreateManyAndReturn<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetSelect<{
   id?: boolean
   name?: boolean
   createdAt?: boolean
-  updatedAt?: boolean
   deletedAt?: boolean
+  updatedAt?: boolean
 }, ExtArgs["result"]["city"]>
 
 export type CitySelectUpdateManyAndReturn<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetSelect<{
   id?: boolean
   name?: boolean
   createdAt?: boolean
-  updatedAt?: boolean
   deletedAt?: boolean
+  updatedAt?: boolean
 }, ExtArgs["result"]["city"]>
 
 export type CitySelectScalar = {
   id?: boolean
   name?: boolean
   createdAt?: boolean
-  updatedAt?: boolean
   deletedAt?: boolean
+  updatedAt?: boolean
 }
 
-export type CityOmit<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetOmit<"id" | "name" | "createdAt" | "updatedAt" | "deletedAt", ExtArgs["result"]["city"]>
+export type CityOmit<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetOmit<"id" | "name" | "createdAt" | "deletedAt" | "updatedAt", ExtArgs["result"]["city"]>
 
 export type $CityPayload<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
   name: "City"
@@ -348,8 +348,8 @@ export type $CityPayload<ExtArgs extends runtime.Types.Extensions.InternalArgs =
     id: string
     name: string
     createdAt: Date
-    updatedAt: Date
     deletedAt: Date | null
+    updatedAt: Date
   }, ExtArgs["result"]["city"]>
   composites: {}
 }
@@ -776,8 +776,8 @@ export interface CityFieldRefs {
   readonly id: Prisma.FieldRef<"City", 'String'>
   readonly name: Prisma.FieldRef<"City", 'String'>
   readonly createdAt: Prisma.FieldRef<"City", 'DateTime'>
-  readonly updatedAt: Prisma.FieldRef<"City", 'DateTime'>
   readonly deletedAt: Prisma.FieldRef<"City", 'DateTime'>
+  readonly updatedAt: Prisma.FieldRef<"City", 'DateTime'>
 }
     
 

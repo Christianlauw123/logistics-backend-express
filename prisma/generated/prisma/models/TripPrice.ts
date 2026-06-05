@@ -41,8 +41,8 @@ export type TripPriceMinAggregateOutputType = {
   originSubDistrictId: string | null
   destSubDistrictId: string | null
   createdAt: Date | null
-  updatedAt: Date | null
   deletedAt: Date | null
+  updatedAt: Date | null
 }
 
 export type TripPriceMaxAggregateOutputType = {
@@ -52,8 +52,8 @@ export type TripPriceMaxAggregateOutputType = {
   originSubDistrictId: string | null
   destSubDistrictId: string | null
   createdAt: Date | null
-  updatedAt: Date | null
   deletedAt: Date | null
+  updatedAt: Date | null
 }
 
 export type TripPriceCountAggregateOutputType = {
@@ -63,8 +63,8 @@ export type TripPriceCountAggregateOutputType = {
   originSubDistrictId: number
   destSubDistrictId: number
   createdAt: number
-  updatedAt: number
   deletedAt: number
+  updatedAt: number
   _all: number
 }
 
@@ -84,8 +84,8 @@ export type TripPriceMinAggregateInputType = {
   originSubDistrictId?: true
   destSubDistrictId?: true
   createdAt?: true
-  updatedAt?: true
   deletedAt?: true
+  updatedAt?: true
 }
 
 export type TripPriceMaxAggregateInputType = {
@@ -95,8 +95,8 @@ export type TripPriceMaxAggregateInputType = {
   originSubDistrictId?: true
   destSubDistrictId?: true
   createdAt?: true
-  updatedAt?: true
   deletedAt?: true
+  updatedAt?: true
 }
 
 export type TripPriceCountAggregateInputType = {
@@ -106,8 +106,8 @@ export type TripPriceCountAggregateInputType = {
   originSubDistrictId?: true
   destSubDistrictId?: true
   createdAt?: true
-  updatedAt?: true
   deletedAt?: true
+  updatedAt?: true
   _all?: true
 }
 
@@ -204,8 +204,8 @@ export type TripPriceGroupByOutputType = {
   originSubDistrictId: string
   destSubDistrictId: string
   createdAt: Date
-  updatedAt: Date
   deletedAt: Date | null
+  updatedAt: Date
   _count: TripPriceCountAggregateOutputType | null
   _avg: TripPriceAvgAggregateOutputType | null
   _sum: TripPriceSumAggregateOutputType | null
@@ -238,12 +238,12 @@ export type TripPriceWhereInput = {
   originSubDistrictId?: Prisma.UuidFilter<"TripPrice"> | string
   destSubDistrictId?: Prisma.UuidFilter<"TripPrice"> | string
   createdAt?: Prisma.DateTimeFilter<"TripPrice"> | Date | string
-  updatedAt?: Prisma.DateTimeFilter<"TripPrice"> | Date | string
   deletedAt?: Prisma.DateTimeNullableFilter<"TripPrice"> | Date | string | null
+  updatedAt?: Prisma.DateTimeFilter<"TripPrice"> | Date | string
   transactions?: Prisma.TransactionListRelationFilter
   customer?: Prisma.XOR<Prisma.CustomerScalarRelationFilter, Prisma.CustomerWhereInput>
-  originSubDistrict?: Prisma.XOR<Prisma.SubDistrictScalarRelationFilter, Prisma.SubDistrictWhereInput>
   destSubDistrict?: Prisma.XOR<Prisma.SubDistrictScalarRelationFilter, Prisma.SubDistrictWhereInput>
+  originSubDistrict?: Prisma.XOR<Prisma.SubDistrictScalarRelationFilter, Prisma.SubDistrictWhereInput>
 }
 
 export type TripPriceOrderByWithRelationInput = {
@@ -253,12 +253,12 @@ export type TripPriceOrderByWithRelationInput = {
   originSubDistrictId?: Prisma.SortOrder
   destSubDistrictId?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
-  updatedAt?: Prisma.SortOrder
   deletedAt?: Prisma.SortOrderInput | Prisma.SortOrder
+  updatedAt?: Prisma.SortOrder
   transactions?: Prisma.TransactionOrderByRelationAggregateInput
   customer?: Prisma.CustomerOrderByWithRelationInput
-  originSubDistrict?: Prisma.SubDistrictOrderByWithRelationInput
   destSubDistrict?: Prisma.SubDistrictOrderByWithRelationInput
+  originSubDistrict?: Prisma.SubDistrictOrderByWithRelationInput
 }
 
 export type TripPriceWhereUniqueInput = Prisma.AtLeast<{
@@ -271,12 +271,12 @@ export type TripPriceWhereUniqueInput = Prisma.AtLeast<{
   originSubDistrictId?: Prisma.UuidFilter<"TripPrice"> | string
   destSubDistrictId?: Prisma.UuidFilter<"TripPrice"> | string
   createdAt?: Prisma.DateTimeFilter<"TripPrice"> | Date | string
-  updatedAt?: Prisma.DateTimeFilter<"TripPrice"> | Date | string
   deletedAt?: Prisma.DateTimeNullableFilter<"TripPrice"> | Date | string | null
+  updatedAt?: Prisma.DateTimeFilter<"TripPrice"> | Date | string
   transactions?: Prisma.TransactionListRelationFilter
   customer?: Prisma.XOR<Prisma.CustomerScalarRelationFilter, Prisma.CustomerWhereInput>
-  originSubDistrict?: Prisma.XOR<Prisma.SubDistrictScalarRelationFilter, Prisma.SubDistrictWhereInput>
   destSubDistrict?: Prisma.XOR<Prisma.SubDistrictScalarRelationFilter, Prisma.SubDistrictWhereInput>
+  originSubDistrict?: Prisma.XOR<Prisma.SubDistrictScalarRelationFilter, Prisma.SubDistrictWhereInput>
 }, "id">
 
 export type TripPriceOrderByWithAggregationInput = {
@@ -286,8 +286,8 @@ export type TripPriceOrderByWithAggregationInput = {
   originSubDistrictId?: Prisma.SortOrder
   destSubDistrictId?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
-  updatedAt?: Prisma.SortOrder
   deletedAt?: Prisma.SortOrderInput | Prisma.SortOrder
+  updatedAt?: Prisma.SortOrder
   _count?: Prisma.TripPriceCountOrderByAggregateInput
   _avg?: Prisma.TripPriceAvgOrderByAggregateInput
   _max?: Prisma.TripPriceMaxOrderByAggregateInput
@@ -305,20 +305,20 @@ export type TripPriceScalarWhereWithAggregatesInput = {
   originSubDistrictId?: Prisma.UuidWithAggregatesFilter<"TripPrice"> | string
   destSubDistrictId?: Prisma.UuidWithAggregatesFilter<"TripPrice"> | string
   createdAt?: Prisma.DateTimeWithAggregatesFilter<"TripPrice"> | Date | string
-  updatedAt?: Prisma.DateTimeWithAggregatesFilter<"TripPrice"> | Date | string
   deletedAt?: Prisma.DateTimeNullableWithAggregatesFilter<"TripPrice"> | Date | string | null
+  updatedAt?: Prisma.DateTimeWithAggregatesFilter<"TripPrice"> | Date | string
 }
 
 export type TripPriceCreateInput = {
   id?: string
   basePrice: runtime.Decimal | runtime.DecimalJsLike | number | string
   createdAt?: Date | string
-  updatedAt?: Date | string
   deletedAt?: Date | string | null
+  updatedAt?: Date | string
   transactions?: Prisma.TransactionCreateNestedManyWithoutTripPriceInput
   customer: Prisma.CustomerCreateNestedOneWithoutTripPricesInput
-  originSubDistrict: Prisma.SubDistrictCreateNestedOneWithoutOriginTripPricesInput
   destSubDistrict: Prisma.SubDistrictCreateNestedOneWithoutDestTripPricesInput
+  originSubDistrict: Prisma.SubDistrictCreateNestedOneWithoutOriginTripPricesInput
 }
 
 export type TripPriceUncheckedCreateInput = {
@@ -328,8 +328,8 @@ export type TripPriceUncheckedCreateInput = {
   originSubDistrictId: string
   destSubDistrictId: string
   createdAt?: Date | string
-  updatedAt?: Date | string
   deletedAt?: Date | string | null
+  updatedAt?: Date | string
   transactions?: Prisma.TransactionUncheckedCreateNestedManyWithoutTripPriceInput
 }
 
@@ -337,12 +337,12 @@ export type TripPriceUpdateInput = {
   id?: Prisma.StringFieldUpdateOperationsInput | string
   basePrice?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   transactions?: Prisma.TransactionUpdateManyWithoutTripPriceNestedInput
   customer?: Prisma.CustomerUpdateOneRequiredWithoutTripPricesNestedInput
-  originSubDistrict?: Prisma.SubDistrictUpdateOneRequiredWithoutOriginTripPricesNestedInput
   destSubDistrict?: Prisma.SubDistrictUpdateOneRequiredWithoutDestTripPricesNestedInput
+  originSubDistrict?: Prisma.SubDistrictUpdateOneRequiredWithoutOriginTripPricesNestedInput
 }
 
 export type TripPriceUncheckedUpdateInput = {
@@ -352,8 +352,8 @@ export type TripPriceUncheckedUpdateInput = {
   originSubDistrictId?: Prisma.StringFieldUpdateOperationsInput | string
   destSubDistrictId?: Prisma.StringFieldUpdateOperationsInput | string
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   transactions?: Prisma.TransactionUncheckedUpdateManyWithoutTripPriceNestedInput
 }
 
@@ -364,16 +364,16 @@ export type TripPriceCreateManyInput = {
   originSubDistrictId: string
   destSubDistrictId: string
   createdAt?: Date | string
-  updatedAt?: Date | string
   deletedAt?: Date | string | null
+  updatedAt?: Date | string
 }
 
 export type TripPriceUpdateManyMutationInput = {
   id?: Prisma.StringFieldUpdateOperationsInput | string
   basePrice?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
 }
 
 export type TripPriceUncheckedUpdateManyInput = {
@@ -383,8 +383,8 @@ export type TripPriceUncheckedUpdateManyInput = {
   originSubDistrictId?: Prisma.StringFieldUpdateOperationsInput | string
   destSubDistrictId?: Prisma.StringFieldUpdateOperationsInput | string
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
 }
 
 export type TripPriceListRelationFilter = {
@@ -409,8 +409,8 @@ export type TripPriceCountOrderByAggregateInput = {
   originSubDistrictId?: Prisma.SortOrder
   destSubDistrictId?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
-  updatedAt?: Prisma.SortOrder
   deletedAt?: Prisma.SortOrder
+  updatedAt?: Prisma.SortOrder
 }
 
 export type TripPriceAvgOrderByAggregateInput = {
@@ -424,8 +424,8 @@ export type TripPriceMaxOrderByAggregateInput = {
   originSubDistrictId?: Prisma.SortOrder
   destSubDistrictId?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
-  updatedAt?: Prisma.SortOrder
   deletedAt?: Prisma.SortOrder
+  updatedAt?: Prisma.SortOrder
 }
 
 export type TripPriceMinOrderByAggregateInput = {
@@ -435,8 +435,8 @@ export type TripPriceMinOrderByAggregateInput = {
   originSubDistrictId?: Prisma.SortOrder
   destSubDistrictId?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
-  updatedAt?: Prisma.SortOrder
   deletedAt?: Prisma.SortOrder
+  updatedAt?: Prisma.SortOrder
 }
 
 export type TripPriceSumOrderByAggregateInput = {
@@ -485,13 +485,6 @@ export type TripPriceUncheckedUpdateManyWithoutCustomerNestedInput = {
   deleteMany?: Prisma.TripPriceScalarWhereInput | Prisma.TripPriceScalarWhereInput[]
 }
 
-export type TripPriceCreateNestedManyWithoutOriginSubDistrictInput = {
-  create?: Prisma.XOR<Prisma.TripPriceCreateWithoutOriginSubDistrictInput, Prisma.TripPriceUncheckedCreateWithoutOriginSubDistrictInput> | Prisma.TripPriceCreateWithoutOriginSubDistrictInput[] | Prisma.TripPriceUncheckedCreateWithoutOriginSubDistrictInput[]
-  connectOrCreate?: Prisma.TripPriceCreateOrConnectWithoutOriginSubDistrictInput | Prisma.TripPriceCreateOrConnectWithoutOriginSubDistrictInput[]
-  createMany?: Prisma.TripPriceCreateManyOriginSubDistrictInputEnvelope
-  connect?: Prisma.TripPriceWhereUniqueInput | Prisma.TripPriceWhereUniqueInput[]
-}
-
 export type TripPriceCreateNestedManyWithoutDestSubDistrictInput = {
   create?: Prisma.XOR<Prisma.TripPriceCreateWithoutDestSubDistrictInput, Prisma.TripPriceUncheckedCreateWithoutDestSubDistrictInput> | Prisma.TripPriceCreateWithoutDestSubDistrictInput[] | Prisma.TripPriceUncheckedCreateWithoutDestSubDistrictInput[]
   connectOrCreate?: Prisma.TripPriceCreateOrConnectWithoutDestSubDistrictInput | Prisma.TripPriceCreateOrConnectWithoutDestSubDistrictInput[]
@@ -499,7 +492,7 @@ export type TripPriceCreateNestedManyWithoutDestSubDistrictInput = {
   connect?: Prisma.TripPriceWhereUniqueInput | Prisma.TripPriceWhereUniqueInput[]
 }
 
-export type TripPriceUncheckedCreateNestedManyWithoutOriginSubDistrictInput = {
+export type TripPriceCreateNestedManyWithoutOriginSubDistrictInput = {
   create?: Prisma.XOR<Prisma.TripPriceCreateWithoutOriginSubDistrictInput, Prisma.TripPriceUncheckedCreateWithoutOriginSubDistrictInput> | Prisma.TripPriceCreateWithoutOriginSubDistrictInput[] | Prisma.TripPriceUncheckedCreateWithoutOriginSubDistrictInput[]
   connectOrCreate?: Prisma.TripPriceCreateOrConnectWithoutOriginSubDistrictInput | Prisma.TripPriceCreateOrConnectWithoutOriginSubDistrictInput[]
   createMany?: Prisma.TripPriceCreateManyOriginSubDistrictInputEnvelope
@@ -513,18 +506,11 @@ export type TripPriceUncheckedCreateNestedManyWithoutDestSubDistrictInput = {
   connect?: Prisma.TripPriceWhereUniqueInput | Prisma.TripPriceWhereUniqueInput[]
 }
 
-export type TripPriceUpdateManyWithoutOriginSubDistrictNestedInput = {
+export type TripPriceUncheckedCreateNestedManyWithoutOriginSubDistrictInput = {
   create?: Prisma.XOR<Prisma.TripPriceCreateWithoutOriginSubDistrictInput, Prisma.TripPriceUncheckedCreateWithoutOriginSubDistrictInput> | Prisma.TripPriceCreateWithoutOriginSubDistrictInput[] | Prisma.TripPriceUncheckedCreateWithoutOriginSubDistrictInput[]
   connectOrCreate?: Prisma.TripPriceCreateOrConnectWithoutOriginSubDistrictInput | Prisma.TripPriceCreateOrConnectWithoutOriginSubDistrictInput[]
-  upsert?: Prisma.TripPriceUpsertWithWhereUniqueWithoutOriginSubDistrictInput | Prisma.TripPriceUpsertWithWhereUniqueWithoutOriginSubDistrictInput[]
   createMany?: Prisma.TripPriceCreateManyOriginSubDistrictInputEnvelope
-  set?: Prisma.TripPriceWhereUniqueInput | Prisma.TripPriceWhereUniqueInput[]
-  disconnect?: Prisma.TripPriceWhereUniqueInput | Prisma.TripPriceWhereUniqueInput[]
-  delete?: Prisma.TripPriceWhereUniqueInput | Prisma.TripPriceWhereUniqueInput[]
   connect?: Prisma.TripPriceWhereUniqueInput | Prisma.TripPriceWhereUniqueInput[]
-  update?: Prisma.TripPriceUpdateWithWhereUniqueWithoutOriginSubDistrictInput | Prisma.TripPriceUpdateWithWhereUniqueWithoutOriginSubDistrictInput[]
-  updateMany?: Prisma.TripPriceUpdateManyWithWhereWithoutOriginSubDistrictInput | Prisma.TripPriceUpdateManyWithWhereWithoutOriginSubDistrictInput[]
-  deleteMany?: Prisma.TripPriceScalarWhereInput | Prisma.TripPriceScalarWhereInput[]
 }
 
 export type TripPriceUpdateManyWithoutDestSubDistrictNestedInput = {
@@ -541,7 +527,7 @@ export type TripPriceUpdateManyWithoutDestSubDistrictNestedInput = {
   deleteMany?: Prisma.TripPriceScalarWhereInput | Prisma.TripPriceScalarWhereInput[]
 }
 
-export type TripPriceUncheckedUpdateManyWithoutOriginSubDistrictNestedInput = {
+export type TripPriceUpdateManyWithoutOriginSubDistrictNestedInput = {
   create?: Prisma.XOR<Prisma.TripPriceCreateWithoutOriginSubDistrictInput, Prisma.TripPriceUncheckedCreateWithoutOriginSubDistrictInput> | Prisma.TripPriceCreateWithoutOriginSubDistrictInput[] | Prisma.TripPriceUncheckedCreateWithoutOriginSubDistrictInput[]
   connectOrCreate?: Prisma.TripPriceCreateOrConnectWithoutOriginSubDistrictInput | Prisma.TripPriceCreateOrConnectWithoutOriginSubDistrictInput[]
   upsert?: Prisma.TripPriceUpsertWithWhereUniqueWithoutOriginSubDistrictInput | Prisma.TripPriceUpsertWithWhereUniqueWithoutOriginSubDistrictInput[]
@@ -569,6 +555,20 @@ export type TripPriceUncheckedUpdateManyWithoutDestSubDistrictNestedInput = {
   deleteMany?: Prisma.TripPriceScalarWhereInput | Prisma.TripPriceScalarWhereInput[]
 }
 
+export type TripPriceUncheckedUpdateManyWithoutOriginSubDistrictNestedInput = {
+  create?: Prisma.XOR<Prisma.TripPriceCreateWithoutOriginSubDistrictInput, Prisma.TripPriceUncheckedCreateWithoutOriginSubDistrictInput> | Prisma.TripPriceCreateWithoutOriginSubDistrictInput[] | Prisma.TripPriceUncheckedCreateWithoutOriginSubDistrictInput[]
+  connectOrCreate?: Prisma.TripPriceCreateOrConnectWithoutOriginSubDistrictInput | Prisma.TripPriceCreateOrConnectWithoutOriginSubDistrictInput[]
+  upsert?: Prisma.TripPriceUpsertWithWhereUniqueWithoutOriginSubDistrictInput | Prisma.TripPriceUpsertWithWhereUniqueWithoutOriginSubDistrictInput[]
+  createMany?: Prisma.TripPriceCreateManyOriginSubDistrictInputEnvelope
+  set?: Prisma.TripPriceWhereUniqueInput | Prisma.TripPriceWhereUniqueInput[]
+  disconnect?: Prisma.TripPriceWhereUniqueInput | Prisma.TripPriceWhereUniqueInput[]
+  delete?: Prisma.TripPriceWhereUniqueInput | Prisma.TripPriceWhereUniqueInput[]
+  connect?: Prisma.TripPriceWhereUniqueInput | Prisma.TripPriceWhereUniqueInput[]
+  update?: Prisma.TripPriceUpdateWithWhereUniqueWithoutOriginSubDistrictInput | Prisma.TripPriceUpdateWithWhereUniqueWithoutOriginSubDistrictInput[]
+  updateMany?: Prisma.TripPriceUpdateManyWithWhereWithoutOriginSubDistrictInput | Prisma.TripPriceUpdateManyWithWhereWithoutOriginSubDistrictInput[]
+  deleteMany?: Prisma.TripPriceScalarWhereInput | Prisma.TripPriceScalarWhereInput[]
+}
+
 export type TripPriceCreateNestedOneWithoutTransactionsInput = {
   create?: Prisma.XOR<Prisma.TripPriceCreateWithoutTransactionsInput, Prisma.TripPriceUncheckedCreateWithoutTransactionsInput>
   connectOrCreate?: Prisma.TripPriceCreateOrConnectWithoutTransactionsInput
@@ -587,11 +587,11 @@ export type TripPriceCreateWithoutCustomerInput = {
   id?: string
   basePrice: runtime.Decimal | runtime.DecimalJsLike | number | string
   createdAt?: Date | string
-  updatedAt?: Date | string
   deletedAt?: Date | string | null
+  updatedAt?: Date | string
   transactions?: Prisma.TransactionCreateNestedManyWithoutTripPriceInput
-  originSubDistrict: Prisma.SubDistrictCreateNestedOneWithoutOriginTripPricesInput
   destSubDistrict: Prisma.SubDistrictCreateNestedOneWithoutDestTripPricesInput
+  originSubDistrict: Prisma.SubDistrictCreateNestedOneWithoutOriginTripPricesInput
 }
 
 export type TripPriceUncheckedCreateWithoutCustomerInput = {
@@ -600,8 +600,8 @@ export type TripPriceUncheckedCreateWithoutCustomerInput = {
   originSubDistrictId: string
   destSubDistrictId: string
   createdAt?: Date | string
-  updatedAt?: Date | string
   deletedAt?: Date | string | null
+  updatedAt?: Date | string
   transactions?: Prisma.TransactionUncheckedCreateNestedManyWithoutTripPriceInput
 }
 
@@ -641,48 +641,16 @@ export type TripPriceScalarWhereInput = {
   originSubDistrictId?: Prisma.UuidFilter<"TripPrice"> | string
   destSubDistrictId?: Prisma.UuidFilter<"TripPrice"> | string
   createdAt?: Prisma.DateTimeFilter<"TripPrice"> | Date | string
-  updatedAt?: Prisma.DateTimeFilter<"TripPrice"> | Date | string
   deletedAt?: Prisma.DateTimeNullableFilter<"TripPrice"> | Date | string | null
-}
-
-export type TripPriceCreateWithoutOriginSubDistrictInput = {
-  id?: string
-  basePrice: runtime.Decimal | runtime.DecimalJsLike | number | string
-  createdAt?: Date | string
-  updatedAt?: Date | string
-  deletedAt?: Date | string | null
-  transactions?: Prisma.TransactionCreateNestedManyWithoutTripPriceInput
-  customer: Prisma.CustomerCreateNestedOneWithoutTripPricesInput
-  destSubDistrict: Prisma.SubDistrictCreateNestedOneWithoutDestTripPricesInput
-}
-
-export type TripPriceUncheckedCreateWithoutOriginSubDistrictInput = {
-  id?: string
-  basePrice: runtime.Decimal | runtime.DecimalJsLike | number | string
-  customerId: string
-  destSubDistrictId: string
-  createdAt?: Date | string
-  updatedAt?: Date | string
-  deletedAt?: Date | string | null
-  transactions?: Prisma.TransactionUncheckedCreateNestedManyWithoutTripPriceInput
-}
-
-export type TripPriceCreateOrConnectWithoutOriginSubDistrictInput = {
-  where: Prisma.TripPriceWhereUniqueInput
-  create: Prisma.XOR<Prisma.TripPriceCreateWithoutOriginSubDistrictInput, Prisma.TripPriceUncheckedCreateWithoutOriginSubDistrictInput>
-}
-
-export type TripPriceCreateManyOriginSubDistrictInputEnvelope = {
-  data: Prisma.TripPriceCreateManyOriginSubDistrictInput | Prisma.TripPriceCreateManyOriginSubDistrictInput[]
-  skipDuplicates?: boolean
+  updatedAt?: Prisma.DateTimeFilter<"TripPrice"> | Date | string
 }
 
 export type TripPriceCreateWithoutDestSubDistrictInput = {
   id?: string
   basePrice: runtime.Decimal | runtime.DecimalJsLike | number | string
   createdAt?: Date | string
-  updatedAt?: Date | string
   deletedAt?: Date | string | null
+  updatedAt?: Date | string
   transactions?: Prisma.TransactionCreateNestedManyWithoutTripPriceInput
   customer: Prisma.CustomerCreateNestedOneWithoutTripPricesInput
   originSubDistrict: Prisma.SubDistrictCreateNestedOneWithoutOriginTripPricesInput
@@ -694,8 +662,8 @@ export type TripPriceUncheckedCreateWithoutDestSubDistrictInput = {
   customerId: string
   originSubDistrictId: string
   createdAt?: Date | string
-  updatedAt?: Date | string
   deletedAt?: Date | string | null
+  updatedAt?: Date | string
   transactions?: Prisma.TransactionUncheckedCreateNestedManyWithoutTripPriceInput
 }
 
@@ -709,20 +677,36 @@ export type TripPriceCreateManyDestSubDistrictInputEnvelope = {
   skipDuplicates?: boolean
 }
 
-export type TripPriceUpsertWithWhereUniqueWithoutOriginSubDistrictInput = {
+export type TripPriceCreateWithoutOriginSubDistrictInput = {
+  id?: string
+  basePrice: runtime.Decimal | runtime.DecimalJsLike | number | string
+  createdAt?: Date | string
+  deletedAt?: Date | string | null
+  updatedAt?: Date | string
+  transactions?: Prisma.TransactionCreateNestedManyWithoutTripPriceInput
+  customer: Prisma.CustomerCreateNestedOneWithoutTripPricesInput
+  destSubDistrict: Prisma.SubDistrictCreateNestedOneWithoutDestTripPricesInput
+}
+
+export type TripPriceUncheckedCreateWithoutOriginSubDistrictInput = {
+  id?: string
+  basePrice: runtime.Decimal | runtime.DecimalJsLike | number | string
+  customerId: string
+  destSubDistrictId: string
+  createdAt?: Date | string
+  deletedAt?: Date | string | null
+  updatedAt?: Date | string
+  transactions?: Prisma.TransactionUncheckedCreateNestedManyWithoutTripPriceInput
+}
+
+export type TripPriceCreateOrConnectWithoutOriginSubDistrictInput = {
   where: Prisma.TripPriceWhereUniqueInput
-  update: Prisma.XOR<Prisma.TripPriceUpdateWithoutOriginSubDistrictInput, Prisma.TripPriceUncheckedUpdateWithoutOriginSubDistrictInput>
   create: Prisma.XOR<Prisma.TripPriceCreateWithoutOriginSubDistrictInput, Prisma.TripPriceUncheckedCreateWithoutOriginSubDistrictInput>
 }
 
-export type TripPriceUpdateWithWhereUniqueWithoutOriginSubDistrictInput = {
-  where: Prisma.TripPriceWhereUniqueInput
-  data: Prisma.XOR<Prisma.TripPriceUpdateWithoutOriginSubDistrictInput, Prisma.TripPriceUncheckedUpdateWithoutOriginSubDistrictInput>
-}
-
-export type TripPriceUpdateManyWithWhereWithoutOriginSubDistrictInput = {
-  where: Prisma.TripPriceScalarWhereInput
-  data: Prisma.XOR<Prisma.TripPriceUpdateManyMutationInput, Prisma.TripPriceUncheckedUpdateManyWithoutOriginSubDistrictInput>
+export type TripPriceCreateManyOriginSubDistrictInputEnvelope = {
+  data: Prisma.TripPriceCreateManyOriginSubDistrictInput | Prisma.TripPriceCreateManyOriginSubDistrictInput[]
+  skipDuplicates?: boolean
 }
 
 export type TripPriceUpsertWithWhereUniqueWithoutDestSubDistrictInput = {
@@ -741,15 +725,31 @@ export type TripPriceUpdateManyWithWhereWithoutDestSubDistrictInput = {
   data: Prisma.XOR<Prisma.TripPriceUpdateManyMutationInput, Prisma.TripPriceUncheckedUpdateManyWithoutDestSubDistrictInput>
 }
 
+export type TripPriceUpsertWithWhereUniqueWithoutOriginSubDistrictInput = {
+  where: Prisma.TripPriceWhereUniqueInput
+  update: Prisma.XOR<Prisma.TripPriceUpdateWithoutOriginSubDistrictInput, Prisma.TripPriceUncheckedUpdateWithoutOriginSubDistrictInput>
+  create: Prisma.XOR<Prisma.TripPriceCreateWithoutOriginSubDistrictInput, Prisma.TripPriceUncheckedCreateWithoutOriginSubDistrictInput>
+}
+
+export type TripPriceUpdateWithWhereUniqueWithoutOriginSubDistrictInput = {
+  where: Prisma.TripPriceWhereUniqueInput
+  data: Prisma.XOR<Prisma.TripPriceUpdateWithoutOriginSubDistrictInput, Prisma.TripPriceUncheckedUpdateWithoutOriginSubDistrictInput>
+}
+
+export type TripPriceUpdateManyWithWhereWithoutOriginSubDistrictInput = {
+  where: Prisma.TripPriceScalarWhereInput
+  data: Prisma.XOR<Prisma.TripPriceUpdateManyMutationInput, Prisma.TripPriceUncheckedUpdateManyWithoutOriginSubDistrictInput>
+}
+
 export type TripPriceCreateWithoutTransactionsInput = {
   id?: string
   basePrice: runtime.Decimal | runtime.DecimalJsLike | number | string
   createdAt?: Date | string
-  updatedAt?: Date | string
   deletedAt?: Date | string | null
+  updatedAt?: Date | string
   customer: Prisma.CustomerCreateNestedOneWithoutTripPricesInput
-  originSubDistrict: Prisma.SubDistrictCreateNestedOneWithoutOriginTripPricesInput
   destSubDistrict: Prisma.SubDistrictCreateNestedOneWithoutDestTripPricesInput
+  originSubDistrict: Prisma.SubDistrictCreateNestedOneWithoutOriginTripPricesInput
 }
 
 export type TripPriceUncheckedCreateWithoutTransactionsInput = {
@@ -759,8 +759,8 @@ export type TripPriceUncheckedCreateWithoutTransactionsInput = {
   originSubDistrictId: string
   destSubDistrictId: string
   createdAt?: Date | string
-  updatedAt?: Date | string
   deletedAt?: Date | string | null
+  updatedAt?: Date | string
 }
 
 export type TripPriceCreateOrConnectWithoutTransactionsInput = {
@@ -783,11 +783,11 @@ export type TripPriceUpdateWithoutTransactionsInput = {
   id?: Prisma.StringFieldUpdateOperationsInput | string
   basePrice?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   customer?: Prisma.CustomerUpdateOneRequiredWithoutTripPricesNestedInput
-  originSubDistrict?: Prisma.SubDistrictUpdateOneRequiredWithoutOriginTripPricesNestedInput
   destSubDistrict?: Prisma.SubDistrictUpdateOneRequiredWithoutDestTripPricesNestedInput
+  originSubDistrict?: Prisma.SubDistrictUpdateOneRequiredWithoutOriginTripPricesNestedInput
 }
 
 export type TripPriceUncheckedUpdateWithoutTransactionsInput = {
@@ -797,8 +797,8 @@ export type TripPriceUncheckedUpdateWithoutTransactionsInput = {
   originSubDistrictId?: Prisma.StringFieldUpdateOperationsInput | string
   destSubDistrictId?: Prisma.StringFieldUpdateOperationsInput | string
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
 }
 
 export type TripPriceCreateManyCustomerInput = {
@@ -807,19 +807,19 @@ export type TripPriceCreateManyCustomerInput = {
   originSubDistrictId: string
   destSubDistrictId: string
   createdAt?: Date | string
-  updatedAt?: Date | string
   deletedAt?: Date | string | null
+  updatedAt?: Date | string
 }
 
 export type TripPriceUpdateWithoutCustomerInput = {
   id?: Prisma.StringFieldUpdateOperationsInput | string
   basePrice?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   transactions?: Prisma.TransactionUpdateManyWithoutTripPriceNestedInput
-  originSubDistrict?: Prisma.SubDistrictUpdateOneRequiredWithoutOriginTripPricesNestedInput
   destSubDistrict?: Prisma.SubDistrictUpdateOneRequiredWithoutDestTripPricesNestedInput
+  originSubDistrict?: Prisma.SubDistrictUpdateOneRequiredWithoutOriginTripPricesNestedInput
 }
 
 export type TripPriceUncheckedUpdateWithoutCustomerInput = {
@@ -828,8 +828,8 @@ export type TripPriceUncheckedUpdateWithoutCustomerInput = {
   originSubDistrictId?: Prisma.StringFieldUpdateOperationsInput | string
   destSubDistrictId?: Prisma.StringFieldUpdateOperationsInput | string
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   transactions?: Prisma.TransactionUncheckedUpdateManyWithoutTripPriceNestedInput
 }
 
@@ -839,18 +839,8 @@ export type TripPriceUncheckedUpdateManyWithoutCustomerInput = {
   originSubDistrictId?: Prisma.StringFieldUpdateOperationsInput | string
   destSubDistrictId?: Prisma.StringFieldUpdateOperationsInput | string
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-}
-
-export type TripPriceCreateManyOriginSubDistrictInput = {
-  id?: string
-  basePrice: runtime.Decimal | runtime.DecimalJsLike | number | string
-  customerId: string
-  destSubDistrictId: string
-  createdAt?: Date | string
-  updatedAt?: Date | string
-  deletedAt?: Date | string | null
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
 }
 
 export type TripPriceCreateManyDestSubDistrictInput = {
@@ -859,48 +849,26 @@ export type TripPriceCreateManyDestSubDistrictInput = {
   customerId: string
   originSubDistrictId: string
   createdAt?: Date | string
-  updatedAt?: Date | string
   deletedAt?: Date | string | null
+  updatedAt?: Date | string
 }
 
-export type TripPriceUpdateWithoutOriginSubDistrictInput = {
-  id?: Prisma.StringFieldUpdateOperationsInput | string
-  basePrice?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
-  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  transactions?: Prisma.TransactionUpdateManyWithoutTripPriceNestedInput
-  customer?: Prisma.CustomerUpdateOneRequiredWithoutTripPricesNestedInput
-  destSubDistrict?: Prisma.SubDistrictUpdateOneRequiredWithoutDestTripPricesNestedInput
-}
-
-export type TripPriceUncheckedUpdateWithoutOriginSubDistrictInput = {
-  id?: Prisma.StringFieldUpdateOperationsInput | string
-  basePrice?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
-  customerId?: Prisma.StringFieldUpdateOperationsInput | string
-  destSubDistrictId?: Prisma.StringFieldUpdateOperationsInput | string
-  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  transactions?: Prisma.TransactionUncheckedUpdateManyWithoutTripPriceNestedInput
-}
-
-export type TripPriceUncheckedUpdateManyWithoutOriginSubDistrictInput = {
-  id?: Prisma.StringFieldUpdateOperationsInput | string
-  basePrice?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
-  customerId?: Prisma.StringFieldUpdateOperationsInput | string
-  destSubDistrictId?: Prisma.StringFieldUpdateOperationsInput | string
-  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+export type TripPriceCreateManyOriginSubDistrictInput = {
+  id?: string
+  basePrice: runtime.Decimal | runtime.DecimalJsLike | number | string
+  customerId: string
+  destSubDistrictId: string
+  createdAt?: Date | string
+  deletedAt?: Date | string | null
+  updatedAt?: Date | string
 }
 
 export type TripPriceUpdateWithoutDestSubDistrictInput = {
   id?: Prisma.StringFieldUpdateOperationsInput | string
   basePrice?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   transactions?: Prisma.TransactionUpdateManyWithoutTripPriceNestedInput
   customer?: Prisma.CustomerUpdateOneRequiredWithoutTripPricesNestedInput
   originSubDistrict?: Prisma.SubDistrictUpdateOneRequiredWithoutOriginTripPricesNestedInput
@@ -912,8 +880,8 @@ export type TripPriceUncheckedUpdateWithoutDestSubDistrictInput = {
   customerId?: Prisma.StringFieldUpdateOperationsInput | string
   originSubDistrictId?: Prisma.StringFieldUpdateOperationsInput | string
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   transactions?: Prisma.TransactionUncheckedUpdateManyWithoutTripPriceNestedInput
 }
 
@@ -923,8 +891,40 @@ export type TripPriceUncheckedUpdateManyWithoutDestSubDistrictInput = {
   customerId?: Prisma.StringFieldUpdateOperationsInput | string
   originSubDistrictId?: Prisma.StringFieldUpdateOperationsInput | string
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+}
+
+export type TripPriceUpdateWithoutOriginSubDistrictInput = {
+  id?: Prisma.StringFieldUpdateOperationsInput | string
+  basePrice?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  transactions?: Prisma.TransactionUpdateManyWithoutTripPriceNestedInput
+  customer?: Prisma.CustomerUpdateOneRequiredWithoutTripPricesNestedInput
+  destSubDistrict?: Prisma.SubDistrictUpdateOneRequiredWithoutDestTripPricesNestedInput
+}
+
+export type TripPriceUncheckedUpdateWithoutOriginSubDistrictInput = {
+  id?: Prisma.StringFieldUpdateOperationsInput | string
+  basePrice?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  customerId?: Prisma.StringFieldUpdateOperationsInput | string
+  destSubDistrictId?: Prisma.StringFieldUpdateOperationsInput | string
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  transactions?: Prisma.TransactionUncheckedUpdateManyWithoutTripPriceNestedInput
+}
+
+export type TripPriceUncheckedUpdateManyWithoutOriginSubDistrictInput = {
+  id?: Prisma.StringFieldUpdateOperationsInput | string
+  basePrice?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  customerId?: Prisma.StringFieldUpdateOperationsInput | string
+  destSubDistrictId?: Prisma.StringFieldUpdateOperationsInput | string
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
 }
 
 
@@ -965,12 +965,12 @@ export type TripPriceSelect<ExtArgs extends runtime.Types.Extensions.InternalArg
   originSubDistrictId?: boolean
   destSubDistrictId?: boolean
   createdAt?: boolean
-  updatedAt?: boolean
   deletedAt?: boolean
+  updatedAt?: boolean
   transactions?: boolean | Prisma.TripPrice$transactionsArgs<ExtArgs>
   customer?: boolean | Prisma.CustomerDefaultArgs<ExtArgs>
-  originSubDistrict?: boolean | Prisma.SubDistrictDefaultArgs<ExtArgs>
   destSubDistrict?: boolean | Prisma.SubDistrictDefaultArgs<ExtArgs>
+  originSubDistrict?: boolean | Prisma.SubDistrictDefaultArgs<ExtArgs>
   _count?: boolean | Prisma.TripPriceCountOutputTypeDefaultArgs<ExtArgs>
 }, ExtArgs["result"]["tripPrice"]>
 
@@ -981,11 +981,11 @@ export type TripPriceSelectCreateManyAndReturn<ExtArgs extends runtime.Types.Ext
   originSubDistrictId?: boolean
   destSubDistrictId?: boolean
   createdAt?: boolean
-  updatedAt?: boolean
   deletedAt?: boolean
+  updatedAt?: boolean
   customer?: boolean | Prisma.CustomerDefaultArgs<ExtArgs>
-  originSubDistrict?: boolean | Prisma.SubDistrictDefaultArgs<ExtArgs>
   destSubDistrict?: boolean | Prisma.SubDistrictDefaultArgs<ExtArgs>
+  originSubDistrict?: boolean | Prisma.SubDistrictDefaultArgs<ExtArgs>
 }, ExtArgs["result"]["tripPrice"]>
 
 export type TripPriceSelectUpdateManyAndReturn<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetSelect<{
@@ -995,11 +995,11 @@ export type TripPriceSelectUpdateManyAndReturn<ExtArgs extends runtime.Types.Ext
   originSubDistrictId?: boolean
   destSubDistrictId?: boolean
   createdAt?: boolean
-  updatedAt?: boolean
   deletedAt?: boolean
+  updatedAt?: boolean
   customer?: boolean | Prisma.CustomerDefaultArgs<ExtArgs>
-  originSubDistrict?: boolean | Prisma.SubDistrictDefaultArgs<ExtArgs>
   destSubDistrict?: boolean | Prisma.SubDistrictDefaultArgs<ExtArgs>
+  originSubDistrict?: boolean | Prisma.SubDistrictDefaultArgs<ExtArgs>
 }, ExtArgs["result"]["tripPrice"]>
 
 export type TripPriceSelectScalar = {
@@ -1009,27 +1009,27 @@ export type TripPriceSelectScalar = {
   originSubDistrictId?: boolean
   destSubDistrictId?: boolean
   createdAt?: boolean
-  updatedAt?: boolean
   deletedAt?: boolean
+  updatedAt?: boolean
 }
 
-export type TripPriceOmit<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetOmit<"id" | "basePrice" | "customerId" | "originSubDistrictId" | "destSubDistrictId" | "createdAt" | "updatedAt" | "deletedAt", ExtArgs["result"]["tripPrice"]>
+export type TripPriceOmit<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetOmit<"id" | "basePrice" | "customerId" | "originSubDistrictId" | "destSubDistrictId" | "createdAt" | "deletedAt" | "updatedAt", ExtArgs["result"]["tripPrice"]>
 export type TripPriceInclude<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
   transactions?: boolean | Prisma.TripPrice$transactionsArgs<ExtArgs>
   customer?: boolean | Prisma.CustomerDefaultArgs<ExtArgs>
-  originSubDistrict?: boolean | Prisma.SubDistrictDefaultArgs<ExtArgs>
   destSubDistrict?: boolean | Prisma.SubDistrictDefaultArgs<ExtArgs>
+  originSubDistrict?: boolean | Prisma.SubDistrictDefaultArgs<ExtArgs>
   _count?: boolean | Prisma.TripPriceCountOutputTypeDefaultArgs<ExtArgs>
 }
 export type TripPriceIncludeCreateManyAndReturn<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
   customer?: boolean | Prisma.CustomerDefaultArgs<ExtArgs>
-  originSubDistrict?: boolean | Prisma.SubDistrictDefaultArgs<ExtArgs>
   destSubDistrict?: boolean | Prisma.SubDistrictDefaultArgs<ExtArgs>
+  originSubDistrict?: boolean | Prisma.SubDistrictDefaultArgs<ExtArgs>
 }
 export type TripPriceIncludeUpdateManyAndReturn<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
   customer?: boolean | Prisma.CustomerDefaultArgs<ExtArgs>
-  originSubDistrict?: boolean | Prisma.SubDistrictDefaultArgs<ExtArgs>
   destSubDistrict?: boolean | Prisma.SubDistrictDefaultArgs<ExtArgs>
+  originSubDistrict?: boolean | Prisma.SubDistrictDefaultArgs<ExtArgs>
 }
 
 export type $TripPricePayload<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
@@ -1037,8 +1037,8 @@ export type $TripPricePayload<ExtArgs extends runtime.Types.Extensions.InternalA
   objects: {
     transactions: Prisma.$TransactionPayload<ExtArgs>[]
     customer: Prisma.$CustomerPayload<ExtArgs>
-    originSubDistrict: Prisma.$SubDistrictPayload<ExtArgs>
     destSubDistrict: Prisma.$SubDistrictPayload<ExtArgs>
+    originSubDistrict: Prisma.$SubDistrictPayload<ExtArgs>
   }
   scalars: runtime.Types.Extensions.GetPayloadResult<{
     id: string
@@ -1047,8 +1047,8 @@ export type $TripPricePayload<ExtArgs extends runtime.Types.Extensions.InternalA
     originSubDistrictId: string
     destSubDistrictId: string
     createdAt: Date
-    updatedAt: Date
     deletedAt: Date | null
+    updatedAt: Date
   }, ExtArgs["result"]["tripPrice"]>
   composites: {}
 }
@@ -1445,8 +1445,8 @@ export interface Prisma__TripPriceClient<T, Null = never, ExtArgs extends runtim
   readonly [Symbol.toStringTag]: "PrismaPromise"
   transactions<T extends Prisma.TripPrice$transactionsArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.TripPrice$transactionsArgs<ExtArgs>>): Prisma.PrismaPromise<runtime.Types.Result.GetResult<Prisma.$TransactionPayload<ExtArgs>, T, "findMany", GlobalOmitOptions> | Null>
   customer<T extends Prisma.CustomerDefaultArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.CustomerDefaultArgs<ExtArgs>>): Prisma.Prisma__CustomerClient<runtime.Types.Result.GetResult<Prisma.$CustomerPayload<ExtArgs>, T, "findUniqueOrThrow", GlobalOmitOptions> | Null, Null, ExtArgs, GlobalOmitOptions>
-  originSubDistrict<T extends Prisma.SubDistrictDefaultArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.SubDistrictDefaultArgs<ExtArgs>>): Prisma.Prisma__SubDistrictClient<runtime.Types.Result.GetResult<Prisma.$SubDistrictPayload<ExtArgs>, T, "findUniqueOrThrow", GlobalOmitOptions> | Null, Null, ExtArgs, GlobalOmitOptions>
   destSubDistrict<T extends Prisma.SubDistrictDefaultArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.SubDistrictDefaultArgs<ExtArgs>>): Prisma.Prisma__SubDistrictClient<runtime.Types.Result.GetResult<Prisma.$SubDistrictPayload<ExtArgs>, T, "findUniqueOrThrow", GlobalOmitOptions> | Null, Null, ExtArgs, GlobalOmitOptions>
+  originSubDistrict<T extends Prisma.SubDistrictDefaultArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.SubDistrictDefaultArgs<ExtArgs>>): Prisma.Prisma__SubDistrictClient<runtime.Types.Result.GetResult<Prisma.$SubDistrictPayload<ExtArgs>, T, "findUniqueOrThrow", GlobalOmitOptions> | Null, Null, ExtArgs, GlobalOmitOptions>
   /**
    * Attaches callbacks for the resolution and/or rejection of the Promise.
    * @param onfulfilled The callback to execute when the Promise is resolved.
@@ -1482,8 +1482,8 @@ export interface TripPriceFieldRefs {
   readonly originSubDistrictId: Prisma.FieldRef<"TripPrice", 'String'>
   readonly destSubDistrictId: Prisma.FieldRef<"TripPrice", 'String'>
   readonly createdAt: Prisma.FieldRef<"TripPrice", 'DateTime'>
-  readonly updatedAt: Prisma.FieldRef<"TripPrice", 'DateTime'>
   readonly deletedAt: Prisma.FieldRef<"TripPrice", 'DateTime'>
+  readonly updatedAt: Prisma.FieldRef<"TripPrice", 'DateTime'>
 }
     
 

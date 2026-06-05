@@ -28,24 +28,24 @@ export type DistrictMinAggregateOutputType = {
   id: string | null
   name: string | null
   createdAt: Date | null
-  updatedAt: Date | null
   deletedAt: Date | null
+  updatedAt: Date | null
 }
 
 export type DistrictMaxAggregateOutputType = {
   id: string | null
   name: string | null
   createdAt: Date | null
-  updatedAt: Date | null
   deletedAt: Date | null
+  updatedAt: Date | null
 }
 
 export type DistrictCountAggregateOutputType = {
   id: number
   name: number
   createdAt: number
-  updatedAt: number
   deletedAt: number
+  updatedAt: number
   _all: number
 }
 
@@ -54,24 +54,24 @@ export type DistrictMinAggregateInputType = {
   id?: true
   name?: true
   createdAt?: true
-  updatedAt?: true
   deletedAt?: true
+  updatedAt?: true
 }
 
 export type DistrictMaxAggregateInputType = {
   id?: true
   name?: true
   createdAt?: true
-  updatedAt?: true
   deletedAt?: true
+  updatedAt?: true
 }
 
 export type DistrictCountAggregateInputType = {
   id?: true
   name?: true
   createdAt?: true
-  updatedAt?: true
   deletedAt?: true
+  updatedAt?: true
   _all?: true
 }
 
@@ -151,8 +151,8 @@ export type DistrictGroupByOutputType = {
   id: string
   name: string
   createdAt: Date
-  updatedAt: Date
   deletedAt: Date | null
+  updatedAt: Date
   _count: DistrictCountAggregateOutputType | null
   _min: DistrictMinAggregateOutputType | null
   _max: DistrictMaxAggregateOutputType | null
@@ -180,8 +180,8 @@ export type DistrictWhereInput = {
   id?: Prisma.UuidFilter<"District"> | string
   name?: Prisma.StringFilter<"District"> | string
   createdAt?: Prisma.DateTimeFilter<"District"> | Date | string
-  updatedAt?: Prisma.DateTimeFilter<"District"> | Date | string
   deletedAt?: Prisma.DateTimeNullableFilter<"District"> | Date | string | null
+  updatedAt?: Prisma.DateTimeFilter<"District"> | Date | string
   subDistricts?: Prisma.SubDistrictListRelationFilter
 }
 
@@ -189,8 +189,8 @@ export type DistrictOrderByWithRelationInput = {
   id?: Prisma.SortOrder
   name?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
-  updatedAt?: Prisma.SortOrder
   deletedAt?: Prisma.SortOrderInput | Prisma.SortOrder
+  updatedAt?: Prisma.SortOrder
   subDistricts?: Prisma.SubDistrictOrderByRelationAggregateInput
 }
 
@@ -201,8 +201,8 @@ export type DistrictWhereUniqueInput = Prisma.AtLeast<{
   NOT?: Prisma.DistrictWhereInput | Prisma.DistrictWhereInput[]
   name?: Prisma.StringFilter<"District"> | string
   createdAt?: Prisma.DateTimeFilter<"District"> | Date | string
-  updatedAt?: Prisma.DateTimeFilter<"District"> | Date | string
   deletedAt?: Prisma.DateTimeNullableFilter<"District"> | Date | string | null
+  updatedAt?: Prisma.DateTimeFilter<"District"> | Date | string
   subDistricts?: Prisma.SubDistrictListRelationFilter
 }, "id">
 
@@ -210,8 +210,8 @@ export type DistrictOrderByWithAggregationInput = {
   id?: Prisma.SortOrder
   name?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
-  updatedAt?: Prisma.SortOrder
   deletedAt?: Prisma.SortOrderInput | Prisma.SortOrder
+  updatedAt?: Prisma.SortOrder
   _count?: Prisma.DistrictCountOrderByAggregateInput
   _max?: Prisma.DistrictMaxOrderByAggregateInput
   _min?: Prisma.DistrictMinOrderByAggregateInput
@@ -224,16 +224,16 @@ export type DistrictScalarWhereWithAggregatesInput = {
   id?: Prisma.UuidWithAggregatesFilter<"District"> | string
   name?: Prisma.StringWithAggregatesFilter<"District"> | string
   createdAt?: Prisma.DateTimeWithAggregatesFilter<"District"> | Date | string
-  updatedAt?: Prisma.DateTimeWithAggregatesFilter<"District"> | Date | string
   deletedAt?: Prisma.DateTimeNullableWithAggregatesFilter<"District"> | Date | string | null
+  updatedAt?: Prisma.DateTimeWithAggregatesFilter<"District"> | Date | string
 }
 
 export type DistrictCreateInput = {
   id?: string
   name: string
   createdAt?: Date | string
-  updatedAt?: Date | string
   deletedAt?: Date | string | null
+  updatedAt?: Date | string
   subDistricts?: Prisma.SubDistrictCreateNestedManyWithoutDistrictInput
 }
 
@@ -241,8 +241,8 @@ export type DistrictUncheckedCreateInput = {
   id?: string
   name: string
   createdAt?: Date | string
-  updatedAt?: Date | string
   deletedAt?: Date | string | null
+  updatedAt?: Date | string
   subDistricts?: Prisma.SubDistrictUncheckedCreateNestedManyWithoutDistrictInput
 }
 
@@ -250,8 +250,8 @@ export type DistrictUpdateInput = {
   id?: Prisma.StringFieldUpdateOperationsInput | string
   name?: Prisma.StringFieldUpdateOperationsInput | string
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   subDistricts?: Prisma.SubDistrictUpdateManyWithoutDistrictNestedInput
 }
 
@@ -259,8 +259,8 @@ export type DistrictUncheckedUpdateInput = {
   id?: Prisma.StringFieldUpdateOperationsInput | string
   name?: Prisma.StringFieldUpdateOperationsInput | string
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   subDistricts?: Prisma.SubDistrictUncheckedUpdateManyWithoutDistrictNestedInput
 }
 
@@ -268,48 +268,48 @@ export type DistrictCreateManyInput = {
   id?: string
   name: string
   createdAt?: Date | string
-  updatedAt?: Date | string
   deletedAt?: Date | string | null
+  updatedAt?: Date | string
 }
 
 export type DistrictUpdateManyMutationInput = {
   id?: Prisma.StringFieldUpdateOperationsInput | string
   name?: Prisma.StringFieldUpdateOperationsInput | string
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
 }
 
 export type DistrictUncheckedUpdateManyInput = {
   id?: Prisma.StringFieldUpdateOperationsInput | string
   name?: Prisma.StringFieldUpdateOperationsInput | string
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
 }
 
 export type DistrictCountOrderByAggregateInput = {
   id?: Prisma.SortOrder
   name?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
-  updatedAt?: Prisma.SortOrder
   deletedAt?: Prisma.SortOrder
+  updatedAt?: Prisma.SortOrder
 }
 
 export type DistrictMaxOrderByAggregateInput = {
   id?: Prisma.SortOrder
   name?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
-  updatedAt?: Prisma.SortOrder
   deletedAt?: Prisma.SortOrder
+  updatedAt?: Prisma.SortOrder
 }
 
 export type DistrictMinOrderByAggregateInput = {
   id?: Prisma.SortOrder
   name?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
-  updatedAt?: Prisma.SortOrder
   deletedAt?: Prisma.SortOrder
+  updatedAt?: Prisma.SortOrder
 }
 
 export type DistrictScalarRelationFilter = {
@@ -335,16 +335,16 @@ export type DistrictCreateWithoutSubDistrictsInput = {
   id?: string
   name: string
   createdAt?: Date | string
-  updatedAt?: Date | string
   deletedAt?: Date | string | null
+  updatedAt?: Date | string
 }
 
 export type DistrictUncheckedCreateWithoutSubDistrictsInput = {
   id?: string
   name: string
   createdAt?: Date | string
-  updatedAt?: Date | string
   deletedAt?: Date | string | null
+  updatedAt?: Date | string
 }
 
 export type DistrictCreateOrConnectWithoutSubDistrictsInput = {
@@ -367,16 +367,16 @@ export type DistrictUpdateWithoutSubDistrictsInput = {
   id?: Prisma.StringFieldUpdateOperationsInput | string
   name?: Prisma.StringFieldUpdateOperationsInput | string
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
 }
 
 export type DistrictUncheckedUpdateWithoutSubDistrictsInput = {
   id?: Prisma.StringFieldUpdateOperationsInput | string
   name?: Prisma.StringFieldUpdateOperationsInput | string
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
 }
 
 
@@ -414,8 +414,8 @@ export type DistrictSelect<ExtArgs extends runtime.Types.Extensions.InternalArgs
   id?: boolean
   name?: boolean
   createdAt?: boolean
-  updatedAt?: boolean
   deletedAt?: boolean
+  updatedAt?: boolean
   subDistricts?: boolean | Prisma.District$subDistrictsArgs<ExtArgs>
   _count?: boolean | Prisma.DistrictCountOutputTypeDefaultArgs<ExtArgs>
 }, ExtArgs["result"]["district"]>
@@ -424,27 +424,27 @@ export type DistrictSelectCreateManyAndReturn<ExtArgs extends runtime.Types.Exte
   id?: boolean
   name?: boolean
   createdAt?: boolean
-  updatedAt?: boolean
   deletedAt?: boolean
+  updatedAt?: boolean
 }, ExtArgs["result"]["district"]>
 
 export type DistrictSelectUpdateManyAndReturn<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetSelect<{
   id?: boolean
   name?: boolean
   createdAt?: boolean
-  updatedAt?: boolean
   deletedAt?: boolean
+  updatedAt?: boolean
 }, ExtArgs["result"]["district"]>
 
 export type DistrictSelectScalar = {
   id?: boolean
   name?: boolean
   createdAt?: boolean
-  updatedAt?: boolean
   deletedAt?: boolean
+  updatedAt?: boolean
 }
 
-export type DistrictOmit<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetOmit<"id" | "name" | "createdAt" | "updatedAt" | "deletedAt", ExtArgs["result"]["district"]>
+export type DistrictOmit<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetOmit<"id" | "name" | "createdAt" | "deletedAt" | "updatedAt", ExtArgs["result"]["district"]>
 export type DistrictInclude<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
   subDistricts?: boolean | Prisma.District$subDistrictsArgs<ExtArgs>
   _count?: boolean | Prisma.DistrictCountOutputTypeDefaultArgs<ExtArgs>
@@ -461,8 +461,8 @@ export type $DistrictPayload<ExtArgs extends runtime.Types.Extensions.InternalAr
     id: string
     name: string
     createdAt: Date
-    updatedAt: Date
     deletedAt: Date | null
+    updatedAt: Date
   }, ExtArgs["result"]["district"]>
   composites: {}
 }
@@ -890,8 +890,8 @@ export interface DistrictFieldRefs {
   readonly id: Prisma.FieldRef<"District", 'String'>
   readonly name: Prisma.FieldRef<"District", 'String'>
   readonly createdAt: Prisma.FieldRef<"District", 'DateTime'>
-  readonly updatedAt: Prisma.FieldRef<"District", 'DateTime'>
   readonly deletedAt: Prisma.FieldRef<"District", 'DateTime'>
+  readonly updatedAt: Prisma.FieldRef<"District", 'DateTime'>
 }
     
 
